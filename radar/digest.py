@@ -11,6 +11,7 @@ import statistics
 from typing import Any
 
 from . import analyze as A
+from . import cases as CS
 from . import store as S
 from .config import DIRECTIONS, MAKER_FIT, AVOID_LIST
 
@@ -59,7 +60,8 @@ def _analyze_day(day: dict, base: dict) -> dict:
         return {}
 
 
-def daily_digest(date_str: str, days: dict[str, dict], base: dict) -> dict:
+def daily_digest(date_str: str, days: dict[str, dict], base: dict,
+                 fallback: list[dict] | None = None) -> dict:
     day = days[date_str]
     earlier = [d for d in sorted(days) if d < date_str]
     prev_date = earlier[-1] if earlier else None
@@ -90,7 +92,13 @@ def daily_digest(date_str: str, days: dict[str, dict], base: dict) -> dict:
         })
 
     analysis = _analyze_day(day, base)
-    tracks = analysis.get("tracks", [])[:5]
+    tracks_all = analysis.get("tracks", [])
+    tracks = tracks_all[:5]
+    day_cases = CS.build_cases(
+        day["records"], base, median=stats.get("median"), peak=stats.get("peak"),
+        tracks=tracks_all, zero_rate=stats.get("zero_rate"),
+        period=date_str, fallback=fallback)
+    day_sources = CS.build_source_pages(day["records"])
     directions = analysis.get("directions", [])
     top_track = tracks[0]["track"] if tracks else ""
     matched = next((d for d in DIRECTIONS if d["track"] == top_track), None)
@@ -146,10 +154,14 @@ def daily_digest(date_str: str, days: dict[str, dict], base: dict) -> dict:
         "sources": day.get("sources", []),
         "source_urls": day.get("source_urls", []),
         "count": day.get("count", 0),
+        "cases": day_cases,
+        "source_pages": day_sources,
+        "avoid": AVOID_LIST,
     }
 
 
-def weekly_digest(week_key: str, weeks: dict[str, dict], days: dict[str, dict], base: dict) -> dict:
+def weekly_digest(week_key: str, weeks: dict[str, dict], days: dict[str, dict],
+                  base: dict, fallback: list[dict] | None = None) -> dict:
     week = weeks[week_key]
     dates = week["dates"]
     prev_keys = [k for k in sorted(weeks) if k < week_key]
@@ -201,6 +213,11 @@ def weekly_digest(week_key: str, weeks: dict[str, dict], days: dict[str, dict], 
         except Exception:
             analysis = {}
     tracks = analysis.get("tracks", [])
+    week_cases = CS.build_cases(
+        combined, base, median=summary.get("avg_median"), peak=summary.get("peak"),
+        tracks=tracks, zero_rate=summary.get("zero_rate"),
+        period=week_key, fallback=fallback)
+    week_sources = CS.build_source_pages(combined)
     directions = analysis.get("directions", [])[:4]
     if not directions:
         directions = sorted(
@@ -255,7 +272,10 @@ def weekly_digest(week_key: str, weeks: dict[str, dict], days: dict[str, dict], 
         "summary": summary, "category_map": cmap, "category_delta": cdelta,
         "rising": rising, "falling": falling, "tracks": tracks,
         "directions": directions, "buried": buried[:8], "signals": signals,
-        "avoid": AVOID_LIST, "data_note": (
+        "avoid": AVOID_LIST,
+        "cases": week_cases,
+        "source_pages": week_sources,
+        "data_note": (
             "周报按 ISO 自然周聚合已有统计日；缺数据的日期不会被伪造，"
             "完整度 = 有数据天数 / 7。" if week.get("coverage", 0) < 1 else "本周 7 天数据齐全。"),
     }
@@ -276,12 +296,14 @@ def build_all(days: dict[str, dict], base: dict) -> dict:
     except Exception:
         overall_tracks = []
     return {
-        "days": {d: daily_digest(d, days, base) for d in sorted(days)},
-        "weeks": {w: weekly_digest(w, weeks, days, base) for w in sorted(weeks)},
+        "days": {d: daily_digest(d, days, base, all_records) for d in sorted(days)},
+        "weeks": {w: weekly_digest(w, weeks, days, base, all_records) for w in sorted(weeks)},
         "weeks_meta": weeks,
         "latest_day": S.latest(days),
         "latest_week": max(weeks) if weeks else None,
         "overall_tracks": overall_tracks,
         "overall_count": len(all_records),
+        "source_catalog": CS.site_source_catalog(),
+        "case_method": CS.METHOD_NOTE,
         "generated_at": __import__("datetime").datetime.now().isoformat(timespec="seconds"),
     }

@@ -201,7 +201,36 @@ footer{text-align:center;color:var(--ink3);font-size:10.5px;padding:26px 0 0}
 .jump{min-height:70vh;display:flex;align-items:center;justify-content:center;padding:30px}
 .jump .box{background:#fff;border:1px solid var(--line);border-radius:11px;padding:24px 32px;text-align:center;font-size:13.5px}
 
+.case{background:#fff;border:1px solid var(--line);border-radius:10px;padding:13px 16px;
+ margin-bottom:9px;border-left:3px solid var(--green)}
+.case.bad{border-left-color:var(--red)}
+.case .chead{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.case .chead b{font-size:13.5px}
+.case .chead .tag{margin-left:0}
+.case .csrc{font-size:11px;color:var(--accent);margin-left:auto;white-space:nowrap}
+.case .cmetrics{display:flex;gap:5px;flex-wrap:wrap;margin:8px 0 4px}
+.case .cmetrics span{font-size:10.5px;background:#eef1ed;color:var(--ink2);padding:2px 7px;border-radius:4px}
+.case .verdict{font-size:12.5px;font-weight:600;margin:5px 0 7px;color:var(--ink)}
+.case ol{margin:0;padding-left:18px;font-size:12px;color:var(--ink2);line-height:1.7}
+.case ol li{margin:3px 0}
+.case .lesson{margin-top:9px;font-size:12px;background:#e9f4f1;color:var(--ink);
+ padding:7px 10px;border-radius:6px;line-height:1.6}
+.case.bad .lesson{background:#f8ebe7}
+.case .clink{font-size:11px;color:var(--ink3);margin-top:8px;line-height:1.55}
+.srcrow{display:flex;gap:12px;align-items:flex-start;padding:11px 14px;border-bottom:1px solid var(--line2)}
+.srcrow:last-child{border-bottom:0}
+.srcrow .sbody{flex:1;min-width:0}
+.srcrow .sbody b{font-size:12.5px}
+.srcrow .surl{font-size:11px;color:var(--accent);word-break:break-all;display:inline-block;margin-top:2px}
+.srcrow .snote{font-size:11.5px;color:var(--ink3);line-height:1.6;margin-top:4px}
+.srcrow .scnt{flex:none;font-size:11px;color:var(--ink3);white-space:nowrap;text-align:right;line-height:1.7}
+.srcrow .skind{font-size:10px;padding:1px 6px;border-radius:4px;background:#f0f2ef;color:var(--ink3);margin-left:6px}
+
 @media(max-width:880px){
+ .case .csrc{margin-left:0}
+ .srcrow{flex-direction:column;gap:5px}
+ .srcrow .scnt{text-align:left}
+}
  .side{position:static;width:auto;border-right:0;border-bottom:1px solid var(--line);padding:10px 14px}
  .side .group,.side .foot,.logo i{display:none}
  .logo{border:0;padding:0;margin:0 0 8px}
@@ -562,6 +591,80 @@ def direction_cards(dirs: list[dict]) -> str:
         f'<p class="pit"><b>避坑：</b>{e(x["pitfall"])}</p></div>' for x in dirs)
 
 
+def case_cards(items: list[dict], side: str) -> str:
+    """机会 / 避坑的典型案例：一句结论 + 指标 + 逐条归因 + 行动建议 + 来源链接。"""
+    if not items:
+        return '<p class="note">本期没有可判定的案例样本。</p>'
+    good = side == "good"
+    out = []
+    for x in items:
+        metrics: list[str] = []
+        if x.get("heat") is not None:
+            metrics.append(f"热度 {x['heat']:.0f}")
+        if x.get("rating") is not None:
+            metrics.append(f"评分 {x['rating']:.1f}")
+        if x.get("comments") is not None:
+            metrics.append(f"评论 {x['comments']:.0f}")
+        if x.get("rank"):
+            metrics.append(f"第 {x['rank']} 名")
+        if x.get("track"):
+            metrics.append(x["track"])
+        if x.get("tags"):
+            metrics.append("·".join(x["tags"][:3]))
+        if x.get("date"):
+            metrics.append(x["date"])
+        badges = (f'<span class="tag {"green" if good else "red"}">'
+                  f'{"成功案例" if good else "失败案例"}</span>')
+        if x.get("off_period"):
+            badges += f'<span class="tag amber">{e(x["period_label"])}</span>'
+        src = (f'<a class="csrc" href="{e(x["url"])}" target="_blank" rel="noopener">'
+               f'{e(x["source_label"])} ↗</a>') if x.get("url") else ""
+        reasons = "".join(f"<li>{e(r)}</li>" for r in x.get("reasons", []))
+        pills = "".join(f"<span>{e(m)}</span>" for m in metrics)
+        out.append(f"""<div class="case{'' if good else ' bad'}">
+<div class="chead"><b>{e(x['name'])}</b>{badges}{src}</div>
+<div class="cmetrics">{pills}</div>
+<div class="verdict">{e(x['verdict'])}</div>
+<ol>{reasons}</ol>
+<div class="lesson">{e(x['lesson'])}</div>
+<div class="clink">{e(x['link'])}</div>
+</div>""")
+    return "".join(out)
+
+
+def source_block(sources: dict, extra: str = "") -> str:
+    """把「这条数据来自哪个网页」列成可点开的清单。"""
+    sources = sources or {}
+    pages = sources.get("pages", [])
+    if not pages:
+        return '<p class="note">本期没有可标注的来源网页。</p>'
+    rows = []
+    for p in pages:
+        url = p.get("url") or ""
+        link = (f'<a class="surl" href="{e(url)}" target="_blank" rel="noopener">{e(url)} ↗</a>'
+                if url else '<span class="surl muted">未提供链接</span>')
+        extra_links = ""
+        if p.get("extra_urls"):
+            urls = p["extra_urls"]
+            shown = "".join(
+                f'<a class="surl" href="{e(u)}" target="_blank" rel="noopener">'
+                f'{e(u.split("/")[-1].split("?")[0])}</a> ' for u in urls[:8])
+            more = f' <span class="muted">…共 {len(urls)} 个日期</span>' if len(urls) > 8 else ""
+            extra_links = f'<div class="snote">覆盖日期：{shown}{more}</div>'
+        rows.append(f"""<div class="srcrow"><div class="sbody">
+<b>{e(p['label'])}</b><span class="skind">{e(p['kind'])}</span>
+<div>{link}</div><div class="snote">{e(p['note'])}</div>{extra_links}</div>
+<div class="scnt">{p['records']} 条记录<br/>{p['pages']} 个来源页</div></div>""")
+    notes = []
+    if sources.get("detail_count"):
+        notes.append(f"另有 {sources['detail_count']} 条记录带作品详情页链接。"
+                     + e(sources.get("detail_note", "")))
+    if extra:
+        notes.append(e(extra))
+    tail = "".join(f'<p class="note" style="margin-top:8px">{n}</p>' for n in notes)
+    return '<div class="list">' + "".join(rows) + "</div>" + tail
+
+
 def daily_page(key: str, bundle: dict, ins: dict) -> str:
     days = bundle["days"]
     d = days[key]
@@ -616,13 +719,38 @@ def daily_page(key: str, bundle: dict, ins: dict) -> str:
                       f'</tr></thead><tbody>{tr}</tbody></table></div>')
     else:
         track_html = '<p class="note">本期无含热度样本，未计算机会分。</p>'
-    body += section("赛道机会分", f"{len(tracks)} 个赛道",
-                    "单位供给回报与头部命中效率权重最高。完整模型见关于页。", track_html)
+    cases = d.get("cases", {})
+    opp_inner = track_html
+    if cases.get("good"):
+        opp_inner += (
+            '<p class="note" style="margin:13px 0 7px"><b>对应案例 · 为什么跑出来了</b><br/>'
+            + e(cases.get("coverage_note", "")) + '</p>'
+            + case_cards(cases["good"], "good"))
+    body += section("赛道机会与成功案例",
+                    f"{len(tracks)} 个赛道 · {len(cases.get('good', []))} 个案例",
+                    "单位供给回报与头部命中效率权重最高。案例归因基于公开可观测指标推断，完整口径见关于页。",
+                    opp_inner)
 
     dirs = d.get("directions", [])[:3]
     if dirs:
         body += section("本期建议方向", f"{len(dirs)} 个",
                         "小成本原型优先，别一上来做长线内容。", direction_cards(dirs))
+
+    avoid_rows = "".join(
+        f'<div class="item"><div class="row"><div class="rank">!</div><div class="rowmain">'
+        f'<div class="ttl">{e(a["title"])}</div><div class="subline">{e(a["reason"])}</div>'
+        f'</div></div></div>' for a in d.get("avoid", []))
+    avoid_inner = f'<div class="list">{avoid_rows}</div>' if avoid_rows else ""
+    if cases.get("bad"):
+        avoid_inner += (
+            '<p class="note" style="margin:13px 0 7px"><b>对应案例 · 为什么没跑出来</b><br/>'
+            + e(cases.get("method", "")) + '</p>'
+            + case_cards(cases["bad"], "bad"))
+    if avoid_inner:
+        body += section("避坑清单与失败案例",
+                        f"{len(d.get('avoid', []))} 条规则 · {len(cases.get('bad', []))} 个案例",
+                        "赛道分衡量流量机会，不等于适合你做；下面是具体作品与逐条归因。",
+                        avoid_inner)
 
     hl = d.get("highlights", [])
     if hl:
@@ -633,6 +761,11 @@ def daily_page(key: str, bundle: dict, ins: dict) -> str:
                             f'<div class="rowmain"><div class="ttl">{e(h["name"])}</div>'
                             f'<div class="subline">{e(h.get("rating", "—"))} 分 · 热度 {e(h.get("heat", "—"))} · '
                             f'{e(h.get("note", ""))}</div></div></div></div>' for h in hl) + '</div>')
+
+    srcs = d.get("source_pages", {})
+    body += section("本期数据来自哪些网页", f"{len(srcs.get('pages', []))} 类来源",
+                    "点开即可核对原始页面；/app/{id} 是单条作品落地页，不计入采集来源。",
+                    source_block(srcs, extra=srcs.get("method", "")))
 
     body += pager(prev, nxt, ".")
     return shell(f"日报 {key}", body, "daily", "../",
@@ -677,8 +810,18 @@ def weekly_page(key: str, bundle: dict, ins: dict) -> str:
     else:
         track_html = ('<p class="note">本周含热度的样本不足 8 条，未计算机会分；'
                       '请参考下方品类迁移与方向建议。</p>')
-    body += section("赛道机会分", f"{len(tracks)} 个赛道",
-                    "对本周全部统计日聚合计算：单位供给回报与头部命中效率权重最高。", track_html)
+    cases = w.get("cases", {})
+    opp_inner = track_html
+    if cases.get("good"):
+        opp_inner += (
+            '<p class="note" style="margin:13px 0 7px"><b>对应案例 · 为什么跑出来了</b><br/>'
+            + e(cases.get("coverage_note", "")) + '</p>'
+            + case_cards(cases["good"], "good"))
+    body += section("赛道机会与成功案例",
+                    f"{len(tracks)} 个赛道 · {len(cases.get('good', []))} 个案例",
+                    "对本周全部统计日聚合计算：单位供给回报与头部命中效率权重最高。"
+                    "案例归因基于公开可观测指标推断，完整口径见关于页。",
+                    opp_inner)
 
     cmap, cdelta = w.get("category_map", {}), w.get("category_delta", {})
     rows = "".join(
@@ -713,13 +856,26 @@ def weekly_page(key: str, bundle: dict, ins: dict) -> str:
                         "排序综合考虑机会分与 AI 制造适配度；标注经验估值的方向缺少对应标签数据。",
                         direction_cards(dirs))
 
-    avoid = "".join(
+    avoid_rows = "".join(
         f'<div class="item"><div class="row"><div class="rank">!</div><div class="rowmain">'
         f'<div class="ttl">{e(a["title"])}</div><div class="subline">{e(a["reason"])}</div>'
         f'</div></div></div>' for a in w.get("avoid", []))
-    if avoid:
-        body += section("避坑清单", "新手尤其注意", "赛道分衡量流量机会，不等于适合你做。",
-                        f'<div class="list">{avoid}</div>')
+    avoid_inner = f'<div class="list">{avoid_rows}</div>' if avoid_rows else ""
+    if cases.get("bad"):
+        avoid_inner += (
+            '<p class="note" style="margin:13px 0 7px"><b>对应案例 · 为什么没跑出来</b><br/>'
+            + e(cases.get("method", "")) + '</p>'
+            + case_cards(cases["bad"], "bad"))
+    if avoid_inner:
+        body += section("避坑清单与失败案例",
+                        f"{len(w.get('avoid', []))} 条规则 · {len(cases.get('bad', []))} 个案例",
+                        "赛道分衡量流量机会，不等于适合你做；下面是具体作品与逐条归因。",
+                        avoid_inner)
+
+    srcs = w.get("source_pages", {})
+    body += section("本周数据来自哪些网页", f"{len(srcs.get('pages', []))} 类来源",
+                    "按本周收录记录反查；同一网页的多条记录合并展示。",
+                    source_block(srcs, extra=srcs.get("method", "")))
 
     body += pager(prev, nxt, ".")
     return shell(f"周报 {key}", body, "weekly", "../",
@@ -811,6 +967,29 @@ python3 run.py refresh --days 7 --proxy http://127.0.0.1:7890
 python3 run.py ingest --file my_games.csv --date 2026-12-06</pre>""")
     live = ("成功" if status.get("live_ok") else
             ("未成功 / 未启用" if status.get("live_ok") is False else "未启用"))
+    catalog = bundle.get("source_catalog", [])
+    if catalog:
+        crows = "".join(
+            f'<div class="srcrow"><div class="sbody"><b>{e(c["label"])}</b>'
+            f'<span class="skind">{e(c["kind"])}</span>'
+            f'<div><a class="surl" href="{e(c["url"])}" target="_blank" rel="noopener">'
+            f'{e(c["url"])} ↗</a></div>'
+            f'<div class="snote">{e(c["note"])}</div></div></div>' for c in catalog)
+        body += section("数据来源网页清单", f"{len(catalog)} 个网页",
+                        "每期日报 / 周报底部还会按当期记录反查「本期数据来自哪些网页」；这里是全站口径。",
+                        f'<div class="list">{crows}</div>')
+    cm = bundle.get("case_method", "")
+    if cm:
+        body += section("典型案例口径", "好坏案例怎么来的",
+                        "案例只用于说明机会与避坑，不构成平台官方结论。",
+                        f'<div class="card"><p class="note">{e(cm)}</p>'
+                        '<ul class="plain">'
+                        '<li>「成功案例」必须进入 Top10 头部，且有热度 / 评分 / 评论等可观测指标支撑</li>'
+                        '<li>「失败案例」覆盖热度高但低分、高分低曝、零评论未开分三类</li>'
+                        '<li>轻量快照没有热度口径时，用含热度的历史快报案例补足，并标注「跨期参考」</li>'
+                        '<li>跨期案例按自身日期的中位 / 峰值 / 纯占位率描述，不套用本期口径</li>'
+                        '<li>名称无法可靠还原时显示「第 N 名（名称未可靠还原）」，绝不展示错名</li>'
+                        '</ul></div>')
     body += section("数据来源与已知局限", "合规口径",
                     "只读取公开可访问数据，不绕过登录与鉴权，不抓取用户隐私，低频 + 缓存。",
                     f"""<div class="card"><p class="note">{e(COMPLIANCE)}</p>
@@ -905,6 +1084,32 @@ def search_index(bundle: dict, ins: dict) -> dict:
             "q": q(k, brief, w["start"], w["end"]),
         })
 
+    for k, d in bundle["days"].items():
+        for side, label in (("good", "成功案例"), ("bad", "失败案例")):
+            for j, x in enumerate(d.get("cases", {}).get(side, [])):
+                entries.append({
+                    "id": f"case-{k}-{side}-{j}", "type": "case", "side": side,
+                    "title": x["name"], "summary": x["verdict"],
+                    "lesson": x["lesson"], "track": x["track"], "date": k,
+                    "period_label": x["period_label"], "off_period": x["off_period"],
+                    "url": f"daily/{k}.html",
+                    "q": q(x["name"], x["verdict"], x["lesson"], x["track"],
+                           label, " ".join(x["tags"]), k, x["period_label"]),
+                })
+    for k, w in bundle["weeks"].items():
+        for side, label in (("good", "成功案例"), ("bad", "失败案例")):
+            for j, x in enumerate(w.get("cases", {}).get(side, [])):
+                entries.append({
+                    "id": f"wcase-{k}-{side}-{j}", "type": "case", "side": side,
+                    "title": x["name"], "summary": x["verdict"],
+                    "lesson": x["lesson"], "track": x["track"],
+                    "date": x.get("date"), "week": k,
+                    "period_label": x["period_label"], "off_period": x["off_period"],
+                    "url": f"weekly/{k}.html",
+                    "q": q(x["name"], x["verdict"], x["lesson"], x["track"],
+                           label, " ".join(x["tags"]), k, x["period_label"]),
+                })
+
     by_type: dict[str, int] = {}
     for x in entries:
         by_type[x["type"]] = by_type.get(x["type"], 0) + 1
@@ -951,6 +1156,26 @@ def build_site(bundle: dict, status: dict, out_dir: str | Path,
     for k in bundle["weeks"]:
         (root / "weekly" / f"{k}.html").write_text(weekly_page(k, bundle, ins), encoding="utf-8")
 
+    def case_brief(x: dict) -> dict:
+        return {"name": x["name"], "verdict": x["verdict"], "track": x["track"],
+                "heat": x["heat"], "rating": x["rating"], "rank": x["rank"],
+                "off_period": x["off_period"], "period_label": x["period_label"],
+                "source_label": x["source_label"], "url": x["url"]}
+
+    def case_pack(v: dict) -> dict:
+        c = v.get("cases", {})
+        return {"good": [case_brief(x) for x in c.get("good", [])],
+                "bad": [case_brief(x) for x in c.get("bad", [])],
+                "has_heat": c.get("has_heat"),
+                "off_period_count": c.get("off_period_count"),
+                "method": c.get("method"), "coverage_note": c.get("coverage_note")}
+
+    def source_pack(v: dict) -> list[dict]:
+        s = v.get("source_pages", {})
+        return [{"label": p["label"], "url": p["url"], "kind": p["kind"],
+                 "records": p["records"], "pages": p["pages"], "note": p["note"]}
+                for p in s.get("pages", [])]
+
     api = {
         "latest.json": {
             "site": SITE_NAME, "generated_at": bundle.get("generated_at"),
@@ -960,15 +1185,19 @@ def build_site(bundle: dict, status: dict, out_dir: str | Path,
             "headline": ins.get("headline", ""),
             "lead": ins["day_briefs"].get(bundle.get("latest_day")),
             "top_insights": ins["items"][:3],
+            "source_catalog": bundle.get("source_catalog"),
+            "case_method": bundle.get("case_method"),
         },
         "days.json": {k: {"date": k, "complete": v.get("complete"), "count": v.get("count"),
                           "stats": v.get("stats"), "signals": v.get("signals"),
-                          "brief": ins["day_briefs"].get(k)}
+                          "brief": ins["day_briefs"].get(k),
+                          "cases": case_pack(v), "sources": source_pack(v)}
                       for k, v in bundle["days"].items()},
         "weeks.json": {k: {"week": k, "start": v["start"], "end": v["end"],
                            "coverage": v["coverage"], "summary": v["summary"],
                            "top_tracks": [t["track"] for t in v["tracks"][:3]],
-                           "signals": v["signals"], "brief": ins["week_briefs"].get(k)}
+                           "signals": v["signals"], "brief": ins["week_briefs"].get(k),
+                           "cases": case_pack(v), "sources": source_pack(v)}
                       for k, v in bundle["weeks"].items()},
         "insights.json": ins,
         "search.json": search_index(bundle, ins),

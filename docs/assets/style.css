@@ -149,7 +149,36 @@ footer{text-align:center;color:var(--ink3);font-size:10.5px;padding:26px 0 0}
 .jump{min-height:70vh;display:flex;align-items:center;justify-content:center;padding:30px}
 .jump .box{background:#fff;border:1px solid var(--line);border-radius:11px;padding:24px 32px;text-align:center;font-size:13.5px}
 
+.case{background:#fff;border:1px solid var(--line);border-radius:10px;padding:13px 16px;
+ margin-bottom:9px;border-left:3px solid var(--green)}
+.case.bad{border-left-color:var(--red)}
+.case .chead{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.case .chead b{font-size:13.5px}
+.case .chead .tag{margin-left:0}
+.case .csrc{font-size:11px;color:var(--accent);margin-left:auto;white-space:nowrap}
+.case .cmetrics{display:flex;gap:5px;flex-wrap:wrap;margin:8px 0 4px}
+.case .cmetrics span{font-size:10.5px;background:#eef1ed;color:var(--ink2);padding:2px 7px;border-radius:4px}
+.case .verdict{font-size:12.5px;font-weight:600;margin:5px 0 7px;color:var(--ink)}
+.case ol{margin:0;padding-left:18px;font-size:12px;color:var(--ink2);line-height:1.7}
+.case ol li{margin:3px 0}
+.case .lesson{margin-top:9px;font-size:12px;background:#e9f4f1;color:var(--ink);
+ padding:7px 10px;border-radius:6px;line-height:1.6}
+.case.bad .lesson{background:#f8ebe7}
+.case .clink{font-size:11px;color:var(--ink3);margin-top:8px;line-height:1.55}
+.srcrow{display:flex;gap:12px;align-items:flex-start;padding:11px 14px;border-bottom:1px solid var(--line2)}
+.srcrow:last-child{border-bottom:0}
+.srcrow .sbody{flex:1;min-width:0}
+.srcrow .sbody b{font-size:12.5px}
+.srcrow .surl{font-size:11px;color:var(--accent);word-break:break-all;display:inline-block;margin-top:2px}
+.srcrow .snote{font-size:11.5px;color:var(--ink3);line-height:1.6;margin-top:4px}
+.srcrow .scnt{flex:none;font-size:11px;color:var(--ink3);white-space:nowrap;text-align:right;line-height:1.7}
+.srcrow .skind{font-size:10px;padding:1px 6px;border-radius:4px;background:#f0f2ef;color:var(--ink3);margin-left:6px}
+
 @media(max-width:880px){
+ .case .csrc{margin-left:0}
+ .srcrow{flex-direction:column;gap:5px}
+ .srcrow .scnt{text-align:left}
+}
  .side{position:static;width:auto;border-right:0;border-bottom:1px solid var(--line);padding:10px 14px}
  .side .group,.side .foot,.logo i{display:none}
  .logo{border:0;padding:0;margin:0 0 8px}

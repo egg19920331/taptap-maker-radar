@@ -2,14 +2,14 @@
   "today": "2026-12-06",
   "today_ready": false,
   "week_ready": true,
-  "live_ok": false,
-  "last_fetch": "2026-12-06T13:43:05+08:00",
-  "last_daily": "2026-12-06",
+  "live_ok": null,
+  "last_fetch": null,
+  "last_daily": null,
   "last_weekly": null,
-  "last_tick": "2026-12-06T13:25:52+08:00",
+  "last_tick": null,
   "days": 10,
   "weeks": 5,
   "latest_day": "2026-12-05",
   "latest_week": "2026-W49",
-  "generated_at": "2026-12-06T14:50:22"
+  "generated_at": "2026-12-06T23:26:59"
 }

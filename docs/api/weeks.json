@@ -27,7 +27,99 @@
       "本周机会分前三：角色扮演修仙 85、模拟经营 74、策略塔防 60。",
       "本期数据完整度不足一半，结论请当作方向参考而非定论；接入在线采集后会自动补齐。"
     ],
-    "brief": "覆盖 1/7 天、60 条记录，完整度 14%；机会分前三 角色扮演修仙 85、模拟经营 74、策略塔防 60；供给升温 模拟、知识问答。"
+    "brief": "覆盖 1/7 天、60 条记录，完整度 14%；机会分前三 角色扮演修仙 85、模拟经营 74、策略塔防 60；供给升温 模拟、知识问答。",
+    "cases": {
+      "good": [
+        {
+          "name": "我有一间猪肉档",
+          "verdict": "又热又好：曝光与口碑同时在线",
+          "track": "模拟经营",
+          "heat": 395.0,
+          "rating": 8.5,
+          "rank": 2,
+          "off_period": false,
+          "period_label": "本期",
+          "source_label": "TapTap 制造每日快报",
+          "url": "https://www.taptap.cn/moment/838207371497963955"
+        },
+        {
+          "name": "第 3 名（名称未可靠还原）",
+          "verdict": "曝光跑通：先拿到了被看见的机会",
+          "track": "角色扮演修仙",
+          "heat": 214.0,
+          "rating": null,
+          "rank": 3,
+          "off_period": false,
+          "period_label": "本期",
+          "source_label": "TapTap 制造每日快报",
+          "url": "https://www.taptap.cn/moment/838207371497963955"
+        },
+        {
+          "name": "第 4 名（名称未可靠还原）",
+          "verdict": "曝光跑通：先拿到了被看见的机会",
+          "track": "模拟经营",
+          "heat": 211.0,
+          "rating": null,
+          "rank": 4,
+          "off_period": false,
+          "period_label": "本期",
+          "source_label": "TapTap 制造每日快报",
+          "url": "https://www.taptap.cn/moment/838207371497963955"
+        }
+      ],
+      "bad": [
+        {
+          "name": "深渊猎宝人",
+          "verdict": "拿到曝光却没接住口碑",
+          "track": "角色扮演修仙",
+          "heat": 408.0,
+          "rating": 6.0,
+          "rank": 1,
+          "off_period": false,
+          "period_label": "本期",
+          "source_label": "TapTap 制造每日快报",
+          "url": "https://www.taptap.cn/moment/838207371497963955"
+        },
+        {
+          "name": "太虚图局",
+          "verdict": "质量在线，分发没打开",
+          "track": "知识益智",
+          "heat": 58.0,
+          "rating": 8.6,
+          "rank": 17,
+          "off_period": false,
+          "period_label": "本期",
+          "source_label": "TapTap 制造每日快报",
+          "url": "https://www.taptap.cn/moment/838207371497963955"
+        },
+        {
+          "name": "第 59 名（名称未可靠还原）",
+          "verdict": "连被点开评价的机会都没拿到",
+          "track": "模拟经营",
+          "heat": 0.0,
+          "rating": null,
+          "rank": 59,
+          "off_period": false,
+          "period_label": "本期",
+          "source_label": "TapTap 制造每日快报",
+          "url": "https://www.taptap.cn/moment/838207371497963955"
+        }
+      ],
+      "has_heat": true,
+      "off_period_count": 0,
+      "method": "以下归因基于公开可观测指标（热度、排名、评分、评论数、标签、赛道供给与头部命中效率）做推断，不是平台官方结论。制造频道每日快报的榜单是连写文本，名称与作者无法 100% 可靠切分，未匹配到人工核对清单的作品一律匿名标注，避免把错名当成真实作品。",
+      "coverage_note": "本期含完整快报热度口径，案例取自本期榜单。"
+    },
+    "sources": [
+      {
+        "label": "TapTap 制造 · 每日快报（2026-08-16）",
+        "url": "https://www.taptap.cn/moment/838207371497963955",
+        "kind": "官方社区快报",
+        "records": 60,
+        "pages": 1,
+        "note": "官方社区发布的当日全量新品榜单，含排名、热度、评论数、评分与标签；是本站热度类指标的唯一来源。"
+      }
+    ]
   },
   "2026-W35": {
     "week": "2026-W35",
@@ -58,7 +150,99 @@
       "本周机会分前三：策略塔防 76、模拟经营 73、知识益智 70。",
       "本期数据完整度不足一半，结论请当作方向参考而非定论；接入在线采集后会自动补齐。"
     ],
-    "brief": "覆盖 1/7 天、53 条记录，完整度 14%；机会分前三 策略塔防 76、模拟经营 73、知识益智 70；供给升温 动作、休闲。"
+    "brief": "覆盖 1/7 天、53 条记录，完整度 14%；机会分前三 策略塔防 76、模拟经营 73、知识益智 70；供给升温 动作、休闲。",
+    "cases": {
+      "good": [
+        {
+          "name": "成了个语：成语消消消",
+          "verdict": "又热又好：曝光与口碑同时在线",
+          "track": "轻休闲街机",
+          "heat": 367.0,
+          "rating": 10.0,
+          "rank": 4,
+          "off_period": false,
+          "period_label": "本期",
+          "source_label": "TapTap 制造每日快报",
+          "url": "https://www.taptap.cn/moment/842321158249382350"
+        },
+        {
+          "name": "末日100天",
+          "verdict": "又热又好：曝光与口碑同时在线",
+          "track": "生存冒险",
+          "heat": 789.0,
+          "rating": 9.6,
+          "rank": 1,
+          "off_period": false,
+          "period_label": "本期",
+          "source_label": "TapTap 制造每日快报",
+          "url": "https://www.taptap.cn/moment/842321158249382350"
+        },
+        {
+          "name": "肉鸽井字棋",
+          "verdict": "又热又好：曝光与口碑同时在线",
+          "track": "知识益智",
+          "heat": 336.0,
+          "rating": 9.3,
+          "rank": 5,
+          "off_period": false,
+          "period_label": "本期",
+          "source_label": "TapTap 制造每日快报",
+          "url": "https://www.taptap.cn/moment/842321158249382350"
+        }
+      ],
+      "bad": [
+        {
+          "name": "第 53 名（名称未可靠还原）",
+          "verdict": "连被点开评价的机会都没拿到",
+          "track": "动作Roguelike",
+          "heat": 0.0,
+          "rating": null,
+          "rank": 53,
+          "off_period": false,
+          "period_label": "本期",
+          "source_label": "TapTap 制造每日快报",
+          "url": "https://www.taptap.cn/moment/842321158249382350"
+        },
+        {
+          "name": "第 52 名（名称未可靠还原）",
+          "verdict": "连被点开评价的机会都没拿到",
+          "track": "模拟经营",
+          "heat": 0.0,
+          "rating": null,
+          "rank": 52,
+          "off_period": false,
+          "period_label": "本期",
+          "source_label": "TapTap 制造每日快报",
+          "url": "https://www.taptap.cn/moment/842321158249382350"
+        },
+        {
+          "name": "深渊猎宝人",
+          "verdict": "拿到曝光却没接住口碑",
+          "track": "角色扮演修仙",
+          "heat": 408.0,
+          "rating": 6.0,
+          "rank": 1,
+          "off_period": true,
+          "period_label": "2026-08-16 快报（跨期参考）",
+          "source_label": "TapTap 制造每日快报",
+          "url": "https://www.taptap.cn/moment/838207371497963955"
+        }
+      ],
+      "has_heat": true,
+      "off_period_count": 1,
+      "method": "以下归因基于公开可观测指标（热度、排名、评分、评论数、标签、赛道供给与头部命中效率）做推断，不是平台官方结论。制造频道每日快报的榜单是连写文本，名称与作者无法 100% 可靠切分，未匹配到人工核对清单的作品一律匿名标注，避免把错名当成真实作品。",
+      "coverage_note": "本期含完整快报热度口径，案例取自本期榜单。"
+    },
+    "sources": [
+      {
+        "label": "TapTap 制造 · 每日快报（2026-08-27）",
+        "url": "https://www.taptap.cn/moment/842321158249382350",
+        "kind": "官方社区快报",
+        "records": 53,
+        "pages": 1,
+        "note": "官方社区发布的当日全量新品榜单，含排名、热度、评论数、评分与标签；是本站热度类指标的唯一来源。"
+      }
+    ]
   },
   "2026-W46": {
     "week": "2026-W46",
@@ -84,7 +268,99 @@
       "供给退潮：模拟 -12、动作 -8、休闲 -8。退潮可能意味着口味转移，也可能意味着竞争变小。",
       "本期数据完整度不足一半，结论请当作方向参考而非定论；接入在线采集后会自动补齐。"
     ],
-    "brief": "覆盖 1/7 天、7 条记录，完整度 14%；机会分暂缺（热度样本不足），方向为经验估值；供给升温 教育。"
+    "brief": "覆盖 1/7 天、7 条记录，完整度 14%；机会分暂缺（热度样本不足），方向为经验估值；供给升温 教育。",
+    "cases": {
+      "good": [
+        {
+          "name": "成了个语：成语消消消",
+          "verdict": "又热又好：曝光与口碑同时在线",
+          "track": "轻休闲街机",
+          "heat": 367.0,
+          "rating": 10.0,
+          "rank": 4,
+          "off_period": true,
+          "period_label": "2026-08-27 快报（跨期参考）",
+          "source_label": "TapTap 制造每日快报",
+          "url": "https://www.taptap.cn/moment/842321158249382350"
+        },
+        {
+          "name": "末日100天",
+          "verdict": "又热又好：曝光与口碑同时在线",
+          "track": "生存冒险",
+          "heat": 789.0,
+          "rating": 9.6,
+          "rank": 1,
+          "off_period": true,
+          "period_label": "2026-08-27 快报（跨期参考）",
+          "source_label": "TapTap 制造每日快报",
+          "url": "https://www.taptap.cn/moment/842321158249382350"
+        },
+        {
+          "name": "肉鸽井字棋",
+          "verdict": "又热又好：曝光与口碑同时在线",
+          "track": "知识益智",
+          "heat": 336.0,
+          "rating": 9.3,
+          "rank": 5,
+          "off_period": true,
+          "period_label": "2026-08-27 快报（跨期参考）",
+          "source_label": "TapTap 制造每日快报",
+          "url": "https://www.taptap.cn/moment/842321158249382350"
+        }
+      ],
+      "bad": [
+        {
+          "name": "深渊猎宝人",
+          "verdict": "拿到曝光却没接住口碑",
+          "track": "角色扮演修仙",
+          "heat": 408.0,
+          "rating": 6.0,
+          "rank": 1,
+          "off_period": true,
+          "period_label": "2026-08-16 快报（跨期参考）",
+          "source_label": "TapTap 制造每日快报",
+          "url": "https://www.taptap.cn/moment/838207371497963955"
+        },
+        {
+          "name": "太虚图局",
+          "verdict": "质量在线，分发没打开",
+          "track": "知识益智",
+          "heat": 58.0,
+          "rating": 8.6,
+          "rank": 17,
+          "off_period": true,
+          "period_label": "2026-08-16 快报（跨期参考）",
+          "source_label": "TapTap 制造每日快报",
+          "url": "https://www.taptap.cn/moment/838207371497963955"
+        },
+        {
+          "name": "第 59 名（名称未可靠还原）",
+          "verdict": "连被点开评价的机会都没拿到",
+          "track": "模拟经营",
+          "heat": 0.0,
+          "rating": null,
+          "rank": 59,
+          "off_period": true,
+          "period_label": "2026-08-16 快报（跨期参考）",
+          "source_label": "TapTap 制造每日快报",
+          "url": "https://www.taptap.cn/moment/838207371497963955"
+        }
+      ],
+      "has_heat": false,
+      "off_period_count": 6,
+      "method": "以下归因基于公开可观测指标（热度、排名、评分、评论数、标签、赛道供给与头部命中效率）做推断，不是平台官方结论。制造频道每日快报的榜单是连写文本，名称与作者无法 100% 可靠切分，未匹配到人工核对清单的作品一律匿名标注，避免把错名当成真实作品。",
+      "coverage_note": "本期为轻量快照（无热度 / 评论口径），无法判定流量成败；以下标注「跨期参考」的案例来自含热度的历史快报，仅用于说明同类情形。"
+    },
+    "sources": [
+      {
+        "label": "TapTap 游戏日历（按上架日）",
+        "url": "https://www.taptap.cn/app-calendar/2026-11-13?mode=timeline&tab=calendar",
+        "kind": "站内页面",
+        "records": 7,
+        "pages": 1,
+        "note": "按上架日期列出的新品。轻量快照：只有上架信息、评分与标签，没有热度和评论，因此不参与流量类指标与机会分。"
+      }
+    ]
   },
   "2026-W47": {
     "week": "2026-W47",
@@ -109,7 +385,99 @@
       "供给升温：TapTap制造 +5、休闲 +2、益智 +1。升温赛道要留意拥挤。",
       "供给退潮：教育 -1。退潮可能意味着口味转移，也可能意味着竞争变小。"
     ],
-    "brief": "覆盖 4/7 天、19 条记录，完整度 57%；机会分暂缺（热度样本不足），方向为经验估值；供给升温 休闲。"
+    "brief": "覆盖 4/7 天、19 条记录，完整度 57%；机会分暂缺（热度样本不足），方向为经验估值；供给升温 休闲。",
+    "cases": {
+      "good": [
+        {
+          "name": "成了个语：成语消消消",
+          "verdict": "又热又好：曝光与口碑同时在线",
+          "track": "轻休闲街机",
+          "heat": 367.0,
+          "rating": 10.0,
+          "rank": 4,
+          "off_period": true,
+          "period_label": "2026-08-27 快报（跨期参考）",
+          "source_label": "TapTap 制造每日快报",
+          "url": "https://www.taptap.cn/moment/842321158249382350"
+        },
+        {
+          "name": "末日100天",
+          "verdict": "又热又好：曝光与口碑同时在线",
+          "track": "生存冒险",
+          "heat": 789.0,
+          "rating": 9.6,
+          "rank": 1,
+          "off_period": true,
+          "period_label": "2026-08-27 快报（跨期参考）",
+          "source_label": "TapTap 制造每日快报",
+          "url": "https://www.taptap.cn/moment/842321158249382350"
+        },
+        {
+          "name": "肉鸽井字棋",
+          "verdict": "又热又好：曝光与口碑同时在线",
+          "track": "知识益智",
+          "heat": 336.0,
+          "rating": 9.3,
+          "rank": 5,
+          "off_period": true,
+          "period_label": "2026-08-27 快报（跨期参考）",
+          "source_label": "TapTap 制造每日快报",
+          "url": "https://www.taptap.cn/moment/842321158249382350"
+        }
+      ],
+      "bad": [
+        {
+          "name": "深渊猎宝人",
+          "verdict": "拿到曝光却没接住口碑",
+          "track": "角色扮演修仙",
+          "heat": 408.0,
+          "rating": 6.0,
+          "rank": 1,
+          "off_period": true,
+          "period_label": "2026-08-16 快报（跨期参考）",
+          "source_label": "TapTap 制造每日快报",
+          "url": "https://www.taptap.cn/moment/838207371497963955"
+        },
+        {
+          "name": "太虚图局",
+          "verdict": "质量在线，分发没打开",
+          "track": "知识益智",
+          "heat": 58.0,
+          "rating": 8.6,
+          "rank": 17,
+          "off_period": true,
+          "period_label": "2026-08-16 快报（跨期参考）",
+          "source_label": "TapTap 制造每日快报",
+          "url": "https://www.taptap.cn/moment/838207371497963955"
+        },
+        {
+          "name": "第 59 名（名称未可靠还原）",
+          "verdict": "连被点开评价的机会都没拿到",
+          "track": "模拟经营",
+          "heat": 0.0,
+          "rating": null,
+          "rank": 59,
+          "off_period": true,
+          "period_label": "2026-08-16 快报（跨期参考）",
+          "source_label": "TapTap 制造每日快报",
+          "url": "https://www.taptap.cn/moment/838207371497963955"
+        }
+      ],
+      "has_heat": false,
+      "off_period_count": 6,
+      "method": "以下归因基于公开可观测指标（热度、排名、评分、评论数、标签、赛道供给与头部命中效率）做推断，不是平台官方结论。制造频道每日快报的榜单是连写文本，名称与作者无法 100% 可靠切分，未匹配到人工核对清单的作品一律匿名标注，避免把错名当成真实作品。",
+      "coverage_note": "本期为轻量快照（无热度 / 评论口径），无法判定流量成败；以下标注「跨期参考」的案例来自含热度的历史快报，仅用于说明同类情形。"
+    },
+    "sources": [
+      {
+        "label": "TapTap 游戏日历（按上架日）",
+        "url": "https://www.taptap.cn/app-calendar/2026-11-22?mode=timeline&tab=calendar",
+        "kind": "站内页面",
+        "records": 19,
+        "pages": 4,
+        "note": "按上架日期列出的新品。轻量快照：只有上架信息、评分与标签，没有热度和评论，因此不参与流量类指标与机会分。"
+      }
+    ]
   },
   "2026-W49": {
     "week": "2026-W49",
@@ -135,6 +503,114 @@
       "供给退潮：益智 -1、Roguelike -1、放置 -1。退潮可能意味着口味转移，也可能意味着竞争变小。",
       "本期数据完整度不足一半，结论请当作方向参考而非定论；接入在线采集后会自动补齐。"
     ],
-    "brief": "覆盖 3/7 天、52 条记录，完整度 43%；机会分暂缺（热度样本不足），方向为经验估值；供给升温 模拟经营。"
+    "brief": "覆盖 3/7 天、52 条记录，完整度 43%；机会分暂缺（热度样本不足），方向为经验估值；供给升温 模拟经营。",
+    "cases": {
+      "good": [
+        {
+          "name": "成了个语：成语消消消",
+          "verdict": "又热又好：曝光与口碑同时在线",
+          "track": "轻休闲街机",
+          "heat": 367.0,
+          "rating": 10.0,
+          "rank": 4,
+          "off_period": true,
+          "period_label": "2026-08-27 快报（跨期参考）",
+          "source_label": "TapTap 制造每日快报",
+          "url": "https://www.taptap.cn/moment/842321158249382350"
+        },
+        {
+          "name": "末日100天",
+          "verdict": "又热又好：曝光与口碑同时在线",
+          "track": "生存冒险",
+          "heat": 789.0,
+          "rating": 9.6,
+          "rank": 1,
+          "off_period": true,
+          "period_label": "2026-08-27 快报（跨期参考）",
+          "source_label": "TapTap 制造每日快报",
+          "url": "https://www.taptap.cn/moment/842321158249382350"
+        },
+        {
+          "name": "肉鸽井字棋",
+          "verdict": "又热又好：曝光与口碑同时在线",
+          "track": "知识益智",
+          "heat": 336.0,
+          "rating": 9.3,
+          "rank": 5,
+          "off_period": true,
+          "period_label": "2026-08-27 快报（跨期参考）",
+          "source_label": "TapTap 制造每日快报",
+          "url": "https://www.taptap.cn/moment/842321158249382350"
+        }
+      ],
+      "bad": [
+        {
+          "name": "深渊猎宝人",
+          "verdict": "拿到曝光却没接住口碑",
+          "track": "角色扮演修仙",
+          "heat": 408.0,
+          "rating": 6.0,
+          "rank": 1,
+          "off_period": true,
+          "period_label": "2026-08-16 快报（跨期参考）",
+          "source_label": "TapTap 制造每日快报",
+          "url": "https://www.taptap.cn/moment/838207371497963955"
+        },
+        {
+          "name": "太虚图局",
+          "verdict": "质量在线，分发没打开",
+          "track": "知识益智",
+          "heat": 58.0,
+          "rating": 8.6,
+          "rank": 17,
+          "off_period": true,
+          "period_label": "2026-08-16 快报（跨期参考）",
+          "source_label": "TapTap 制造每日快报",
+          "url": "https://www.taptap.cn/moment/838207371497963955"
+        },
+        {
+          "name": "第 59 名（名称未可靠还原）",
+          "verdict": "连被点开评价的机会都没拿到",
+          "track": "模拟经营",
+          "heat": 0.0,
+          "rating": null,
+          "rank": 59,
+          "off_period": true,
+          "period_label": "2026-08-16 快报（跨期参考）",
+          "source_label": "TapTap 制造每日快报",
+          "url": "https://www.taptap.cn/moment/838207371497963955"
+        }
+      ],
+      "has_heat": false,
+      "off_period_count": 6,
+      "method": "以下归因基于公开可观测指标（热度、排名、评分、评论数、标签、赛道供给与头部命中效率）做推断，不是平台官方结论。制造频道每日快报的榜单是连写文本，名称与作者无法 100% 可靠切分，未匹配到人工核对清单的作品一律匿名标注，避免把错名当成真实作品。",
+      "coverage_note": "本期为轻量快照（无热度 / 评论口径），无法判定流量成败；以下标注「跨期参考」的案例来自含热度的历史快报，仅用于说明同类情形。"
+    },
+    "sources": [
+      {
+        "label": "TapTap 游戏日历（按上架日）",
+        "url": "https://www.taptap.cn/app-calendar/2026-12-05?mode=timeline&tab=calendar",
+        "kind": "站内页面",
+        "records": 11,
+        "pages": 3,
+        "note": "按上架日期列出的新品。轻量快照：只有上架信息、评分与标签，没有热度和评论，因此不参与流量类指标与机会分。"
+      },
+      {
+        "label": "TapTap 安卓榜单页 · /top/download",
+        "url": "https://www.taptap.cn/top/download?os=android",
+        "kind": "站内榜单",
+        "records": 23,
+        "pages": 1,
+        "note": "榜单页快照，含名次、评分与标签；来源标记：top/download。用于观察头部题材，不并入每日快报的热度口径。"
+      },
+      {
+        "label": "「TapTap制造」标签页",
+        "url": "https://www.taptap.cn/tag/TapTap%E5%88%B6%E9%80%A0",
+        "kind": "站内标签页",
+        "records": 18,
+        "pages": 1,
+        "note": "平台按「TapTap制造」标签聚合的作品列表，用于补充题材与评分样本；无热度口径。"
+      }
+    ]
   }
 }
