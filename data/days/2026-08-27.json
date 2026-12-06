@@ -1,0 +1,1210 @@
+{
+  "date": "2026-08-27",
+  "week": "2026-W35",
+  "week_start": "2026-08-24",
+  "week_end": "2026-08-30",
+  "records": [
+    {
+      "id": "daily-2026-08-27-1",
+      "name": "末日100天Paul",
+      "author": "",
+      "date": "2026-08-27",
+      "source": "daily_report",
+      "heat": 789.0,
+      "comments": 13,
+      "rating": 9.6,
+      "followers": null,
+      "tags": [
+        "策略",
+        "模拟经营",
+        "生存",
+        "末日"
+      ],
+      "track": "生存冒险",
+      "tracks": [
+        "生存冒险",
+        "策略塔防",
+        "模拟经营"
+      ],
+      "rank": 1,
+      "url": "https://www.taptap.cn/moment/842321158249382350",
+      "name_confidence": "low"
+    },
+    {
+      "id": "daily-2026-08-27-2",
+      "name": "家里快供不起我在外面上班了飙时网络",
+      "author": "",
+      "date": "2026-08-27",
+      "source": "daily_report",
+      "heat": 482.0,
+      "comments": 8,
+      "rating": 7.8,
+      "followers": null,
+      "tags": [
+        "模拟"
+      ],
+      "track": "模拟经营",
+      "tracks": [
+        "模拟经营"
+      ],
+      "rank": 2,
+      "url": "https://www.taptap.cn/moment/842321158249382350",
+      "name_confidence": "low"
+    },
+    {
+      "id": "daily-2026-08-27-3",
+      "name": "像素佣兵团小林",
+      "author": "",
+      "date": "2026-08-27",
+      "source": "daily_report",
+      "heat": 405.0,
+      "comments": 18,
+      "rating": 7.9,
+      "followers": null,
+      "tags": [
+        "动作"
+      ],
+      "track": "动作Roguelike",
+      "tracks": [
+        "动作Roguelike"
+      ],
+      "rank": 3,
+      "url": "https://www.taptap.cn/moment/842321158249382350",
+      "name_confidence": "low"
+    },
+    {
+      "id": "daily-2026-08-27-4",
+      "name": "成了个语：成语消消消TBS",
+      "author": "",
+      "date": "2026-08-27",
+      "source": "daily_report",
+      "heat": 367.0,
+      "comments": 5,
+      "rating": 10.0,
+      "followers": null,
+      "tags": [
+        "休闲"
+      ],
+      "track": "轻休闲街机",
+      "tracks": [
+        "轻休闲街机"
+      ],
+      "rank": 4,
+      "url": "https://www.taptap.cn/moment/842321158249382350",
+      "name_confidence": "low"
+    },
+    {
+      "id": "daily-2026-08-27-5",
+      "name": "肉鸽井字棋菜",
+      "author": "",
+      "date": "2026-08-27",
+      "source": "daily_report",
+      "heat": 336.0,
+      "comments": 8,
+      "rating": 9.3,
+      "followers": null,
+      "tags": [
+        "知识问答"
+      ],
+      "track": "知识益智",
+      "tracks": [
+        "知识益智"
+      ],
+      "rank": 5,
+      "url": "https://www.taptap.cn/moment/842321158249382350",
+      "name_confidence": "low"
+    },
+    {
+      "id": "daily-2026-08-27-6",
+      "name": "翡翠天眼：赌石人生追梦",
+      "author": "",
+      "date": "2026-08-27",
+      "source": "daily_report",
+      "heat": 308.0,
+      "comments": 1,
+      "rating": null,
+      "followers": null,
+      "tags": [
+        "模拟"
+      ],
+      "track": "模拟经营",
+      "tracks": [
+        "模拟经营"
+      ],
+      "rank": 6,
+      "url": "https://www.taptap.cn/moment/842321158249382350",
+      "name_confidence": "low"
+    },
+    {
+      "id": "daily-2026-08-27-7",
+      "name": "我的出租车公司士一月",
+      "author": "",
+      "date": "2026-08-27",
+      "source": "daily_report",
+      "heat": 276.0,
+      "comments": 1,
+      "rating": null,
+      "followers": null,
+      "tags": [
+        "模拟"
+      ],
+      "track": "模拟经营",
+      "tracks": [
+        "模拟经营"
+      ],
+      "rank": 7,
+      "url": "https://www.taptap.cn/moment/842321158249382350",
+      "name_confidence": "low"
+    },
+    {
+      "id": "daily-2026-08-27-8",
+      "name": "集卡修仙小懒猪",
+      "author": "",
+      "date": "2026-08-27",
+      "source": "daily_report",
+      "heat": 215.0,
+      "comments": 3,
+      "rating": null,
+      "followers": null,
+      "tags": [
+        "卡牌"
+      ],
+      "track": "策略塔防",
+      "tracks": [
+        "策略塔防"
+      ],
+      "rank": 8,
+      "url": "https://www.taptap.cn/moment/842321158249382350",
+      "name_confidence": "low"
+    },
+    {
+      "id": "daily-2026-08-27-9",
+      "name": "完美清洁公司SuperJellyCat",
+      "author": "",
+      "date": "2026-08-27",
+      "source": "daily_report",
+      "heat": 207.0,
+      "comments": 6,
+      "rating": 8.9,
+      "followers": null,
+      "tags": [
+        "休闲"
+      ],
+      "track": "轻休闲街机",
+      "tracks": [
+        "轻休闲街机"
+      ],
+      "rank": 9,
+      "url": "https://www.taptap.cn/moment/842321158249382350",
+      "name_confidence": "low"
+    },
+    {
+      "id": "daily-2026-08-27-10",
+      "name": "六道轮回：无尽神器梨花院落溶溶月",
+      "author": "",
+      "date": "2026-08-27",
+      "source": "daily_report",
+      "heat": 187.0,
+      "comments": 8,
+      "rating": 7.5,
+      "followers": null,
+      "tags": [
+        "动作"
+      ],
+      "track": "动作Roguelike",
+      "tracks": [
+        "动作Roguelike"
+      ],
+      "rank": 10,
+      "url": "https://www.taptap.cn/moment/842321158249382350",
+      "name_confidence": "low"
+    },
+    {
+      "id": "daily-2026-08-27-11",
+      "name": "僵尸保卫战**",
+      "author": "",
+      "date": "2026-08-27",
+      "source": "daily_report",
+      "heat": 164.0,
+      "comments": 0,
+      "rating": null,
+      "followers": null,
+      "tags": [
+        "策略"
+      ],
+      "track": "策略塔防",
+      "tracks": [
+        "策略塔防"
+      ],
+      "rank": 11,
+      "url": "https://www.taptap.cn/moment/842321158249382350",
+      "name_confidence": "low"
+    },
+    {
+      "id": "daily-2026-08-27-12",
+      "name": "传说大陆陈羽",
+      "author": "",
+      "date": "2026-08-27",
+      "source": "daily_report",
+      "heat": 151.0,
+      "comments": 2,
+      "rating": null,
+      "followers": null,
+      "tags": [
+        "角色扮演"
+      ],
+      "track": "角色扮演修仙",
+      "tracks": [
+        "角色扮演修仙"
+      ],
+      "rank": 12,
+      "url": "https://www.taptap.cn/moment/842321158249382350",
+      "name_confidence": "low"
+    },
+    {
+      "id": "daily-2026-08-27-13",
+      "name": "祖宗保佑随便玩玩",
+      "author": "",
+      "date": "2026-08-27",
+      "source": "daily_report",
+      "heat": 137.0,
+      "comments": 2,
+      "rating": null,
+      "followers": null,
+      "tags": [
+        "模拟"
+      ],
+      "track": "模拟经营",
+      "tracks": [
+        "模拟经营"
+      ],
+      "rank": 13,
+      "url": "https://www.taptap.cn/moment/842321158249382350",
+      "name_confidence": "low"
+    },
+    {
+      "id": "daily-2026-08-27-14",
+      "name": "垂钓人生熙小青",
+      "author": "",
+      "date": "2026-08-27",
+      "source": "daily_report",
+      "heat": 118.0,
+      "comments": 1,
+      "rating": null,
+      "followers": null,
+      "tags": [
+        "模拟"
+      ],
+      "track": "模拟经营",
+      "tracks": [
+        "模拟经营"
+      ],
+      "rank": 14,
+      "url": "https://www.taptap.cn/moment/842321158249382350",
+      "name_confidence": "low"
+    },
+    {
+      "id": "daily-2026-08-27-15",
+      "name": "仙途宗门无情",
+      "author": "",
+      "date": "2026-08-27",
+      "source": "daily_report",
+      "heat": 103.0,
+      "comments": 2,
+      "rating": null,
+      "followers": null,
+      "tags": [
+        "角色扮演"
+      ],
+      "track": "角色扮演修仙",
+      "tracks": [
+        "角色扮演修仙"
+      ],
+      "rank": 15,
+      "url": "https://www.taptap.cn/moment/842321158249382350",
+      "name_confidence": "low"
+    },
+    {
+      "id": "daily-2026-08-27-16",
+      "name": "怪兽分解模拟器沫沫",
+      "author": "",
+      "date": "2026-08-27",
+      "source": "daily_report",
+      "heat": 102.0,
+      "comments": 3,
+      "rating": null,
+      "followers": null,
+      "tags": [
+        "休闲"
+      ],
+      "track": "轻休闲街机",
+      "tracks": [
+        "轻休闲街机"
+      ],
+      "rank": 16,
+      "url": "https://www.taptap.cn/moment/842321158249382350",
+      "name_confidence": "low"
+    },
+    {
+      "id": "daily-2026-08-27-17",
+      "name": "平凡人生：家庭与股市—",
+      "author": "",
+      "date": "2026-08-27",
+      "source": "daily_report",
+      "heat": 98.0,
+      "comments": 1,
+      "rating": null,
+      "followers": null,
+      "tags": [
+        "模拟"
+      ],
+      "track": "模拟经营",
+      "tracks": [
+        "模拟经营"
+      ],
+      "rank": 17,
+      "url": "https://www.taptap.cn/moment/842321158249382350",
+      "name_confidence": "low"
+    },
+    {
+      "id": "daily-2026-08-27-18",
+      "name": "翻转翻转再翻转！窗神",
+      "author": "",
+      "date": "2026-08-27",
+      "source": "daily_report",
+      "heat": 98.0,
+      "comments": 0,
+      "rating": null,
+      "followers": null,
+      "tags": [
+        "休闲"
+      ],
+      "track": "轻休闲街机",
+      "tracks": [
+        "轻休闲街机"
+      ],
+      "rank": 18,
+      "url": "https://www.taptap.cn/moment/842321158249382350",
+      "name_confidence": "low"
+    },
+    {
+      "id": "daily-2026-08-27-19",
+      "name": "七宗罪七美德测试在于",
+      "author": "",
+      "date": "2026-08-27",
+      "source": "daily_report",
+      "heat": 84.0,
+      "comments": 1,
+      "rating": null,
+      "followers": null,
+      "tags": [
+        "益智"
+      ],
+      "track": "知识益智",
+      "tracks": [
+        "知识益智"
+      ],
+      "rank": 19,
+      "url": "https://www.taptap.cn/moment/842321158249382350",
+      "name_confidence": "low"
+    },
+    {
+      "id": "daily-2026-08-27-20",
+      "name": "摸鱼跑团COC：无名剧团氪不改命",
+      "author": "",
+      "date": "2026-08-27",
+      "source": "daily_report",
+      "heat": 75.0,
+      "comments": 1,
+      "rating": null,
+      "followers": null,
+      "tags": [
+        "角色扮演"
+      ],
+      "track": "角色扮演修仙",
+      "tracks": [
+        "角色扮演修仙"
+      ],
+      "rank": 20,
+      "url": "https://www.taptap.cn/moment/842321158249382350",
+      "name_confidence": "low"
+    },
+    {
+      "id": "daily-2026-08-27-21",
+      "name": "AI公司模拟国服第一女枪",
+      "author": "",
+      "date": "2026-08-27",
+      "source": "daily_report",
+      "heat": 74.0,
+      "comments": 1,
+      "rating": null,
+      "followers": null,
+      "tags": [
+        "策略"
+      ],
+      "track": "策略塔防",
+      "tracks": [
+        "策略塔防"
+      ],
+      "rank": 21,
+      "url": "https://www.taptap.cn/moment/842321158249382350",
+      "name_confidence": "low"
+    },
+    {
+      "id": "daily-2026-08-27-22",
+      "name": "弹球勇者RPG乘着光",
+      "author": "",
+      "date": "2026-08-27",
+      "source": "daily_report",
+      "heat": 69.0,
+      "comments": 2,
+      "rating": null,
+      "followers": null,
+      "tags": [
+        "角色扮演"
+      ],
+      "track": "角色扮演修仙",
+      "tracks": [
+        "角色扮演修仙"
+      ],
+      "rank": 22,
+      "url": "https://www.taptap.cn/moment/842321158249382350",
+      "name_confidence": "low"
+    },
+    {
+      "id": "daily-2026-08-27-23",
+      "name": "西厢没空常山赵子虎",
+      "author": "",
+      "date": "2026-08-27",
+      "source": "daily_report",
+      "heat": 63.0,
+      "comments": 1,
+      "rating": null,
+      "followers": null,
+      "tags": [
+        "冒险"
+      ],
+      "track": "生存冒险",
+      "tracks": [
+        "生存冒险"
+      ],
+      "rank": 23,
+      "url": "https://www.taptap.cn/moment/842321158249382350",
+      "name_confidence": "low"
+    },
+    {
+      "id": "daily-2026-08-27-24",
+      "name": "冻土余生番番",
+      "author": "",
+      "date": "2026-08-27",
+      "source": "daily_report",
+      "heat": 62.0,
+      "comments": 0,
+      "rating": null,
+      "followers": null,
+      "tags": [
+        "模拟"
+      ],
+      "track": "模拟经营",
+      "tracks": [
+        "模拟经营"
+      ],
+      "rank": 24,
+      "url": "https://www.taptap.cn/moment/842321158249382350",
+      "name_confidence": "low"
+    },
+    {
+      "id": "daily-2026-08-27-25",
+      "name": "甜心餐厅沐木工作室",
+      "author": "",
+      "date": "2026-08-27",
+      "source": "daily_report",
+      "heat": 61.0,
+      "comments": 0,
+      "rating": null,
+      "followers": null,
+      "tags": [
+        "模拟"
+      ],
+      "track": "模拟经营",
+      "tracks": [
+        "模拟经营"
+      ],
+      "rank": 25,
+      "url": "https://www.taptap.cn/moment/842321158249382350",
+      "name_confidence": "low"
+    },
+    {
+      "id": "daily-2026-08-27-26",
+      "name": "合乎周礼的战争清风慕竹",
+      "author": "",
+      "date": "2026-08-27",
+      "source": "daily_report",
+      "heat": 57.0,
+      "comments": 0,
+      "rating": null,
+      "followers": null,
+      "tags": [
+        "策略"
+      ],
+      "track": "策略塔防",
+      "tracks": [
+        "策略塔防"
+      ],
+      "rank": 26,
+      "url": "https://www.taptap.cn/moment/842321158249382350",
+      "name_confidence": "low"
+    },
+    {
+      "id": "daily-2026-08-27-27",
+      "name": "岛工坊墨白",
+      "author": "",
+      "date": "2026-08-27",
+      "source": "daily_report",
+      "heat": 54.0,
+      "comments": 0,
+      "rating": null,
+      "followers": null,
+      "tags": [
+        "模拟"
+      ],
+      "track": "模拟经营",
+      "tracks": [
+        "模拟经营"
+      ],
+      "rank": 27,
+      "url": "https://www.taptap.cn/moment/842321158249382350",
+      "name_confidence": "low"
+    },
+    {
+      "id": "daily-2026-08-27-28",
+      "name": "霓虹断层咖小北",
+      "author": "",
+      "date": "2026-08-27",
+      "source": "daily_report",
+      "heat": 53.0,
+      "comments": 2,
+      "rating": null,
+      "followers": null,
+      "tags": [
+        "动作"
+      ],
+      "track": "动作Roguelike",
+      "tracks": [
+        "动作Roguelike"
+      ],
+      "rank": 28,
+      "url": "https://www.taptap.cn/moment/842321158249382350",
+      "name_confidence": "low"
+    },
+    {
+      "id": "daily-2026-08-27-29",
+      "name": "躲避大师ZOCUHER",
+      "author": "",
+      "date": "2026-08-27",
+      "source": "daily_report",
+      "heat": 53.0,
+      "comments": 3,
+      "rating": null,
+      "followers": null,
+      "tags": [
+        "街机"
+      ],
+      "track": "轻休闲街机",
+      "tracks": [
+        "轻休闲街机"
+      ],
+      "rank": 29,
+      "url": "https://www.taptap.cn/moment/842321158249382350",
+      "name_confidence": "low"
+    },
+    {
+      "id": "daily-2026-08-27-30",
+      "name": "迷雾守望者孙大圣",
+      "author": "",
+      "date": "2026-08-27",
+      "source": "daily_report",
+      "heat": 49.0,
+      "comments": 0,
+      "rating": null,
+      "followers": null,
+      "tags": [
+        "策略"
+      ],
+      "track": "策略塔防",
+      "tracks": [
+        "策略塔防"
+      ],
+      "rank": 30,
+      "url": "https://www.taptap.cn/moment/842321158249382350",
+      "name_confidence": "low"
+    },
+    {
+      "id": "daily-2026-08-27-31",
+      "name": "暖心护理诊所炸毛的鱼",
+      "author": "",
+      "date": "2026-08-27",
+      "source": "daily_report",
+      "heat": 47.0,
+      "comments": 0,
+      "rating": null,
+      "followers": null,
+      "tags": [
+        "模拟"
+      ],
+      "track": "模拟经营",
+      "tracks": [
+        "模拟经营"
+      ],
+      "rank": 31,
+      "url": "https://www.taptap.cn/moment/842321158249382350",
+      "name_confidence": "low"
+    },
+    {
+      "id": "daily-2026-08-27-32",
+      "name": "冒险者杂货铺随心所煜",
+      "author": "",
+      "date": "2026-08-27",
+      "source": "daily_report",
+      "heat": 42.0,
+      "comments": 2,
+      "rating": null,
+      "followers": null,
+      "tags": [
+        "模拟"
+      ],
+      "track": "模拟经营",
+      "tracks": [
+        "模拟经营"
+      ],
+      "rank": 32,
+      "url": "https://www.taptap.cn/moment/842321158249382350",
+      "name_confidence": "low"
+    },
+    {
+      "id": "daily-2026-08-27-33",
+      "name": "枪枪爆头Chemical proper",
+      "author": "",
+      "date": "2026-08-27",
+      "source": "daily_report",
+      "heat": 41.0,
+      "comments": 4,
+      "rating": null,
+      "followers": null,
+      "tags": [
+        "街机"
+      ],
+      "track": "轻休闲街机",
+      "tracks": [
+        "轻休闲街机"
+      ],
+      "rank": 33,
+      "url": "https://www.taptap.cn/moment/842321158249382350",
+      "name_confidence": "low"
+    },
+    {
+      "id": "daily-2026-08-27-34",
+      "name": "脑子别乱盯紧它null_振",
+      "author": "",
+      "date": "2026-08-27",
+      "source": "daily_report",
+      "heat": 41.0,
+      "comments": 2,
+      "rating": null,
+      "followers": null,
+      "tags": [
+        "休闲"
+      ],
+      "track": "轻休闲街机",
+      "tracks": [
+        "轻休闲街机"
+      ],
+      "rank": 34,
+      "url": "https://www.taptap.cn/moment/842321158249382350",
+      "name_confidence": "low"
+    },
+    {
+      "id": "daily-2026-08-27-35",
+      "name": "我要成为漫画家明天就忘记我...",
+      "author": "",
+      "date": "2026-08-27",
+      "source": "daily_report",
+      "heat": 38.0,
+      "comments": 1,
+      "rating": null,
+      "followers": null,
+      "tags": [
+        "冒险"
+      ],
+      "track": "生存冒险",
+      "tracks": [
+        "生存冒险"
+      ],
+      "rank": 35,
+      "url": "https://www.taptap.cn/moment/842321158249382350",
+      "name_confidence": "low"
+    },
+    {
+      "id": "daily-2026-08-27-36",
+      "name": "星河列车捏a÷",
+      "author": "",
+      "date": "2026-08-27",
+      "source": "daily_report",
+      "heat": 36.0,
+      "comments": 1,
+      "rating": null,
+      "followers": null,
+      "tags": [
+        "动作"
+      ],
+      "track": "动作Roguelike",
+      "tracks": [
+        "动作Roguelike"
+      ],
+      "rank": 36,
+      "url": "https://www.taptap.cn/moment/842321158249382350",
+      "name_confidence": "low"
+    },
+    {
+      "id": "daily-2026-08-27-37",
+      "name": "零点档案局清水",
+      "author": "",
+      "date": "2026-08-27",
+      "source": "daily_report",
+      "heat": 36.0,
+      "comments": 0,
+      "rating": null,
+      "followers": null,
+      "tags": [
+        "冒险"
+      ],
+      "track": "生存冒险",
+      "tracks": [
+        "生存冒险"
+      ],
+      "rank": 37,
+      "url": "https://www.taptap.cn/moment/842321158249382350",
+      "name_confidence": "low"
+    },
+    {
+      "id": "daily-2026-08-27-38",
+      "name": "她自渡山海MoJ",
+      "author": "",
+      "date": "2026-08-27",
+      "source": "daily_report",
+      "heat": 35.0,
+      "comments": 1,
+      "rating": null,
+      "followers": null,
+      "tags": [
+        "角色扮演"
+      ],
+      "track": "角色扮演修仙",
+      "tracks": [
+        "角色扮演修仙"
+      ],
+      "rank": 38,
+      "url": "https://www.taptap.cn/moment/842321158249382350",
+      "name_confidence": "low"
+    },
+    {
+      "id": "daily-2026-08-27-39",
+      "name": "买瓜游戏瓶中岁月",
+      "author": "",
+      "date": "2026-08-27",
+      "source": "daily_report",
+      "heat": 35.0,
+      "comments": 0,
+      "rating": null,
+      "followers": null,
+      "tags": [
+        "动作"
+      ],
+      "track": "动作Roguelike",
+      "tracks": [
+        "动作Roguelike"
+      ],
+      "rank": 39,
+      "url": "https://www.taptap.cn/moment/842321158249382350",
+      "name_confidence": "low"
+    },
+    {
+      "id": "daily-2026-08-27-40",
+      "name": "单车冒险手机用户55435961",
+      "author": "",
+      "date": "2026-08-27",
+      "source": "daily_report",
+      "heat": 34.0,
+      "comments": 0,
+      "rating": null,
+      "followers": null,
+      "tags": [
+        "竞速"
+      ],
+      "track": "轻休闲街机",
+      "tracks": [
+        "轻休闲街机"
+      ],
+      "rank": 40,
+      "url": "https://www.taptap.cn/moment/842321158249382350",
+      "name_confidence": "low"
+    },
+    {
+      "id": "daily-2026-08-27-41",
+      "name": "怀旧挖宝矿工User46",
+      "author": "",
+      "date": "2026-08-27",
+      "source": "daily_report",
+      "heat": 33.0,
+      "comments": 2,
+      "rating": null,
+      "followers": null,
+      "tags": [
+        "街机"
+      ],
+      "track": "轻休闲街机",
+      "tracks": [
+        "轻休闲街机"
+      ],
+      "rank": 41,
+      "url": "https://www.taptap.cn/moment/842321158249382350",
+      "name_confidence": "low"
+    },
+    {
+      "id": "daily-2026-08-27-42",
+      "name": "萌趣贪吃蛇沐木工作室",
+      "author": "",
+      "date": "2026-08-27",
+      "source": "daily_report",
+      "heat": 31.0,
+      "comments": 0,
+      "rating": null,
+      "followers": null,
+      "tags": [
+        "休闲"
+      ],
+      "track": "轻休闲街机",
+      "tracks": [
+        "轻休闲街机"
+      ],
+      "rank": 42,
+      "url": "https://www.taptap.cn/moment/842321158249382350",
+      "name_confidence": "low"
+    },
+    {
+      "id": "daily-2026-08-27-43",
+      "name": "报告老板，摸鱼大作战桃白白桃",
+      "author": "",
+      "date": "2026-08-27",
+      "source": "daily_report",
+      "heat": 31.0,
+      "comments": 0,
+      "rating": null,
+      "followers": null,
+      "tags": [
+        "街机"
+      ],
+      "track": "轻休闲街机",
+      "tracks": [
+        "轻休闲街机"
+      ],
+      "rank": 43,
+      "url": "https://www.taptap.cn/moment/842321158249382350",
+      "name_confidence": "low"
+    },
+    {
+      "id": "daily-2026-08-27-44",
+      "name": "炮台对决末语灵神",
+      "author": "",
+      "date": "2026-08-27",
+      "source": "daily_report",
+      "heat": 31.0,
+      "comments": 0,
+      "rating": null,
+      "followers": null,
+      "tags": [
+        "动作"
+      ],
+      "track": "动作Roguelike",
+      "tracks": [
+        "动作Roguelike"
+      ],
+      "rank": 44,
+      "url": "https://www.taptap.cn/moment/842321158249382350",
+      "name_confidence": "low"
+    },
+    {
+      "id": "daily-2026-08-27-45",
+      "name": "棋术争锋油画",
+      "author": "",
+      "date": "2026-08-27",
+      "source": "daily_report",
+      "heat": 27.0,
+      "comments": 0,
+      "rating": null,
+      "followers": null,
+      "tags": [
+        "桌面和棋类"
+      ],
+      "track": "策略塔防",
+      "tracks": [
+        "策略塔防"
+      ],
+      "rank": 45,
+      "url": "https://www.taptap.cn/moment/842321158249382350",
+      "name_confidence": "low"
+    },
+    {
+      "id": "daily-2026-08-27-46",
+      "name": "霓虹疾驰阿开木木工作室",
+      "author": "",
+      "date": "2026-08-27",
+      "source": "daily_report",
+      "heat": 21.0,
+      "comments": 0,
+      "rating": null,
+      "followers": null,
+      "tags": [
+        "休闲"
+      ],
+      "track": "轻休闲街机",
+      "tracks": [
+        "轻休闲街机"
+      ],
+      "rank": 46,
+      "url": "https://www.taptap.cn/moment/842321158249382350",
+      "name_confidence": "low"
+    },
+    {
+      "id": "daily-2026-08-27-47",
+      "name": "里奥的冰火跑酷User379703992",
+      "author": "",
+      "date": "2026-08-27",
+      "source": "daily_report",
+      "heat": 21.0,
+      "comments": 0,
+      "rating": null,
+      "followers": null,
+      "tags": [
+        "休闲"
+      ],
+      "track": "轻休闲街机",
+      "tracks": [
+        "轻休闲街机"
+      ],
+      "rank": 47,
+      "url": "https://www.taptap.cn/moment/842321158249382350",
+      "name_confidence": "low"
+    },
+    {
+      "id": "daily-2026-08-27-48",
+      "name": "弹球对战大海龟",
+      "author": "",
+      "date": "2026-08-27",
+      "source": "daily_report",
+      "heat": 20.0,
+      "comments": 0,
+      "rating": null,
+      "followers": null,
+      "tags": [
+        "街机"
+      ],
+      "track": "轻休闲街机",
+      "tracks": [
+        "轻休闲街机"
+      ],
+      "rank": 48,
+      "url": "https://www.taptap.cn/moment/842321158249382350",
+      "name_confidence": "low"
+    },
+    {
+      "id": "daily-2026-08-27-49",
+      "name": "差评猎人吖暹",
+      "author": "",
+      "date": "2026-08-27",
+      "source": "daily_report",
+      "heat": 19.0,
+      "comments": 0,
+      "rating": null,
+      "followers": null,
+      "tags": [
+        "动作"
+      ],
+      "track": "动作Roguelike",
+      "tracks": [
+        "动作Roguelike"
+      ],
+      "rank": 49,
+      "url": "https://www.taptap.cn/moment/842321158249382350",
+      "name_confidence": "low"
+    },
+    {
+      "id": "daily-2026-08-27-50",
+      "name": "剧本觉醒·AI逆命小司",
+      "author": "",
+      "date": "2026-08-27",
+      "source": "daily_report",
+      "heat": 15.0,
+      "comments": 0,
+      "rating": null,
+      "followers": null,
+      "tags": [
+        "冒险"
+      ],
+      "track": "生存冒险",
+      "tracks": [
+        "生存冒险"
+      ],
+      "rank": 50,
+      "url": "https://www.taptap.cn/moment/842321158249382350",
+      "name_confidence": "low"
+    },
+    {
+      "id": "daily-2026-08-27-51",
+      "name": "糖果星球消消乐斌斌",
+      "author": "",
+      "date": "2026-08-27",
+      "source": "daily_report",
+      "heat": 14.0,
+      "comments": 0,
+      "rating": null,
+      "followers": null,
+      "tags": [
+        "知识问答"
+      ],
+      "track": "知识益智",
+      "tracks": [
+        "知识益智"
+      ],
+      "rank": 51,
+      "url": "https://www.taptap.cn/moment/842321158249382350",
+      "name_confidence": "low"
+    },
+    {
+      "id": "daily-2026-08-27-52",
+      "name": "渔场模拟器了秋",
+      "author": "",
+      "date": "2026-08-27",
+      "source": "daily_report",
+      "heat": 0.0,
+      "comments": 0,
+      "rating": null,
+      "followers": null,
+      "tags": [
+        "模拟"
+      ],
+      "track": "模拟经营",
+      "tracks": [
+        "模拟经营"
+      ],
+      "rank": 52,
+      "url": "https://www.taptap.cn/moment/842321158249382350",
+      "name_confidence": "low"
+    },
+    {
+      "id": "daily-2026-08-27-53",
+      "name": "潮汐战翼达罗斯风暴",
+      "author": "",
+      "date": "2026-08-27",
+      "source": "daily_report",
+      "heat": 0.0,
+      "comments": 0,
+      "rating": null,
+      "followers": null,
+      "tags": [
+        "动作"
+      ],
+      "track": "动作Roguelike",
+      "tracks": [
+        "动作Roguelike"
+      ],
+      "rank": 53,
+      "url": "https://www.taptap.cn/moment/842321158249382350",
+      "name_confidence": "low"
+    }
+  ],
+  "count": 53,
+  "daily_count": 53,
+  "complete": true,
+  "kind": "daily_report",
+  "sources": [
+    "daily_report"
+  ],
+  "stats": {
+    "new": 53,
+    "median": 54,
+    "mean": 112,
+    "peak": 789,
+    "open_rate": 0.13,
+    "zero_rate": 0.43,
+    "heat_days": 53,
+    "official": true
+  },
+  "category_map": {
+    "模拟": 12,
+    "动作": 8,
+    "休闲": 8,
+    "策略": 5,
+    "角色扮演": 5,
+    "街机": 5,
+    "冒险": 4,
+    "知识问答": 2,
+    "卡牌": 1,
+    "益智": 1,
+    "竞速": 1,
+    "桌面和棋类": 1
+  },
+  "highlights": [
+    {
+      "name": "末日100天",
+      "date": "2026-08-27",
+      "rating": 9.6,
+      "heat": 789,
+      "tags": "策略·模拟经营·生存·末日",
+      "note": "当日唯一「又热又好」的真头部，全场热度第一"
+    },
+    {
+      "name": "家里快供不起我在外面上班了",
+      "date": "2026-08-27",
+      "rating": 7.8,
+      "heat": 482,
+      "tags": "模拟",
+      "note": "标题自带传播力的生活流模拟"
+    },
+    {
+      "name": "成了个语：成语消消消",
+      "date": "2026-08-27",
+      "rating": 10.0,
+      "heat": 367,
+      "tags": "休闲",
+      "note": "满分作品，证明轻量玩法也能做出惊喜"
+    },
+    {
+      "name": "肉鸽井字棋",
+      "date": "2026-08-27",
+      "rating": 9.3,
+      "heat": 336,
+      "tags": "知识问答",
+      "note": "当日知识问答仅 2 款，却打破「零头部魔咒」"
+    },
+    {
+      "name": "像素佣兵团",
+      "date": "2026-08-27",
+      "rating": 7.9,
+      "heat": 405,
+      "tags": "动作",
+      "note": "18 条评论，全场互动最猛"
+    },
+    {
+      "name": "完美清洁公司",
+      "date": "2026-08-27",
+      "rating": 8.9,
+      "heat": 207,
+      "tags": "休闲",
+      "note": "清理模拟类高分样本"
+    }
+  ],
+  "source_urls": [
+    "https://www.taptap.cn/moment/842321158249382350"
+  ]
+}

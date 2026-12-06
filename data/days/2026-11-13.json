@@ -1,0 +1,206 @@
+{
+  "date": "2026-11-13",
+  "week": "2026-W46",
+  "week_start": "2026-11-09",
+  "week_end": "2026-11-15",
+  "records": [
+    {
+      "id": "9000001",
+      "name": "三国:纸上谈兵",
+      "author": "",
+      "date": "2026-11-13",
+      "source": "calendar",
+      "heat": null,
+      "comments": null,
+      "rating": 7.8,
+      "followers": null,
+      "tags": [
+        "TapTap制造",
+        "自走棋",
+        "三国"
+      ],
+      "track": "策略塔防",
+      "tracks": [
+        "策略塔防"
+      ],
+      "rank": null,
+      "url": "https://www.taptap.cn/app/9000001",
+      "name_confidence": "high",
+      "chart": ""
+    },
+    {
+      "id": "9000002",
+      "name": "停摆钟楼:无尽轮回",
+      "author": "",
+      "date": "2026-11-13",
+      "source": "calendar",
+      "heat": null,
+      "comments": null,
+      "rating": 9.4,
+      "followers": null,
+      "tags": [
+        "TapTap制造",
+        "休闲",
+        "模拟"
+      ],
+      "track": "模拟经营",
+      "tracks": [
+        "模拟经营",
+        "轻休闲街机"
+      ],
+      "rank": null,
+      "url": "https://www.taptap.cn/app/9000002",
+      "name_confidence": "high",
+      "chart": ""
+    },
+    {
+      "id": "9000003",
+      "name": "纠正错别字",
+      "author": "",
+      "date": "2026-11-13",
+      "source": "calendar",
+      "heat": null,
+      "comments": null,
+      "rating": 6.7,
+      "followers": null,
+      "tags": [
+        "教育",
+        "TapTap制造",
+        "解谜"
+      ],
+      "track": "知识益智",
+      "tracks": [
+        "知识益智"
+      ],
+      "rank": null,
+      "url": "https://www.taptap.cn/app/9000003",
+      "name_confidence": "high",
+      "chart": ""
+    },
+    {
+      "id": "9000004",
+      "name": "Ace : 王牌战机",
+      "author": "",
+      "date": "2026-11-13",
+      "source": "calendar",
+      "heat": null,
+      "comments": null,
+      "rating": 6.6,
+      "followers": null,
+      "tags": [
+        "TapTap制造",
+        "射击",
+        "TPS"
+      ],
+      "track": "动作Roguelike",
+      "tracks": [
+        "动作Roguelike"
+      ],
+      "rank": null,
+      "url": "https://www.taptap.cn/app/9000004",
+      "name_confidence": "high",
+      "chart": ""
+    },
+    {
+      "id": "9000005",
+      "name": "人类下沉",
+      "author": "",
+      "date": "2026-11-13",
+      "source": "calendar",
+      "heat": null,
+      "comments": null,
+      "rating": 10.0,
+      "followers": null,
+      "tags": [
+        "TapTap制造",
+        "休闲",
+        "放置"
+      ],
+      "track": "模拟经营",
+      "tracks": [
+        "模拟经营",
+        "轻休闲街机"
+      ],
+      "rank": null,
+      "url": "https://www.taptap.cn/app/9000005",
+      "name_confidence": "high",
+      "chart": ""
+    },
+    {
+      "id": "9000006",
+      "name": "训练前额叶之纯粹舒尔特",
+      "author": "",
+      "date": "2026-11-13",
+      "source": "calendar",
+      "heat": null,
+      "comments": null,
+      "rating": null,
+      "followers": null,
+      "tags": [
+        "TapTap制造",
+        "益智"
+      ],
+      "track": "知识益智",
+      "tracks": [
+        "知识益智"
+      ],
+      "rank": null,
+      "url": "https://www.taptap.cn/app/9000006",
+      "name_confidence": "high",
+      "chart": ""
+    },
+    {
+      "id": "9000007",
+      "name": "黑暗熔炉:命运工坊",
+      "author": "",
+      "date": "2026-11-13",
+      "source": "calendar",
+      "heat": null,
+      "comments": null,
+      "rating": null,
+      "followers": null,
+      "tags": [
+        "TapTap制造",
+        "模拟"
+      ],
+      "track": "模拟经营",
+      "tracks": [
+        "模拟经营"
+      ],
+      "rank": null,
+      "url": "https://www.taptap.cn/app/9000007",
+      "name_confidence": "high",
+      "chart": ""
+    }
+  ],
+  "count": 7,
+  "daily_count": 0,
+  "complete": false,
+  "kind": "calendar_snapshot",
+  "sources": [
+    "calendar"
+  ],
+  "stats": {
+    "new": 7,
+    "median": null,
+    "mean": null,
+    "peak": null,
+    "open_rate": 0.714,
+    "zero_rate": 0.286,
+    "heat_days": 0
+  },
+  "category_map": {
+    "TapTap制造": 6,
+    "教育": 1
+  },
+  "highlights": [],
+  "source_urls": [
+    "https://www.taptap.cn/app/9000001",
+    "https://www.taptap.cn/app/9000002",
+    "https://www.taptap.cn/app/9000003",
+    "https://www.taptap.cn/app/9000004",
+    "https://www.taptap.cn/app/9000005",
+    "https://www.taptap.cn/app/9000006",
+    "https://www.taptap.cn/app/9000007"
+  ]
+}

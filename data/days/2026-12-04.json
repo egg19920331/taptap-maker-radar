@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-04",
+  "week": "2026-W49",
+  "week_start": "2026-11-30",
+  "week_end": "2026-12-06",
+  "records": [
+    {
+      "id": "776320",
+      "name": "星布谷地",
+      "author": "",
+      "date": "2026-12-04",
+      "source": "calendar",
+      "heat": null,
+      "comments": null,
+      "rating": 6.2,
+      "followers": null,
+      "tags": [
+        "模拟经营",
+        "3D",
+        "休闲"
+      ],
+      "track": "模拟经营",
+      "tracks": [
+        "模拟经营",
+        "轻休闲街机"
+      ],
+      "rank": null,
+      "url": "https://www.taptap.cn/app/776320",
+      "name_confidence": "high",
+      "chart": ""
+    },
+    {
+      "id": "775302",
+      "name": "代号：Lovania",
+      "author": "",
+      "date": "2026-12-04",
+      "source": "calendar",
+      "heat": null,
+      "comments": null,
+      "rating": 9.4,
+      "followers": null,
+      "tags": [
+        "模拟经营",
+        "治愈",
+        "社交"
+      ],
+      "track": "模拟经营",
+      "tracks": [
+        "模拟经营"
+      ],
+      "rank": null,
+      "url": "https://www.taptap.cn/app/775302",
+      "name_confidence": "high",
+      "chart": ""
+    },
+    {
+      "id": "1116844",
+      "name": "环岛物语",
+      "author": "",
+      "date": "2026-12-04",
+      "source": "calendar",
+      "heat": null,
+      "comments": null,
+      "rating": null,
+      "followers": null,
+      "tags": [
+        "模拟",
+        "像素",
+        "横屏"
+      ],
+      "track": "模拟经营",
+      "tracks": [
+        "模拟经营"
+      ],
+      "rank": null,
+      "url": "https://www.taptap.cn/app/1116844",
+      "name_confidence": "high",
+      "chart": ""
+    },
+    {
+      "id": "1118488",
+      "name": "叠碟乐",
+      "author": "",
+      "date": "2026-12-04",
+      "source": "calendar",
+      "heat": null,
+      "comments": null,
+      "rating": null,
+      "followers": null,
+      "tags": [
+        "休闲"
+      ],
+      "track": "轻休闲街机",
+      "tracks": [
+        "轻休闲街机"
+      ],
+      "rank": null,
+      "url": "https://www.taptap.cn/app/1118488",
+      "name_confidence": "high",
+      "chart": ""
+    },
+    {
+      "id": "1121437",
+      "name": "牛马牌",
+      "author": "",
+      "date": "2026-12-04",
+      "source": "calendar",
+      "heat": null,
+      "comments": null,
+      "rating": null,
+      "followers": null,
+      "tags": [
+        "卡牌",
+        "卡通",
+        "竖屏"
+      ],
+      "track": "策略塔防",
+      "tracks": [
+        "策略塔防"
+      ],
+      "rank": null,
+      "url": "https://www.taptap.cn/app/1121437",
+      "name_confidence": "high",
+      "chart": ""
+    }
+  ],
+  "count": 5,
+  "daily_count": 0,
+  "complete": false,
+  "kind": "calendar_snapshot",
+  "sources": [
+    "calendar"
+  ],
+  "stats": {
+    "new": 5,
+    "median": null,
+    "mean": null,
+    "peak": null,
+    "open_rate": 0.4,
+    "zero_rate": 0.6,
+    "heat_days": 0
+  },
+  "category_map": {
+    "模拟经营": 2,
+    "模拟": 1,
+    "休闲": 1,
+    "卡牌": 1
+  },
+  "highlights": [],
+  "source_urls": [
+    "https://www.taptap.cn/app/1116844",
+    "https://www.taptap.cn/app/1118488",
+    "https://www.taptap.cn/app/1121437",
+    "https://www.taptap.cn/app/775302",
+    "https://www.taptap.cn/app/776320"
+  ]
+}

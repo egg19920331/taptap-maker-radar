@@ -1,0 +1,135 @@
+// url: https://www.taptap.cn/app-calendar/2026-11-17?mode=timeline&tab=calendar
+# TapTap 游戏日历快照 · 2026-11-13 ~ 2026-12-05
+// 说明：部分条目来自搜索引擎收录的日历页摘要，只含名称/评分/标签而无 app id，
+// 这类条目使用 9000xxx 占位序号，仅参与标签与评分统计，不代表真实 app id。
+// 其余 app id 均为页面上实际出现的链接编号。
+
+## 11月13（198 款游戏）
+[三国:纸上谈兵
+7.8
+TapTap制造·自走棋·三国](https://www.taptap.cn/app/9000001?os=android)
+[停摆钟楼:无尽轮回
+9.4
+TapTap制造·休闲·模拟](https://www.taptap.cn/app/9000002?os=android)
+[纠正错别字
+6.7
+教育·TapTap制造·解谜](https://www.taptap.cn/app/9000003?os=android)
+[Ace : 王牌战机
+6.6
+TapTap制造·射击·TPS](https://www.taptap.cn/app/9000004?os=android)
+[人类下沉
+10
+TapTap制造·休闲·放置](https://www.taptap.cn/app/9000005?os=android)
+[训练前额叶之纯粹舒尔特
+暂无评分
+TapTap制造·益智](https://www.taptap.cn/app/9000006?os=android)
+[黑暗熔炉:命运工坊
+暂无评分
+TapTap制造·模拟](https://www.taptap.cn/app/9000007?os=android)
+
+## 11月17（208 款游戏）
+[爆破公司
+9.0
+TapTap制造·休闲·模拟](https://www.taptap.cn/app/9000008?os=android)
+[格子侦探
+9.3
+益智·解谜·悬疑](https://www.taptap.cn/app/9000009?os=android)
+[万能消货铺
+暂无评分
+TapTap制造·休闲](https://www.taptap.cn/app/9000010?os=android)
+[背包骑士:包里长神兵
+8.8
+Roguelike·TapTap制造·策略](https://www.taptap.cn/app/1044858?os=android)
+[吸干大海
+8.9
+TapTap制造·模拟](https://www.taptap.cn/app/9000011?os=android)
+
+## 11月20（206 款游戏）
+[拼装战车
+8.6
+TapTap制造·动作·建造](https://www.taptap.cn/app/1042958?os=android)
+[我想赚大钱
+8.9
+TapTap制造·像素·平台跳跃](https://www.taptap.cn/app/936546?os=android)
+[吞噬进化：开局一只史莱姆
+9.5
+TapTap制造·放置·增量](https://www.taptap.cn/app/1039650?os=android)
+[清扫冰雪星球：开局一把勺
+8.4
+TapTap制造·休闲](https://www.taptap.cn/app/1012027?os=android)
+[像素幸存者：无限增殖
+8.8
+TapTap制造·Roguelike·像素](https://www.taptap.cn/app/1043068?os=android)
+[最后的钟声
+8.5
+TapTap制造·生存·搜打撤](https://www.taptap.cn/app/1047146?os=android)
+[梁山代理人
+8.3
+TapTap制造·角色扮演·放置](https://www.taptap.cn/app/1063077?os=android)
+[方寸文明
+7.6
+休闲·合成·策略](https://www.taptap.cn/app/797462?os=android)
+[卧游：横看
+9.5
+解谜·益智·国风](https://www.taptap.cn/app/1054444?os=android)
+[装满背包去刷宝
+8.8
+放置·策略·刷宝](https://www.taptap.cn/app/1054590?os=android)
+
+## 11月21（178 款游戏）
+[背包骑士:包里长神兵
+9.0
+Roguelike·TapTap制造·策略](https://www.taptap.cn/app/1044858?os=android)
+[哥布林饭团
+暂无评分
+烹饪·Roguelike·模拟](https://www.taptap.cn/app/9000012?os=android)
+
+## 11月22（184 款游戏）
+[搜打撤俱乐部2
+6.9
+TapTap制造·模拟·经营](https://www.taptap.cn/app/1006546?os=android)
+[冲！救公主
+8.8
+休闲·动作](https://www.taptap.cn/app/1077777?os=android)
+[灵瑞集猫咪树屋
+9.5
+模拟·放置·休闲](https://www.taptap.cn/app/922012?os=android)
+
+## 12月03（227 款游戏）
+[不完全燃烧
+9.4
+二次元·ARPG·多人联机](https://www.taptap.cn/app/1077735?os=android)
+[无用之人：登神长阶
+8.9
+动作·背包管理·自走棋](https://www.taptap.cn/app/762078?os=android)
+[铸时匠
+8.6
+解谜·剧情·单机](https://www.taptap.cn/app/77811?os=android)
+
+## 12月04（230 款游戏）
+[星布谷地
+6.2
+模拟经营·3D·休闲](https://www.taptap.cn/app/776320?os=android)
+[代号：Lovania
+9.4
+模拟经营·治愈·社交](https://www.taptap.cn/app/775302?os=android)
+[环岛物语
+暂无评分
+模拟·像素·横屏](https://www.taptap.cn/app/1116844?os=android)
+[叠碟乐
+暂无评分
+休闲](https://www.taptap.cn/app/1118488?os=android)
+[牛马牌
+暂无评分
+卡牌·卡通·竖屏](https://www.taptap.cn/app/1121437?os=android)
+
+## 12月05（248 款游戏）
+[喵咪争霸
+9.6
+TapTap制造·策略·塔防](https://www.taptap.cn/app/930968?os=android)
+[拉尼亚
+7.9
+休闲·策略·回合制](https://www.taptap.cn/app/836285?os=android)
+[旅行青蛙·中国之旅
+7.8
+单机·放置·宠物](https://www.taptap.cn/app/84815?os=android)

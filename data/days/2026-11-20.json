@@ -1,0 +1,303 @@
+{
+  "date": "2026-11-20",
+  "week": "2026-W47",
+  "week_start": "2026-11-16",
+  "week_end": "2026-11-22",
+  "records": [
+    {
+      "id": "1042958",
+      "name": "拼装战车",
+      "author": "",
+      "date": "2026-11-20",
+      "source": "calendar",
+      "heat": null,
+      "comments": null,
+      "rating": 8.6,
+      "followers": null,
+      "tags": [
+        "TapTap制造",
+        "动作",
+        "建造"
+      ],
+      "track": "动作Roguelike",
+      "tracks": [
+        "动作Roguelike"
+      ],
+      "rank": null,
+      "url": "https://www.taptap.cn/app/1042958",
+      "name_confidence": "high",
+      "chart": ""
+    },
+    {
+      "id": "936546",
+      "name": "我想赚大钱",
+      "author": "",
+      "date": "2026-11-20",
+      "source": "calendar",
+      "heat": null,
+      "comments": null,
+      "rating": 8.9,
+      "followers": null,
+      "tags": [
+        "TapTap制造",
+        "像素",
+        "平台跳跃"
+      ],
+      "track": "动作Roguelike",
+      "tracks": [
+        "动作Roguelike"
+      ],
+      "rank": null,
+      "url": "https://www.taptap.cn/app/936546",
+      "name_confidence": "high",
+      "chart": ""
+    },
+    {
+      "id": "1039650",
+      "name": "吞噬进化：开局一只史莱姆",
+      "author": "",
+      "date": "2026-11-20",
+      "source": "calendar",
+      "heat": null,
+      "comments": null,
+      "rating": 9.5,
+      "followers": null,
+      "tags": [
+        "TapTap制造",
+        "放置",
+        "增量"
+      ],
+      "track": "模拟经营",
+      "tracks": [
+        "模拟经营"
+      ],
+      "rank": null,
+      "url": "https://www.taptap.cn/app/1039650",
+      "name_confidence": "high",
+      "chart": ""
+    },
+    {
+      "id": "1012027",
+      "name": "清扫冰雪星球：开局一把勺",
+      "author": "",
+      "date": "2026-11-20",
+      "source": "calendar",
+      "heat": null,
+      "comments": null,
+      "rating": 8.4,
+      "followers": null,
+      "tags": [
+        "TapTap制造",
+        "休闲"
+      ],
+      "track": "轻休闲街机",
+      "tracks": [
+        "轻休闲街机"
+      ],
+      "rank": null,
+      "url": "https://www.taptap.cn/app/1012027",
+      "name_confidence": "high",
+      "chart": ""
+    },
+    {
+      "id": "1043068",
+      "name": "像素幸存者：无限增殖",
+      "author": "",
+      "date": "2026-11-20",
+      "source": "calendar",
+      "heat": null,
+      "comments": null,
+      "rating": 8.8,
+      "followers": null,
+      "tags": [
+        "TapTap制造",
+        "Roguelike",
+        "像素"
+      ],
+      "track": "动作Roguelike",
+      "tracks": [
+        "动作Roguelike"
+      ],
+      "rank": null,
+      "url": "https://www.taptap.cn/app/1043068",
+      "name_confidence": "high",
+      "chart": ""
+    },
+    {
+      "id": "1047146",
+      "name": "最后的钟声",
+      "author": "",
+      "date": "2026-11-20",
+      "source": "calendar",
+      "heat": null,
+      "comments": null,
+      "rating": 8.5,
+      "followers": null,
+      "tags": [
+        "TapTap制造",
+        "生存",
+        "搜打撤"
+      ],
+      "track": "生存冒险",
+      "tracks": [
+        "生存冒险"
+      ],
+      "rank": null,
+      "url": "https://www.taptap.cn/app/1047146",
+      "name_confidence": "high",
+      "chart": ""
+    },
+    {
+      "id": "1063077",
+      "name": "梁山代理人",
+      "author": "",
+      "date": "2026-11-20",
+      "source": "calendar",
+      "heat": null,
+      "comments": null,
+      "rating": 8.3,
+      "followers": null,
+      "tags": [
+        "TapTap制造",
+        "角色扮演",
+        "放置"
+      ],
+      "track": "模拟经营",
+      "tracks": [
+        "模拟经营",
+        "角色扮演修仙"
+      ],
+      "rank": null,
+      "url": "https://www.taptap.cn/app/1063077",
+      "name_confidence": "high",
+      "chart": ""
+    },
+    {
+      "id": "797462",
+      "name": "方寸文明",
+      "author": "",
+      "date": "2026-11-20",
+      "source": "calendar",
+      "heat": null,
+      "comments": null,
+      "rating": 7.6,
+      "followers": null,
+      "tags": [
+        "休闲",
+        "合成",
+        "策略"
+      ],
+      "track": "策略塔防",
+      "tracks": [
+        "策略塔防",
+        "轻休闲街机"
+      ],
+      "rank": null,
+      "url": "https://www.taptap.cn/app/797462",
+      "name_confidence": "high",
+      "chart": ""
+    },
+    {
+      "id": "1054444",
+      "name": "卧游：横看",
+      "author": "",
+      "date": "2026-11-20",
+      "source": "calendar",
+      "heat": null,
+      "comments": null,
+      "rating": 9.5,
+      "followers": null,
+      "tags": [
+        "解谜",
+        "益智",
+        "国风"
+      ],
+      "track": "知识益智",
+      "tracks": [
+        "知识益智",
+        "角色扮演修仙"
+      ],
+      "rank": null,
+      "url": "https://www.taptap.cn/app/1054444",
+      "name_confidence": "high",
+      "chart": ""
+    },
+    {
+      "id": "1054590",
+      "name": "装满背包去刷宝",
+      "author": "",
+      "date": "2026-11-20",
+      "source": "calendar",
+      "heat": null,
+      "comments": null,
+      "rating": 8.8,
+      "followers": null,
+      "tags": [
+        "放置",
+        "策略",
+        "刷宝"
+      ],
+      "track": "策略塔防",
+      "tracks": [
+        "策略塔防",
+        "模拟经营"
+      ],
+      "rank": null,
+      "url": "https://www.taptap.cn/app/1054590",
+      "name_confidence": "high",
+      "chart": ""
+    }
+  ],
+  "count": 10,
+  "daily_count": 0,
+  "complete": false,
+  "kind": "calendar_snapshot",
+  "sources": [
+    "calendar"
+  ],
+  "stats": {
+    "new": 10,
+    "median": null,
+    "mean": null,
+    "peak": null,
+    "open_rate": 1.0,
+    "zero_rate": 0.0,
+    "heat_days": 0
+  },
+  "category_map": {
+    "TapTap制造": 7,
+    "休闲": 1,
+    "解谜": 1,
+    "放置": 1
+  },
+  "highlights": [
+    {
+      "name": "吞噬进化：开局一只史莱姆",
+      "date": "2026-11-20",
+      "rating": 9.5,
+      "heat": "—",
+      "tags": "TapTap制造·放置·增量",
+      "note": "放置/增量数值爽感"
+    },
+    {
+      "name": "像素幸存者：无限增殖",
+      "date": "2026-11-20",
+      "rating": 8.8,
+      "heat": "—",
+      "tags": "TapTap制造·Roguelike·像素",
+      "note": "轻量 Roguelike 高分"
+    }
+  ],
+  "source_urls": [
+    "https://www.taptap.cn/app/1012027",
+    "https://www.taptap.cn/app/1039650",
+    "https://www.taptap.cn/app/1042958",
+    "https://www.taptap.cn/app/1043068",
+    "https://www.taptap.cn/app/1047146",
+    "https://www.taptap.cn/app/1054444",
+    "https://www.taptap.cn/app/1054590",
+    "https://www.taptap.cn/app/1063077",
+    "https://www.taptap.cn/app/797462",
+    "https://www.taptap.cn/app/936546"
+  ]
+}

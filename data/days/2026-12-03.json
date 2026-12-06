@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-03",
+  "week": "2026-W49",
+  "week_start": "2026-11-30",
+  "week_end": "2026-12-06",
+  "records": [
+    {
+      "id": "1077735",
+      "name": "不完全燃烧",
+      "author": "",
+      "date": "2026-12-03",
+      "source": "calendar",
+      "heat": null,
+      "comments": null,
+      "rating": 9.4,
+      "followers": null,
+      "tags": [
+        "二次元",
+        "ARPG",
+        "多人联机"
+      ],
+      "track": "角色扮演修仙",
+      "tracks": [
+        "角色扮演修仙"
+      ],
+      "rank": null,
+      "url": "https://www.taptap.cn/app/1077735",
+      "name_confidence": "high",
+      "chart": ""
+    },
+    {
+      "id": "762078",
+      "name": "无用之人：登神长阶",
+      "author": "",
+      "date": "2026-12-03",
+      "source": "calendar",
+      "heat": null,
+      "comments": null,
+      "rating": 8.9,
+      "followers": null,
+      "tags": [
+        "动作",
+        "背包管理",
+        "自走棋"
+      ],
+      "track": "策略塔防",
+      "tracks": [
+        "策略塔防",
+        "动作Roguelike"
+      ],
+      "rank": null,
+      "url": "https://www.taptap.cn/app/762078",
+      "name_confidence": "high",
+      "chart": ""
+    },
+    {
+      "id": "77811",
+      "name": "铸时匠",
+      "author": "",
+      "date": "2026-12-03",
+      "source": "calendar",
+      "heat": null,
+      "comments": null,
+      "rating": 8.6,
+      "followers": null,
+      "tags": [
+        "解谜",
+        "剧情",
+        "单机"
+      ],
+      "track": "文字剧情",
+      "tracks": [
+        "文字剧情",
+        "知识益智"
+      ],
+      "rank": null,
+      "url": "https://www.taptap.cn/app/77811",
+      "name_confidence": "high",
+      "chart": ""
+    }
+  ],
+  "count": 3,
+  "daily_count": 0,
+  "complete": false,
+  "kind": "calendar_snapshot",
+  "sources": [
+    "calendar"
+  ],
+  "stats": {
+    "new": 3,
+    "median": null,
+    "mean": null,
+    "peak": null,
+    "open_rate": 1.0,
+    "zero_rate": 0.0,
+    "heat_days": 0
+  },
+  "category_map": {
+    "二次元": 1,
+    "动作": 1,
+    "解谜": 1
+  },
+  "highlights": [],
+  "source_urls": [
+    "https://www.taptap.cn/app/1077735",
+    "https://www.taptap.cn/app/762078",
+    "https://www.taptap.cn/app/77811"
+  ]
+}

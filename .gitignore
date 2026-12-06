@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 本地运行 / CI 每次重建的中间产物
+site/
+report.html
+data/cache/
+data/live.json
+data/state.json
+data/bundle.json
+data/insights.json
+data/analysis_live.json
+
+# 系统文件
+.DS_Store
+Thumbs.db

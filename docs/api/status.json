@@ -1,0 +1,15 @@
+{
+  "today": "2026-12-06",
+  "today_ready": false,
+  "week_ready": true,
+  "live_ok": false,
+  "last_fetch": "2026-12-06T13:43:05+08:00",
+  "last_daily": "2026-12-06",
+  "last_weekly": null,
+  "last_tick": "2026-12-06T13:25:52+08:00",
+  "days": 10,
+  "weeks": 5,
+  "latest_day": "2026-12-05",
+  "latest_week": "2026-W49",
+  "generated_at": "2026-12-06T14:50:22"
+}

@@ -1,0 +1,56 @@
+{
+  "date": "2026-11-21",
+  "week": "2026-W47",
+  "week_start": "2026-11-16",
+  "week_end": "2026-11-22",
+  "records": [
+    {
+      "id": "9000012",
+      "name": "哥布林饭团",
+      "author": "",
+      "date": "2026-11-21",
+      "source": "calendar",
+      "heat": null,
+      "comments": null,
+      "rating": null,
+      "followers": null,
+      "tags": [
+        "烹饪",
+        "Roguelike",
+        "模拟"
+      ],
+      "track": "模拟经营",
+      "tracks": [
+        "模拟经营",
+        "动作Roguelike"
+      ],
+      "rank": null,
+      "url": "https://www.taptap.cn/app/9000012",
+      "name_confidence": "high",
+      "chart": ""
+    }
+  ],
+  "count": 1,
+  "daily_count": 0,
+  "complete": false,
+  "kind": "calendar_snapshot",
+  "sources": [
+    "calendar"
+  ],
+  "stats": {
+    "new": 1,
+    "median": null,
+    "mean": null,
+    "peak": null,
+    "open_rate": 0.0,
+    "zero_rate": 1.0,
+    "heat_days": 0
+  },
+  "category_map": {
+    "烹饪": 1
+  },
+  "highlights": [],
+  "source_urls": [
+    "https://www.taptap.cn/app/9000012"
+  ]
+}

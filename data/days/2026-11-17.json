@@ -1,0 +1,158 @@
+{
+  "date": "2026-11-17",
+  "week": "2026-W47",
+  "week_start": "2026-11-16",
+  "week_end": "2026-11-22",
+  "records": [
+    {
+      "id": "9000008",
+      "name": "爆破公司",
+      "author": "",
+      "date": "2026-11-17",
+      "source": "calendar",
+      "heat": null,
+      "comments": null,
+      "rating": 9.0,
+      "followers": null,
+      "tags": [
+        "TapTap制造",
+        "休闲",
+        "模拟"
+      ],
+      "track": "模拟经营",
+      "tracks": [
+        "模拟经营",
+        "轻休闲街机"
+      ],
+      "rank": null,
+      "url": "https://www.taptap.cn/app/9000008",
+      "name_confidence": "high",
+      "chart": ""
+    },
+    {
+      "id": "9000009",
+      "name": "格子侦探",
+      "author": "",
+      "date": "2026-11-17",
+      "source": "calendar",
+      "heat": null,
+      "comments": null,
+      "rating": 9.3,
+      "followers": null,
+      "tags": [
+        "益智",
+        "解谜",
+        "悬疑"
+      ],
+      "track": "文字剧情",
+      "tracks": [
+        "文字剧情",
+        "知识益智"
+      ],
+      "rank": null,
+      "url": "https://www.taptap.cn/app/9000009",
+      "name_confidence": "high",
+      "chart": ""
+    },
+    {
+      "id": "9000010",
+      "name": "万能消货铺",
+      "author": "",
+      "date": "2026-11-17",
+      "source": "calendar",
+      "heat": null,
+      "comments": null,
+      "rating": null,
+      "followers": null,
+      "tags": [
+        "TapTap制造",
+        "休闲"
+      ],
+      "track": "轻休闲街机",
+      "tracks": [
+        "轻休闲街机"
+      ],
+      "rank": null,
+      "url": "https://www.taptap.cn/app/9000010",
+      "name_confidence": "high",
+      "chart": ""
+    },
+    {
+      "id": "1044858",
+      "name": "背包骑士:包里长神兵",
+      "author": "",
+      "date": "2026-11-17",
+      "source": "calendar",
+      "heat": null,
+      "comments": null,
+      "rating": 8.8,
+      "followers": null,
+      "tags": [
+        "Roguelike",
+        "TapTap制造",
+        "策略"
+      ],
+      "track": "策略塔防",
+      "tracks": [
+        "策略塔防",
+        "动作Roguelike"
+      ],
+      "rank": null,
+      "url": "https://www.taptap.cn/app/1044858",
+      "name_confidence": "high",
+      "chart": ""
+    },
+    {
+      "id": "9000011",
+      "name": "吸干大海",
+      "author": "",
+      "date": "2026-11-17",
+      "source": "calendar",
+      "heat": null,
+      "comments": null,
+      "rating": 8.9,
+      "followers": null,
+      "tags": [
+        "TapTap制造",
+        "模拟"
+      ],
+      "track": "模拟经营",
+      "tracks": [
+        "模拟经营"
+      ],
+      "rank": null,
+      "url": "https://www.taptap.cn/app/9000011",
+      "name_confidence": "high",
+      "chart": ""
+    }
+  ],
+  "count": 5,
+  "daily_count": 0,
+  "complete": false,
+  "kind": "calendar_snapshot",
+  "sources": [
+    "calendar"
+  ],
+  "stats": {
+    "new": 5,
+    "median": null,
+    "mean": null,
+    "peak": null,
+    "open_rate": 0.8,
+    "zero_rate": 0.2,
+    "heat_days": 0
+  },
+  "category_map": {
+    "TapTap制造": 3,
+    "益智": 1,
+    "Roguelike": 1
+  },
+  "highlights": [],
+  "source_urls": [
+    "https://www.taptap.cn/app/1044858",
+    "https://www.taptap.cn/app/9000008",
+    "https://www.taptap.cn/app/9000009",
+    "https://www.taptap.cn/app/9000010",
+    "https://www.taptap.cn/app/9000011"
+  ]
+}

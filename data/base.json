@@ -1,0 +1,51 @@
+{
+  "highlights": [
+    {"name": "末日100天", "date": "2026-08-27", "rating": 9.6, "heat": 789, "tags": "策略·模拟经营·生存·末日", "note": "当日唯一「又热又好」的真头部，全场热度第一"},
+    {"name": "我有一间猪肉档", "date": "2026-08-16", "rating": 8.5, "heat": 395, "tags": "模拟", "note": "热度第二且口碑在线，最稳的叫好又叫座"},
+    {"name": "家里快供不起我在外面上班了", "date": "2026-08-27", "rating": 7.8, "heat": 482, "tags": "模拟", "note": "标题自带传播力的生活流模拟"},
+    {"name": "成了个语：成语消消消", "date": "2026-08-27", "rating": 10.0, "heat": 367, "tags": "休闲", "note": "满分作品，证明轻量玩法也能做出惊喜"},
+    {"name": "肉鸽井字棋", "date": "2026-08-27", "rating": 9.3, "heat": 336, "tags": "知识问答", "note": "当日知识问答仅 2 款，却打破「零头部魔咒」"},
+    {"name": "像素佣兵团", "date": "2026-08-27", "rating": 7.9, "heat": 405, "tags": "动作", "note": "18 条评论，全场互动最猛"},
+    {"name": "完美清洁公司", "date": "2026-08-27", "rating": 8.9, "heat": 207, "tags": "休闲", "note": "清理模拟类高分样本"},
+    {"name": "太虚图局", "date": "2026-08-16", "rating": 8.6, "heat": 58, "tags": "知识问答", "note": "高分低曝：当天最高分却没进头部，典型被埋没"},
+    {"name": "深渊猎宝人", "date": "2026-08-16", "rating": 6.0, "heat": 408, "tags": "角色扮演", "note": "热度第一但玩家不买账，热度≠口碑"},
+    {"name": "吃光这座超市", "date": "2026-11-26", "rating": 8.5, "heat": "热度 10 万 / 关注 10 万", "tags": "TapTap制造·休闲", "note": "新品榜 #6，灵感来自「吃光超市挑战」"},
+    {"name": "刷盘子模拟器", "date": "2026-12-05", "rating": 8.7, "heat": "新品榜 #8", "tags": "模拟", "note": "清理/手感类休闲持续出高分"},
+    {"name": "小区门口洗车王", "date": "2026-12-05", "rating": 9.0, "heat": "新品榜 #9", "tags": "模拟·都市·横屏", "note": "具体职业场景 + 生活化题材"},
+    {"name": "火力不足恐惧症", "date": "2026-12-05", "rating": 9.5, "heat": "聚光灯榜 #1", "tags": "科幻·塔防·策略", "note": "聚光灯榜头部，塔防赛道高分密集"},
+    {"name": "多米诺的子弹工厂", "date": "2026-12-05", "rating": 9.3, "heat": "聚光灯榜 #3", "tags": "TapTap制造·塔防", "note": "制造作品进入聚光灯榜前三"},
+    {"name": "苹果是晚安的意思", "date": "2026-12-05", "rating": 9.4, "heat": "聚光灯榜 #8", "tags": "剧情·文字·科幻", "note": "文字叙事类高分样本"},
+    {"name": "门风", "date": "2026-12-05", "rating": 9.4, "heat": "聚光灯榜 #9", "tags": "文字·武侠", "note": "文字驱动，AI 生成成本极低"},
+    {"name": "吞噬进化：开局一只史莱姆", "date": "2026-11-20", "rating": 9.5, "heat": "—", "tags": "TapTap制造·放置·增量", "note": "放置/增量数值爽感"},
+    {"name": "像素幸存者：无限增殖", "date": "2026-11-20", "rating": 8.8, "heat": "—", "tags": "TapTap制造·Roguelike·像素", "note": "轻量 Roguelike 高分"},
+    {"name": "喵咪争霸", "date": "2026-12-05", "rating": 9.6, "heat": "日历当日首发", "tags": "TapTap制造·策略·塔防", "note": "最新上架的高分制造作品"},
+    {"name": "青鳞传：同枝渡劫", "date": "2026-12-05", "rating": 10, "heat": "—", "tags": "TapTap制造·角色扮演·叙事", "note": "标签页满分叙事作品"}
+  ],
+  "evidence": {
+    "daily_stats": [
+      {"date": "2026-08-16", "new": 60, "median": 26, "mean": 56, "peak": 408, "open_rate": 0.05, "zero_rate": 0.43},
+      {"date": "2026-08-27", "new": 53, "median": 54, "mean": 112, "peak": 789, "open_rate": 0.13, "zero_rate": 0.43}
+    ],
+    "category_maps": [
+      {"date": "2026-08-16", "map": {"模拟": 16, "知识问答": 10, "角色扮演": 7, "休闲": 6, "策略": 5, "街机": 5}},
+      {"date": "2026-08-27", "map": {"模拟": 12, "休闲": 8, "动作": 8, "街机": 5, "角色扮演": 5, "策略": 5, "冒险": 4, "知识问答": 2}}
+    ],
+    "platform_notes": [
+      "8-16 知识问答一天涌入 10 款，第 17 名往后普遍热度不高，快报结论是「供给多 ≠ 回报高」。",
+      "8-27 知识问答只剩 2 款，反而出了 9.3 分头部《肉鸽井字棋》，低供给高命中窗口成立。",
+      "8-27 国风 RPG 从前几天连续霸榜（Top8 占 4 席）退到 5 款零头部，快报判断流量正在换口味。",
+      "制造频道约 43% 新品是零评论零评分的「纯占位」，开分率仅 5%~13%，冷启动是常态。",
+      "官方 5 月周报把休闲益智、策略模拟、文字剧情、动作冒险、放置挂机列为五大创作方向，休闲益智为最大品类。",
+      "官方开发者实践：给 AI 正面指令、把玩法拆成具体步骤、用文档约束长上下文、不做玩家感知不到的隐形系统。"
+    ],
+    "verified_endpoints": {
+      "charts_api": "https://www.taptap.cn/webapiv2/app-top/v2/hits?platform=android&type_name=hot&dataSource=Android&X-UA=<urlencoded>",
+      "charts_page": "https://www.taptap.cn/top/download?os=android",
+      "maker_tag": "https://www.taptap.cn/tag/TapTap%E5%88%B6%E9%80%A0",
+      "calendar": "https://www.taptap.cn/app-calendar/2026-12-03?mode=timeline&tab=calendar",
+      "daily_report": "https://www.taptap.cn/moment/838207371497963955",
+      "app_detail": "https://www.taptap.cn/app/1040427?os=android",
+      "official_api_docs": "https://developer.taptap.cn/"
+    }
+  }
+}
