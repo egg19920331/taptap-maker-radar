@@ -1,0 +1,83 @@
+{
+  "verified_at": "2026-12-07",
+  "source": "TapTap 作品详情页 /app/{id}，逐页人工核对",
+  "method": "只记录作品详情页实际显示的字段。热度/关注保留页面原样文本并给出数值换算；评分仅在页面显示时记录，页面未显示一律置 null，不沿用榜单页或快报里的评分。因此本档案与榜单 / 快报口径不完全可比。",
+  "unit_note": "作品页的「万」是页面展示口径，heat_num / follow_num 为换算后的近似值，用于排序，不视为精确计数。",
+  "games": [
+    {
+      "app_id": "1040427",
+      "name": "吃光这座超市",
+      "url": "https://www.taptap.cn/app/1040427?os=android",
+      "heat": "12 万",
+      "heat_num": 120000,
+      "follow": "11 万",
+      "follow_num": 110000,
+      "rating": null,
+      "tags": ["TapTap制造", "休闲"],
+      "release": "2026-11-26",
+      "supplier": "gaoxinjun",
+      "rank": "新品榜 #7",
+      "note": "页面明确挂 TapTap制造 标签；简介写明灵感来自「野兽先生吃光超市挑战」，是具体生活场景 + 一句话钩子。"
+    },
+    {
+      "app_id": "1116848",
+      "name": "刷盘子模拟器",
+      "url": "https://www.taptap.cn/app/1116848?os=android",
+      "heat": "6.5 万",
+      "heat_num": 65000,
+      "follow": "6.3 万",
+      "follow_num": 63000,
+      "rating": null,
+      "tags": ["模拟", "横屏"],
+      "release": "2026-12-02",
+      "supplier": "liyong",
+      "rank": "新品榜 #8（榜单页）",
+      "note": "第一人称洗碗模拟，单一动作驱动、数值成长闭环；作品页未显示评分，榜单页曾记录 8.7，两者口径不同。"
+    },
+    {
+      "app_id": "972285",
+      "name": "火力不足恐惧症",
+      "url": "https://www.taptap.cn/app/972285?os=android",
+      "heat": "24 万",
+      "heat_num": 240000,
+      "follow": "22 万",
+      "follow_num": 220000,
+      "rating": 9.5,
+      "tags": ["科幻", "塔防", "策略", "聚光灯GameJam"],
+      "release": "2026-10-19",
+      "supplier": "zhangmingfeng",
+      "rank": "策略榜 #10",
+      "note": "作品页显示评分 9.5 与策略榜 #10；开发者注明为早期测试版、推荐 PC 游玩。规则 / 数值 / 布阵驱动，适合 AI 制造。"
+    },
+    {
+      "app_id": "956393",
+      "name": "多米诺的子弹工厂",
+      "url": "https://www.taptap.cn/app/956393?os=android",
+      "heat": "26 万",
+      "heat_num": 260000,
+      "follow": "22 万",
+      "follow_num": 220000,
+      "rating": null,
+      "tags": ["聚光灯GameJam", "TapTap制造", "塔防", "自动化", "策略", "卡通"],
+      "release": "2026-10-09",
+      "supplier": "乐清出头喵软件开发有限公司",
+      "rank": "聚光灯榜 #3（榜单页）",
+      "note": "开发者在作品页明确写明「本游戏代码全程由 AI 编写 / 含 AI 生成游戏资产」，是 AI 制造适配度的直接证据；塔防 + 自动化流水线。"
+    },
+    {
+      "app_id": "984904",
+      "name": "苹果是晚安的意思",
+      "url": "https://www.taptap.cn/app/984904?os=android",
+      "heat": "1.3 万",
+      "heat_num": 13000,
+      "follow": "1.2 万",
+      "follow_num": 12000,
+      "rating": null,
+      "tags": ["剧情", "文字", "科幻", "聚光灯GameJam"],
+      "release": "2026-10-19",
+      "supplier": "andi",
+      "rank": "聚光灯榜 #8（榜单页）",
+      "note": "文字叙事解谜，标签里有「剧情 / 文字」，补上制造频道标签体系缺失的文字类目；作品页未显示评分，榜单页曾记录 9.4。"
+    }
+  ]
+}

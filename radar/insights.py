@@ -14,6 +14,8 @@ from __future__ import annotations
 import statistics
 from collections import defaultdict
 
+from . import cases as CS
+
 KINDS = {
     "opportunity": {"label": "机会", "tone": "green"},
     "risk": {"label": "风险", "tone": "red"},
@@ -410,11 +412,20 @@ def build_insights(bundle: dict, base: dict | None = None) -> dict:
         per_kind[it["kind"]] += 1
         if len(picked) >= MAX_ITEMS:
             break
+    rows = _track_rows(overall, bundle)
+    vgames = CS.load_verified()
     for i, it in enumerate(picked, 1):
         it["rank"] = i
         it["confidence_note"] = _confidence_note(it["confidence"])
+        # 每条规律都必须挂至少 1 个已核实的具体作品，建议不能空口无凭
+        prefer = ""
+        for t in (it.get("tags") or []):
+            ts = str(t)
+            if any(ts == r["track"] or ts in r["track"] or r["track"] in ts for r in rows):
+                prefer = ts
+                break
+        it["examples"] = CS.examples_for(vgames, rows, prefer=prefer, limit=2)
 
-    rows = _track_rows(overall, bundle)
     meta = {
         "total": len(picked),
         "days": len(days), "weeks": len(weeks),
@@ -428,6 +439,7 @@ def build_insights(bundle: dict, base: dict | None = None) -> dict:
         "kinds": KINDS,
         "track_rows": rows,
         "headline": _headline(rows, meta),
+        "headline_examples": CS.examples_for(vgames, rows, limit=2),
         "day_briefs": {k: _day_brief(k, d) for k, d in days.items()},
         "week_briefs": {k: _week_brief(w) for k, w in weeks.items()},
         "meta": meta,

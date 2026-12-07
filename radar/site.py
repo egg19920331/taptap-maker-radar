@@ -225,6 +225,13 @@ footer{text-align:center;color:var(--ink3);font-size:10.5px;padding:26px 0 0}
 .srcrow .snote{font-size:11.5px;color:var(--ink3);line-height:1.6;margin-top:4px}
 .srcrow .scnt{flex:none;font-size:11px;color:var(--ink3);white-space:nowrap;text-align:right;line-height:1.7}
 .srcrow .skind{font-size:10px;padding:1px 6px;border-radius:4px;background:#f0f2ef;color:var(--ink3);margin-left:6px}
+.exbox{margin:9px 0;padding:9px 11px;background:#f2f6f3;border-radius:7px;border-left:2px solid var(--green)}
+.exitem{font-size:11.5px;padding:4px 0;border-bottom:1px dashed var(--line2)}
+.exitem:last-child{border-bottom:0}
+.exitem b{color:var(--accent);font-weight:600}
+.exitem .exm{margin-left:7px;color:var(--ink3);font-size:10.5px}
+.exitem .exwhy{color:var(--ink2);line-height:1.6;margin-top:2px}
+.exbox .lbl{margin-bottom:6px}
 
 @media(max-width:880px){
  .case .csrc{margin-left:0}
@@ -383,6 +390,7 @@ def insight_list(items: list[dict], expanded: int = 1) -> str:
 <div class="detail">
   <div class="lbl">为什么值得注意</div><p>{e(it['why'])}</p>
   <div class="lbl">该怎么做</div><p class="act">{e(it['action'])}</p>
+  {example_chips(it.get('examples', []))}
   <div class="lbl">证据</div><div class="ev">{ev}</div>
   <div class="lbl">依据 · 置信度</div>
   <p>{e(it['span'])}（{e(periods or '全量归档')}） · 置信度 <b>{e(it['confidence'])}</b>：
@@ -491,6 +499,7 @@ def index_page(bundle: dict, status: dict, ins: dict) -> str:
     badges = (f"最新 {bundle.get('latest_day') or '—'} · 日报 {meta['days']} 期 · "
               f"周报 {meta['weeks']} 期 · 规律 {meta['total']} 条")
     body = lead_block("一句话看懂现在", lead_sentence(bundle, ins))
+    body += example_chips(ins.get("headline_examples", []), "这句话由这些作品支撑")
     body += section(
         "本期规律", f"{meta['total']} 条 · 跨 {meta['days']} 个统计日",
         "按显著度排序，点击任意一行展开证据与可执行建议。标注「多期反复出现」的结论比单日信号更可信。",
@@ -580,15 +589,35 @@ def hbars(items: list[tuple[str, float]], color: str = "#3b6ea5") -> str:
         for k, v in items)
 
 
+def example_chips(examples: list[dict], label: str = "支撑实例") -> str:
+    """建议 / 洞察后面的具体游戏例证，每条都可点开作品页核对。"""
+    if not examples:
+        return ""
+    rows = []
+    for x in examples:
+        url = x.get("url") or ""
+        name = (f'<a href="{e(url)}" target="_blank" rel="noopener">{e(x["name"])} ↗</a>'
+                if url else e(x["name"]))
+        rows.append(f'<div class="exitem"><b>{name}</b>'
+                    f'<span class="exm">{e(x.get("metric", ""))}</span>'
+                    f'<div class="exwhy">{e(x.get("why", ""))}</div></div>')
+    return (f'<div class="exbox"><div class="lbl">{e(label)} · 作品页已核实</div>'
+            + "".join(rows) + "</div>")
+
+
 def direction_cards(dirs: list[dict]) -> str:
-    return "".join(
-        f'<div class="card"><div class="meta"><span class="pill">{e(x.get("track", ""))}</span>'
-        f'<span class="pill">机会分 {float(x.get("track_score") or 0):.0f}</span>'
-        f'<span class="pill">开发量 {e(x.get("effort", "—"))}</span>'
-        f'{"<span class=pill>经验估值 · 数据缺口</span>" if x.get("estimated") else ""}</div>'
-        f'<h3>{e(x["title"])}</h3><p><b>切入点：</b>{e(x["hook"])}</p>'
-        f'<p><b>玩法骨架：</b>{e(x["skeleton"])}</p>'
-        f'<p class="pit"><b>避坑：</b>{e(x["pitfall"])}</p></div>' for x in dirs)
+    out = []
+    for x in dirs:
+        out.append(
+            f'<div class="card"><div class="meta"><span class="pill">{e(x.get("track", ""))}</span>'
+            f'<span class="pill">机会分 {float(x.get("track_score") or 0):.0f}</span>'
+            f'<span class="pill">开发量 {e(x.get("effort", "—"))}</span>'
+            f'{"<span class=pill>经验估值 · 数据缺口</span>" if x.get("estimated") else ""}</div>'
+            f'<h3>{e(x["title"])}</h3><p><b>切入点：</b>{e(x["hook"])}</p>'
+            f'<p><b>玩法骨架：</b>{e(x["skeleton"])}</p>'
+            f'<p class="pit"><b>避坑：</b>{e(x["pitfall"])}</p>'
+            f'{example_chips(x.get("examples", []), "该方向的实例")}</div>')
+    return "".join(out)
 
 
 def case_cards(items: list[dict], side: str) -> str:
@@ -599,7 +628,9 @@ def case_cards(items: list[dict], side: str) -> str:
     out = []
     for x in items:
         metrics: list[str] = []
-        if x.get("heat") is not None:
+        if x.get("heat_text"):
+            metrics.append(f"热度 {x['heat_text']}")
+        elif x.get("heat") is not None:
             metrics.append(f"热度 {x['heat']:.0f}")
         if x.get("rating") is not None:
             metrics.append(f"评分 {x['rating']:.1f}")
@@ -617,6 +648,8 @@ def case_cards(items: list[dict], side: str) -> str:
                   f'{"成功案例" if good else "失败案例"}</span>')
         if x.get("off_period"):
             badges += f'<span class="tag amber">{e(x["period_label"])}</span>'
+        if x.get("verified"):
+            badges += '<span class="tag green">作品页已核实</span>'
         src = (f'<a class="csrc" href="{e(x["url"])}" target="_blank" rel="noopener">'
                f'{e(x["source_label"])} ↗</a>') if x.get("url") else ""
         reasons = "".join(f"<li>{e(r)}</li>" for r in x.get("reasons", []))
@@ -755,7 +788,7 @@ def daily_page(key: str, bundle: dict, ins: dict) -> str:
     hl = d.get("highlights", [])
     if hl:
         body += section("标杆作品", f"{len(hl)} 款",
-                        "人工核对过的展示名与评分，用于校准连写榜单的解析。",
+                        "展示名与评分来自快报连写榜单的人工核对，非作品页核实口径；具体案例以已核实档案为准。",
                         '<div class="list">' + "".join(
                             f'<div class="item"><div class="row"><div class="rank">·</div>'
                             f'<div class="rowmain"><div class="ttl">{e(h["name"])}</div>'
@@ -967,6 +1000,23 @@ python3 run.py refresh --days 7 --proxy http://127.0.0.1:7890
 python3 run.py ingest --file my_games.csv --date 2026-12-06</pre>""")
     live = ("成功" if status.get("live_ok") else
             ("未成功 / 未启用" if status.get("live_ok") is False else "未启用"))
+    verified = bundle.get("verified_games", [])
+    vm = bundle.get("verified_meta", {})
+    if verified:
+        vrows = "".join(
+            f'<div class="srcrow"><div class="sbody"><b>{e(g["name"])}</b>'
+            f'<span class="skind">作品页已核实</span>'
+            f'<div><a class="surl" href="{e(g["url"])}" target="_blank" rel="noopener">'
+            f'{e(g["url"])} ↗</a></div>'
+            f'<div class="snote">热度 {e(g.get("heat") or "—")} · 关注 {e(g.get("follow") or "—")}'
+            f' · 评分 {e(g.get("rating") if g.get("rating") is not None else "作品页未显示")}'
+            f' · 标签 {e("、".join(g.get("tags") or []))}</div>'
+            f'<div class="snote">{e(g.get("note", ""))}</div></div></div>' for g in verified)
+        body += section("已核实作品档案", f"{len(verified)} 款 · 核实于 {e(vm.get('verified_at') or '—')}",
+                        e(vm.get("note") or "数据逐页取自作品详情页，未显示的指标留空。"),
+                        f'<div class="list">{vrows}</div>')
+        if vm.get("method"):
+            body += f'<p class="note">{e(vm["method"])}</p>'
     catalog = bundle.get("source_catalog", [])
     if catalog:
         crows = "".join(
@@ -984,11 +1034,11 @@ python3 run.py ingest --file my_games.csv --date 2026-12-06</pre>""")
                         "案例只用于说明机会与避坑，不构成平台官方结论。",
                         f'<div class="card"><p class="note">{e(cm)}</p>'
                         '<ul class="plain">'
-                        '<li>「成功案例」必须进入 Top10 头部，且有热度 / 评分 / 评论等可观测指标支撑</li>'
-                        '<li>「失败案例」覆盖热度高但低分、高分低曝、零评论未开分三类</li>'
-                        '<li>轻量快照没有热度口径时，用含热度的历史快报案例补足，并标注「跨期参考」</li>'
-                        '<li>跨期案例按自身日期的中位 / 峰值 / 纯占位率描述，不套用本期口径</li>'
-                        '<li>名称无法可靠还原时显示「第 N 名（名称未可靠还原）」，绝不展示错名</li>'
+                        '<li>具体游戏只来自已核实的作品详情页，每款都带可点开的 /app/{id} 链接</li>'
+                        '<li>作品页没显示评分时留空，不拿榜单页 / 快报的评分冒充作品页数据</li>'
+                        '<li>热度 / 关注保留页面原样文本（如「12 万」），换算值只用于排序</li>'
+                        '<li>每条洞察与方向建议都挂至少 1 个已核实作品，并写明它为什么支撑该结论</li>'
+                        '<li>连写快报只用于统计；名称切分不可靠时不点名，不编造作品指标</li>'
                         '</ul></div>')
     body += section("数据来源与已知局限", "合规口径",
                     "只读取公开可访问数据，不绕过登录与鉴权，不抓取用户隐私，低频 + 缓存。",
@@ -998,7 +1048,7 @@ python3 run.py ingest --file my_games.csv --date 2026-12-06</pre>""")
 <ul class="plain">
 <li>热度是平台曝光量，不是真实玩家数；评分与评论才代表参与</li>
 <li>每日快报只覆盖当日首发新品，不含长尾老作品</li>
-<li>连写榜单里的名称与作者无法 100% 可靠切分，展示名优先取人工核对的标杆清单</li>
+<li>连写榜单只用于统计，具体游戏一律以作品详情页核实结果为准，不确定的不点名</li>
 <li>制造频道标签体系不含「文字 / 剧情」类目，该方向以官方周报与聚光灯榜旁证给出经验估值</li>
 <li>站内接口结构可能变动，工具对失败做了降级；建议连续积累 2~4 周再做投入决策</li>
 </ul></div>""")
@@ -1158,9 +1208,11 @@ def build_site(bundle: dict, status: dict, out_dir: str | Path,
 
     def case_brief(x: dict) -> dict:
         return {"name": x["name"], "verdict": x["verdict"], "track": x["track"],
-                "heat": x["heat"], "rating": x["rating"], "rank": x["rank"],
+                "heat": x["heat"], "heat_text": x.get("heat_text"),
+                "rating": x["rating"], "rank": x["rank"],
                 "off_period": x["off_period"], "period_label": x["period_label"],
-                "source_label": x["source_label"], "url": x["url"]}
+                "source_label": x["source_label"], "url": x["url"],
+                "verified": x.get("verified", False)}
 
     def case_pack(v: dict) -> dict:
         c = v.get("cases", {})
@@ -1187,6 +1239,9 @@ def build_site(bundle: dict, status: dict, out_dir: str | Path,
             "top_insights": ins["items"][:3],
             "source_catalog": bundle.get("source_catalog"),
             "case_method": bundle.get("case_method"),
+            "headline_examples": ins.get("headline_examples", []),
+            "verified_games": bundle.get("verified_games", []),
+            "verified_meta": bundle.get("verified_meta", {}),
         },
         "days.json": {k: {"date": k, "complete": v.get("complete"), "count": v.get("count"),
                           "stats": v.get("stats"), "signals": v.get("signals"),

@@ -173,6 +173,13 @@ footer{text-align:center;color:var(--ink3);font-size:10.5px;padding:26px 0 0}
 .srcrow .snote{font-size:11.5px;color:var(--ink3);line-height:1.6;margin-top:4px}
 .srcrow .scnt{flex:none;font-size:11px;color:var(--ink3);white-space:nowrap;text-align:right;line-height:1.7}
 .srcrow .skind{font-size:10px;padding:1px 6px;border-radius:4px;background:#f0f2ef;color:var(--ink3);margin-left:6px}
+.exbox{margin:9px 0;padding:9px 11px;background:#f2f6f3;border-radius:7px;border-left:2px solid var(--green)}
+.exitem{font-size:11.5px;padding:4px 0;border-bottom:1px dashed var(--line2)}
+.exitem:last-child{border-bottom:0}
+.exitem b{color:var(--accent);font-weight:600}
+.exitem .exm{margin-left:7px;color:var(--ink3);font-size:10.5px}
+.exitem .exwhy{color:var(--ink2);line-height:1.6;margin-top:2px}
+.exbox .lbl{margin-bottom:6px}
 
 @media(max-width:880px){
  .case .csrc{margin-left:0}

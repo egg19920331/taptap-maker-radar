@@ -28,7 +28,25 @@
       "confidence": "中",
       "link": "",
       "rank": 1,
-      "confidence_note": "两期佐证"
+      "confidence_note": "两期佐证",
+      "examples": [
+        {
+          "name": "刷盘子模拟器",
+          "url": "https://www.taptap.cn/app/1116848?os=android",
+          "track": "模拟经营",
+          "metric": "作品页热度 6.5 万 / 关注 6.3 万",
+          "why": "第一人称洗碗模拟，单一动作驱动、数值成长闭环；作品页未显示评分，榜单页曾记录 8.7，两者口径不同。",
+          "verified": true
+        },
+        {
+          "name": "火力不足恐惧症",
+          "url": "https://www.taptap.cn/app/972285?os=android",
+          "track": "策略塔防",
+          "metric": "作品页热度 24 万 / 关注 22 万 / 评分 9.5",
+          "why": "作品页显示评分 9.5 与策略榜 #10；开发者注明为早期测试版、推荐 PC 游玩。规则 / 数值 / 布阵驱动，适合 AI 制造。",
+          "verified": true
+        }
+      ]
     },
     {
       "kind": "opportunity",
@@ -58,7 +76,25 @@
       "confidence": "中",
       "link": "",
       "rank": 2,
-      "confidence_note": "两期佐证"
+      "confidence_note": "两期佐证",
+      "examples": [
+        {
+          "name": "火力不足恐惧症",
+          "url": "https://www.taptap.cn/app/972285?os=android",
+          "track": "策略塔防",
+          "metric": "作品页热度 24 万 / 关注 22 万 / 评分 9.5",
+          "why": "作品页显示评分 9.5 与策略榜 #10；开发者注明为早期测试版、推荐 PC 游玩。规则 / 数值 / 布阵驱动，适合 AI 制造。",
+          "verified": true
+        },
+        {
+          "name": "多米诺的子弹工厂",
+          "url": "https://www.taptap.cn/app/956393?os=android",
+          "track": "策略塔防",
+          "metric": "作品页热度 26 万 / 关注 22 万",
+          "why": "开发者在作品页明确写明「本游戏代码全程由 AI 编写 / 含 AI 生成游戏资产」，是 AI 制造适配度的直接证据；塔防 + 自动化流水线。",
+          "verified": true
+        }
+      ]
     },
     {
       "kind": "structure",
@@ -90,7 +126,25 @@
       "confidence": "中",
       "link": "",
       "rank": 3,
-      "confidence_note": "两期佐证"
+      "confidence_note": "两期佐证",
+      "examples": [
+        {
+          "name": "刷盘子模拟器",
+          "url": "https://www.taptap.cn/app/1116848?os=android",
+          "track": "模拟经营",
+          "metric": "作品页热度 6.5 万 / 关注 6.3 万",
+          "why": "第一人称洗碗模拟，单一动作驱动、数值成长闭环；作品页未显示评分，榜单页曾记录 8.7，两者口径不同。",
+          "verified": true
+        },
+        {
+          "name": "火力不足恐惧症",
+          "url": "https://www.taptap.cn/app/972285?os=android",
+          "track": "策略塔防",
+          "metric": "作品页热度 24 万 / 关注 22 万 / 评分 9.5",
+          "why": "作品页显示评分 9.5 与策略榜 #10；开发者注明为早期测试版、推荐 PC 游玩。规则 / 数值 / 布阵驱动，适合 AI 制造。",
+          "verified": true
+        }
+      ]
     },
     {
       "kind": "risk",
@@ -120,7 +174,25 @@
       "confidence": "中",
       "link": "",
       "rank": 4,
-      "confidence_note": "两期佐证"
+      "confidence_note": "两期佐证",
+      "examples": [
+        {
+          "name": "吃光这座超市",
+          "url": "https://www.taptap.cn/app/1040427?os=android",
+          "track": "轻休闲街机",
+          "metric": "作品页热度 12 万 / 关注 11 万",
+          "why": "页面明确挂 TapTap制造 标签；简介写明灵感来自「野兽先生吃光超市挑战」，是具体生活场景 + 一句话钩子。",
+          "verified": true
+        },
+        {
+          "name": "火力不足恐惧症",
+          "url": "https://www.taptap.cn/app/972285?os=android",
+          "track": "策略塔防",
+          "metric": "作品页热度 24 万 / 关注 22 万 / 评分 9.5",
+          "why": "作品页显示评分 9.5 与策略榜 #10；开发者注明为早期测试版、推荐 PC 游玩。规则 / 数值 / 布阵驱动，适合 AI 制造。",
+          "verified": true
+        }
+      ]
     },
     {
       "kind": "structure",
@@ -149,7 +221,25 @@
       "confidence": "中",
       "link": "",
       "rank": 5,
-      "confidence_note": "两期佐证"
+      "confidence_note": "两期佐证",
+      "examples": [
+        {
+          "name": "火力不足恐惧症",
+          "url": "https://www.taptap.cn/app/972285?os=android",
+          "track": "策略塔防",
+          "metric": "作品页热度 24 万 / 关注 22 万 / 评分 9.5",
+          "why": "作品页显示评分 9.5 与策略榜 #10；开发者注明为早期测试版、推荐 PC 游玩。规则 / 数值 / 布阵驱动，适合 AI 制造。",
+          "verified": true
+        },
+        {
+          "name": "多米诺的子弹工厂",
+          "url": "https://www.taptap.cn/app/956393?os=android",
+          "track": "策略塔防",
+          "metric": "作品页热度 26 万 / 关注 22 万",
+          "why": "开发者在作品页明确写明「本游戏代码全程由 AI 编写 / 含 AI 生成游戏资产」，是 AI 制造适配度的直接证据；塔防 + 自动化流水线。",
+          "verified": true
+        }
+      ]
     },
     {
       "kind": "trend",
@@ -178,7 +268,25 @@
       "confidence": "中",
       "link": "",
       "rank": 6,
-      "confidence_note": "两期佐证"
+      "confidence_note": "两期佐证",
+      "examples": [
+        {
+          "name": "火力不足恐惧症",
+          "url": "https://www.taptap.cn/app/972285?os=android",
+          "track": "策略塔防",
+          "metric": "作品页热度 24 万 / 关注 22 万 / 评分 9.5",
+          "why": "作品页显示评分 9.5 与策略榜 #10；开发者注明为早期测试版、推荐 PC 游玩。规则 / 数值 / 布阵驱动，适合 AI 制造。",
+          "verified": true
+        },
+        {
+          "name": "多米诺的子弹工厂",
+          "url": "https://www.taptap.cn/app/956393?os=android",
+          "track": "策略塔防",
+          "metric": "作品页热度 26 万 / 关注 22 万",
+          "why": "开发者在作品页明确写明「本游戏代码全程由 AI 编写 / 含 AI 生成游戏资产」，是 AI 制造适配度的直接证据；塔防 + 自动化流水线。",
+          "verified": true
+        }
+      ]
     },
     {
       "kind": "structure",
@@ -216,7 +324,25 @@
       "confidence": "高",
       "link": "",
       "rank": 7,
-      "confidence_note": "多期反复出现"
+      "confidence_note": "多期反复出现",
+      "examples": [
+        {
+          "name": "火力不足恐惧症",
+          "url": "https://www.taptap.cn/app/972285?os=android",
+          "track": "策略塔防",
+          "metric": "作品页热度 24 万 / 关注 22 万 / 评分 9.5",
+          "why": "作品页显示评分 9.5 与策略榜 #10；开发者注明为早期测试版、推荐 PC 游玩。规则 / 数值 / 布阵驱动，适合 AI 制造。",
+          "verified": true
+        },
+        {
+          "name": "多米诺的子弹工厂",
+          "url": "https://www.taptap.cn/app/956393?os=android",
+          "track": "策略塔防",
+          "metric": "作品页热度 26 万 / 关注 22 万",
+          "why": "开发者在作品页明确写明「本游戏代码全程由 AI 编写 / 含 AI 生成游戏资产」，是 AI 制造适配度的直接证据；塔防 + 自动化流水线。",
+          "verified": true
+        }
+      ]
     },
     {
       "kind": "structure",
@@ -244,7 +370,25 @@
       "confidence": "中",
       "link": "",
       "rank": 8,
-      "confidence_note": "两期佐证"
+      "confidence_note": "两期佐证",
+      "examples": [
+        {
+          "name": "火力不足恐惧症",
+          "url": "https://www.taptap.cn/app/972285?os=android",
+          "track": "策略塔防",
+          "metric": "作品页热度 24 万 / 关注 22 万 / 评分 9.5",
+          "why": "作品页显示评分 9.5 与策略榜 #10；开发者注明为早期测试版、推荐 PC 游玩。规则 / 数值 / 布阵驱动，适合 AI 制造。",
+          "verified": true
+        },
+        {
+          "name": "多米诺的子弹工厂",
+          "url": "https://www.taptap.cn/app/956393?os=android",
+          "track": "策略塔防",
+          "metric": "作品页热度 26 万 / 关注 22 万",
+          "why": "开发者在作品页明确写明「本游戏代码全程由 AI 编写 / 含 AI 生成游戏资产」，是 AI 制造适配度的直接证据；塔防 + 自动化流水线。",
+          "verified": true
+        }
+      ]
     },
     {
       "kind": "trend",
@@ -273,7 +417,25 @@
       "confidence": "中",
       "link": "",
       "rank": 9,
-      "confidence_note": "两期佐证"
+      "confidence_note": "两期佐证",
+      "examples": [
+        {
+          "name": "火力不足恐惧症",
+          "url": "https://www.taptap.cn/app/972285?os=android",
+          "track": "策略塔防",
+          "metric": "作品页热度 24 万 / 关注 22 万 / 评分 9.5",
+          "why": "作品页显示评分 9.5 与策略榜 #10；开发者注明为早期测试版、推荐 PC 游玩。规则 / 数值 / 布阵驱动，适合 AI 制造。",
+          "verified": true
+        },
+        {
+          "name": "多米诺的子弹工厂",
+          "url": "https://www.taptap.cn/app/956393?os=android",
+          "track": "策略塔防",
+          "metric": "作品页热度 26 万 / 关注 22 万",
+          "why": "开发者在作品页明确写明「本游戏代码全程由 AI 编写 / 含 AI 生成游戏资产」，是 AI 制造适配度的直接证据；塔防 + 自动化流水线。",
+          "verified": true
+        }
+      ]
     },
     {
       "kind": "risk",
@@ -302,7 +464,25 @@
       "confidence": "中",
       "link": "",
       "rank": 10,
-      "confidence_note": "两期佐证"
+      "confidence_note": "两期佐证",
+      "examples": [
+        {
+          "name": "火力不足恐惧症",
+          "url": "https://www.taptap.cn/app/972285?os=android",
+          "track": "策略塔防",
+          "metric": "作品页热度 24 万 / 关注 22 万 / 评分 9.5",
+          "why": "作品页显示评分 9.5 与策略榜 #10；开发者注明为早期测试版、推荐 PC 游玩。规则 / 数值 / 布阵驱动，适合 AI 制造。",
+          "verified": true
+        },
+        {
+          "name": "多米诺的子弹工厂",
+          "url": "https://www.taptap.cn/app/956393?os=android",
+          "track": "策略塔防",
+          "metric": "作品页热度 26 万 / 关注 22 万",
+          "why": "开发者在作品页明确写明「本游戏代码全程由 AI 编写 / 含 AI 生成游戏资产」，是 AI 制造适配度的直接证据；塔防 + 自动化流水线。",
+          "verified": true
+        }
+      ]
     },
     {
       "kind": "trend",
@@ -334,7 +514,25 @@
       "confidence": "高",
       "link": "",
       "rank": 11,
-      "confidence_note": "多期反复出现"
+      "confidence_note": "多期反复出现",
+      "examples": [
+        {
+          "name": "火力不足恐惧症",
+          "url": "https://www.taptap.cn/app/972285?os=android",
+          "track": "策略塔防",
+          "metric": "作品页热度 24 万 / 关注 22 万 / 评分 9.5",
+          "why": "作品页显示评分 9.5 与策略榜 #10；开发者注明为早期测试版、推荐 PC 游玩。规则 / 数值 / 布阵驱动，适合 AI 制造。",
+          "verified": true
+        },
+        {
+          "name": "多米诺的子弹工厂",
+          "url": "https://www.taptap.cn/app/956393?os=android",
+          "track": "策略塔防",
+          "metric": "作品页热度 26 万 / 关注 22 万",
+          "why": "开发者在作品页明确写明「本游戏代码全程由 AI 编写 / 含 AI 生成游戏资产」，是 AI 制造适配度的直接证据；塔防 + 自动化流水线。",
+          "verified": true
+        }
+      ]
     }
   ],
   "by_kind": {
@@ -367,7 +565,25 @@
         "confidence": "中",
         "link": "",
         "rank": 1,
-        "confidence_note": "两期佐证"
+        "confidence_note": "两期佐证",
+        "examples": [
+          {
+            "name": "刷盘子模拟器",
+            "url": "https://www.taptap.cn/app/1116848?os=android",
+            "track": "模拟经营",
+            "metric": "作品页热度 6.5 万 / 关注 6.3 万",
+            "why": "第一人称洗碗模拟，单一动作驱动、数值成长闭环；作品页未显示评分，榜单页曾记录 8.7，两者口径不同。",
+            "verified": true
+          },
+          {
+            "name": "火力不足恐惧症",
+            "url": "https://www.taptap.cn/app/972285?os=android",
+            "track": "策略塔防",
+            "metric": "作品页热度 24 万 / 关注 22 万 / 评分 9.5",
+            "why": "作品页显示评分 9.5 与策略榜 #10；开发者注明为早期测试版、推荐 PC 游玩。规则 / 数值 / 布阵驱动，适合 AI 制造。",
+            "verified": true
+          }
+        ]
       },
       {
         "kind": "opportunity",
@@ -397,7 +613,25 @@
         "confidence": "中",
         "link": "",
         "rank": 2,
-        "confidence_note": "两期佐证"
+        "confidence_note": "两期佐证",
+        "examples": [
+          {
+            "name": "火力不足恐惧症",
+            "url": "https://www.taptap.cn/app/972285?os=android",
+            "track": "策略塔防",
+            "metric": "作品页热度 24 万 / 关注 22 万 / 评分 9.5",
+            "why": "作品页显示评分 9.5 与策略榜 #10；开发者注明为早期测试版、推荐 PC 游玩。规则 / 数值 / 布阵驱动，适合 AI 制造。",
+            "verified": true
+          },
+          {
+            "name": "多米诺的子弹工厂",
+            "url": "https://www.taptap.cn/app/956393?os=android",
+            "track": "策略塔防",
+            "metric": "作品页热度 26 万 / 关注 22 万",
+            "why": "开发者在作品页明确写明「本游戏代码全程由 AI 编写 / 含 AI 生成游戏资产」，是 AI 制造适配度的直接证据；塔防 + 自动化流水线。",
+            "verified": true
+          }
+        ]
       }
     ],
     "risk": [
@@ -429,7 +663,25 @@
         "confidence": "中",
         "link": "",
         "rank": 4,
-        "confidence_note": "两期佐证"
+        "confidence_note": "两期佐证",
+        "examples": [
+          {
+            "name": "吃光这座超市",
+            "url": "https://www.taptap.cn/app/1040427?os=android",
+            "track": "轻休闲街机",
+            "metric": "作品页热度 12 万 / 关注 11 万",
+            "why": "页面明确挂 TapTap制造 标签；简介写明灵感来自「野兽先生吃光超市挑战」，是具体生活场景 + 一句话钩子。",
+            "verified": true
+          },
+          {
+            "name": "火力不足恐惧症",
+            "url": "https://www.taptap.cn/app/972285?os=android",
+            "track": "策略塔防",
+            "metric": "作品页热度 24 万 / 关注 22 万 / 评分 9.5",
+            "why": "作品页显示评分 9.5 与策略榜 #10；开发者注明为早期测试版、推荐 PC 游玩。规则 / 数值 / 布阵驱动，适合 AI 制造。",
+            "verified": true
+          }
+        ]
       },
       {
         "kind": "risk",
@@ -458,7 +710,25 @@
         "confidence": "中",
         "link": "",
         "rank": 10,
-        "confidence_note": "两期佐证"
+        "confidence_note": "两期佐证",
+        "examples": [
+          {
+            "name": "火力不足恐惧症",
+            "url": "https://www.taptap.cn/app/972285?os=android",
+            "track": "策略塔防",
+            "metric": "作品页热度 24 万 / 关注 22 万 / 评分 9.5",
+            "why": "作品页显示评分 9.5 与策略榜 #10；开发者注明为早期测试版、推荐 PC 游玩。规则 / 数值 / 布阵驱动，适合 AI 制造。",
+            "verified": true
+          },
+          {
+            "name": "多米诺的子弹工厂",
+            "url": "https://www.taptap.cn/app/956393?os=android",
+            "track": "策略塔防",
+            "metric": "作品页热度 26 万 / 关注 22 万",
+            "why": "开发者在作品页明确写明「本游戏代码全程由 AI 编写 / 含 AI 生成游戏资产」，是 AI 制造适配度的直接证据；塔防 + 自动化流水线。",
+            "verified": true
+          }
+        ]
       }
     ],
     "trend": [
@@ -489,7 +759,25 @@
         "confidence": "中",
         "link": "",
         "rank": 6,
-        "confidence_note": "两期佐证"
+        "confidence_note": "两期佐证",
+        "examples": [
+          {
+            "name": "火力不足恐惧症",
+            "url": "https://www.taptap.cn/app/972285?os=android",
+            "track": "策略塔防",
+            "metric": "作品页热度 24 万 / 关注 22 万 / 评分 9.5",
+            "why": "作品页显示评分 9.5 与策略榜 #10；开发者注明为早期测试版、推荐 PC 游玩。规则 / 数值 / 布阵驱动，适合 AI 制造。",
+            "verified": true
+          },
+          {
+            "name": "多米诺的子弹工厂",
+            "url": "https://www.taptap.cn/app/956393?os=android",
+            "track": "策略塔防",
+            "metric": "作品页热度 26 万 / 关注 22 万",
+            "why": "开发者在作品页明确写明「本游戏代码全程由 AI 编写 / 含 AI 生成游戏资产」，是 AI 制造适配度的直接证据；塔防 + 自动化流水线。",
+            "verified": true
+          }
+        ]
       },
       {
         "kind": "trend",
@@ -518,7 +806,25 @@
         "confidence": "中",
         "link": "",
         "rank": 9,
-        "confidence_note": "两期佐证"
+        "confidence_note": "两期佐证",
+        "examples": [
+          {
+            "name": "火力不足恐惧症",
+            "url": "https://www.taptap.cn/app/972285?os=android",
+            "track": "策略塔防",
+            "metric": "作品页热度 24 万 / 关注 22 万 / 评分 9.5",
+            "why": "作品页显示评分 9.5 与策略榜 #10；开发者注明为早期测试版、推荐 PC 游玩。规则 / 数值 / 布阵驱动，适合 AI 制造。",
+            "verified": true
+          },
+          {
+            "name": "多米诺的子弹工厂",
+            "url": "https://www.taptap.cn/app/956393?os=android",
+            "track": "策略塔防",
+            "metric": "作品页热度 26 万 / 关注 22 万",
+            "why": "开发者在作品页明确写明「本游戏代码全程由 AI 编写 / 含 AI 生成游戏资产」，是 AI 制造适配度的直接证据；塔防 + 自动化流水线。",
+            "verified": true
+          }
+        ]
       },
       {
         "kind": "trend",
@@ -550,7 +856,25 @@
         "confidence": "高",
         "link": "",
         "rank": 11,
-        "confidence_note": "多期反复出现"
+        "confidence_note": "多期反复出现",
+        "examples": [
+          {
+            "name": "火力不足恐惧症",
+            "url": "https://www.taptap.cn/app/972285?os=android",
+            "track": "策略塔防",
+            "metric": "作品页热度 24 万 / 关注 22 万 / 评分 9.5",
+            "why": "作品页显示评分 9.5 与策略榜 #10；开发者注明为早期测试版、推荐 PC 游玩。规则 / 数值 / 布阵驱动，适合 AI 制造。",
+            "verified": true
+          },
+          {
+            "name": "多米诺的子弹工厂",
+            "url": "https://www.taptap.cn/app/956393?os=android",
+            "track": "策略塔防",
+            "metric": "作品页热度 26 万 / 关注 22 万",
+            "why": "开发者在作品页明确写明「本游戏代码全程由 AI 编写 / 含 AI 生成游戏资产」，是 AI 制造适配度的直接证据；塔防 + 自动化流水线。",
+            "verified": true
+          }
+        ]
       }
     ],
     "structure": [
@@ -584,7 +908,25 @@
         "confidence": "中",
         "link": "",
         "rank": 3,
-        "confidence_note": "两期佐证"
+        "confidence_note": "两期佐证",
+        "examples": [
+          {
+            "name": "刷盘子模拟器",
+            "url": "https://www.taptap.cn/app/1116848?os=android",
+            "track": "模拟经营",
+            "metric": "作品页热度 6.5 万 / 关注 6.3 万",
+            "why": "第一人称洗碗模拟，单一动作驱动、数值成长闭环；作品页未显示评分，榜单页曾记录 8.7，两者口径不同。",
+            "verified": true
+          },
+          {
+            "name": "火力不足恐惧症",
+            "url": "https://www.taptap.cn/app/972285?os=android",
+            "track": "策略塔防",
+            "metric": "作品页热度 24 万 / 关注 22 万 / 评分 9.5",
+            "why": "作品页显示评分 9.5 与策略榜 #10；开发者注明为早期测试版、推荐 PC 游玩。规则 / 数值 / 布阵驱动，适合 AI 制造。",
+            "verified": true
+          }
+        ]
       },
       {
         "kind": "structure",
@@ -613,7 +955,25 @@
         "confidence": "中",
         "link": "",
         "rank": 5,
-        "confidence_note": "两期佐证"
+        "confidence_note": "两期佐证",
+        "examples": [
+          {
+            "name": "火力不足恐惧症",
+            "url": "https://www.taptap.cn/app/972285?os=android",
+            "track": "策略塔防",
+            "metric": "作品页热度 24 万 / 关注 22 万 / 评分 9.5",
+            "why": "作品页显示评分 9.5 与策略榜 #10；开发者注明为早期测试版、推荐 PC 游玩。规则 / 数值 / 布阵驱动，适合 AI 制造。",
+            "verified": true
+          },
+          {
+            "name": "多米诺的子弹工厂",
+            "url": "https://www.taptap.cn/app/956393?os=android",
+            "track": "策略塔防",
+            "metric": "作品页热度 26 万 / 关注 22 万",
+            "why": "开发者在作品页明确写明「本游戏代码全程由 AI 编写 / 含 AI 生成游戏资产」，是 AI 制造适配度的直接证据；塔防 + 自动化流水线。",
+            "verified": true
+          }
+        ]
       },
       {
         "kind": "structure",
@@ -651,7 +1011,25 @@
         "confidence": "高",
         "link": "",
         "rank": 7,
-        "confidence_note": "多期反复出现"
+        "confidence_note": "多期反复出现",
+        "examples": [
+          {
+            "name": "火力不足恐惧症",
+            "url": "https://www.taptap.cn/app/972285?os=android",
+            "track": "策略塔防",
+            "metric": "作品页热度 24 万 / 关注 22 万 / 评分 9.5",
+            "why": "作品页显示评分 9.5 与策略榜 #10；开发者注明为早期测试版、推荐 PC 游玩。规则 / 数值 / 布阵驱动，适合 AI 制造。",
+            "verified": true
+          },
+          {
+            "name": "多米诺的子弹工厂",
+            "url": "https://www.taptap.cn/app/956393?os=android",
+            "track": "策略塔防",
+            "metric": "作品页热度 26 万 / 关注 22 万",
+            "why": "开发者在作品页明确写明「本游戏代码全程由 AI 编写 / 含 AI 生成游戏资产」，是 AI 制造适配度的直接证据；塔防 + 自动化流水线。",
+            "verified": true
+          }
+        ]
       },
       {
         "kind": "structure",
@@ -679,7 +1057,25 @@
         "confidence": "中",
         "link": "",
         "rank": 8,
-        "confidence_note": "两期佐证"
+        "confidence_note": "两期佐证",
+        "examples": [
+          {
+            "name": "火力不足恐惧症",
+            "url": "https://www.taptap.cn/app/972285?os=android",
+            "track": "策略塔防",
+            "metric": "作品页热度 24 万 / 关注 22 万 / 评分 9.5",
+            "why": "作品页显示评分 9.5 与策略榜 #10；开发者注明为早期测试版、推荐 PC 游玩。规则 / 数值 / 布阵驱动，适合 AI 制造。",
+            "verified": true
+          },
+          {
+            "name": "多米诺的子弹工厂",
+            "url": "https://www.taptap.cn/app/956393?os=android",
+            "track": "策略塔防",
+            "metric": "作品页热度 26 万 / 关注 22 万",
+            "why": "开发者在作品页明确写明「本游戏代码全程由 AI 编写 / 含 AI 生成游戏资产」，是 AI 制造适配度的直接证据；塔防 + 自动化流水线。",
+            "verified": true
+          }
+        ]
       }
     ]
   },
@@ -809,6 +1205,24 @@
     }
   ],
   "headline": "优先试水「策略塔防、模拟经营」这类头部命中大于 1× 的赛道（用更少供给抢到更多曝光）；避开在「轻休闲街机」做泛品类堆量（26 款供给只换来 0.87× 头部命中）；11 个统计日里只有 2 天含热度口径，流量类结论以这几天为准。",
+  "headline_examples": [
+    {
+      "name": "火力不足恐惧症",
+      "url": "https://www.taptap.cn/app/972285?os=android",
+      "track": "策略塔防",
+      "metric": "作品页热度 24 万 / 关注 22 万 / 评分 9.5",
+      "why": "作品页显示评分 9.5 与策略榜 #10；开发者注明为早期测试版、推荐 PC 游玩。规则 / 数值 / 布阵驱动，适合 AI 制造。",
+      "verified": true
+    },
+    {
+      "name": "多米诺的子弹工厂",
+      "url": "https://www.taptap.cn/app/956393?os=android",
+      "track": "策略塔防",
+      "metric": "作品页热度 26 万 / 关注 22 万",
+      "why": "开发者在作品页明确写明「本游戏代码全程由 AI 编写 / 含 AI 生成游戏资产」，是 AI 制造适配度的直接证据；塔防 + 自动化流水线。",
+      "verified": true
+    }
+  ],
   "day_briefs": {
     "2026-08-16": "60 款新品，热度中位 26、峰值 408；机会分最高 「角色扮演修仙」85 分。「模拟」供给最多（16 款），但要看头部席位落在哪。",
     "2026-08-27": "53 款新品，热度中位 54、峰值 789；机会分最高 「策略塔防」76 分。「模拟」供给最多（12 款），但要看头部席位落在哪。",
@@ -836,6 +1250,6 @@
     "weeks": 6,
     "complete_days": 2,
     "tracks": 7,
-    "generated_at": "2026-12-07T10:36:36"
+    "generated_at": "2026-12-07T13:50:41"
   }
 }

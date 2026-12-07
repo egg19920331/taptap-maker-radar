@@ -100,6 +100,10 @@ def daily_digest(date_str: str, days: dict[str, dict], base: dict,
         period=date_str, fallback=fallback)
     day_sources = CS.build_source_pages(day["records"])
     directions = analysis.get("directions", [])
+    vgames = CS.load_verified()
+    for dr in directions:
+        dr["examples"] = CS.examples_for(vgames, tracks_all,
+                                         prefer=dr.get("track", ""), limit=1)
     top_track = tracks[0]["track"] if tracks else ""
     matched = next((d for d in DIRECTIONS if d["track"] == top_track), None)
 
@@ -223,6 +227,10 @@ def weekly_digest(week_key: str, weeks: dict[str, dict], days: dict[str, dict],
         directions = sorted(
             [dict(d, track_score=0, tier="—", data_basis=d["why"], flags=[], estimated=True)
              for d in DIRECTIONS], key=lambda d: -MAKER_FIT.get(d["track"], 0.5))[:4]
+    vgames = CS.load_verified()
+    for dr in directions:
+        dr["examples"] = CS.examples_for(vgames, tracks,
+                                         prefer=dr.get("track", ""), limit=1)
 
     # 被埋没的高分：口碑在线但热度低于同期中位
     buried = []
@@ -305,5 +313,7 @@ def build_all(days: dict[str, dict], base: dict) -> dict:
         "overall_count": len(all_records),
         "source_catalog": CS.site_source_catalog(),
         "case_method": CS.METHOD_NOTE,
+        "verified_games": CS.load_verified(),
+        "verified_meta": CS.verified_meta(),
         "generated_at": __import__("datetime").datetime.now().isoformat(timespec="seconds"),
     }

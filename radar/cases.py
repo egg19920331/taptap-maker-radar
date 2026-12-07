@@ -14,15 +14,26 @@
 
 from __future__ import annotations
 
+import json
 import statistics
 from collections import defaultdict
+from pathlib import Path
 
-from .config import APP_DETAIL, AVOID_LIST, BASE, CALENDAR, CHART_PAGE, TAG_MAKER
+from .config import (APP_DETAIL, AVOID_LIST, BASE, CALENDAR, CHART_PAGE,
+                     TAG_MAKER, TRACK_RULES)
+
+VERIFIED_FILE = Path(__file__).resolve().parents[1] / "data" / "verified_games.json"
 
 METHOD_NOTE = (
-    "以下归因基于公开可观测指标（热度、排名、评分、评论数、标签、赛道供给与头部命中效率）做推断，"
-    "不是平台官方结论。制造频道每日快报的榜单是连写文本，名称与作者无法 100% 可靠切分，"
-    "未匹配到人工核对清单的作品一律匿名标注，避免把错名当成真实作品。"
+    "具体作品的数据逐页取自 TapTap 作品详情页（/app/{id}），只记录页面实际显示的字段："
+    "作品页未展示评分时一律留空，不沿用榜单页或快报里的评分；热度 / 关注保留页面原样文本。"
+    "归因是基于这些公开指标的推断，不是平台官方结论。每日快报的连写榜单只用于统计，"
+    "不再当作具体作品案例——名称与作者无法可靠切分时，宁可不点名。"
+)
+
+VERIFIED_NOTE = (
+    "下列案例均来自已核实的 TapTap 作品详情页，名称、标签与热度 / 关注可在作品页直接核对；"
+    "指标口径以页面显示为准，与快报 / 榜单口径不完全可比。"
 )
 
 DETAIL_NOTE = (
@@ -374,15 +385,158 @@ def _case_item(r: dict, kind: str, side: str, ctx: dict) -> dict:
     }
 
 
+# ---------------------------------------------------------------------------
+# 三、已核实作品：具体游戏只来自作品详情页
+# ---------------------------------------------------------------------------
+
+def load_verified(path: str | Path | None = None) -> list[dict]:
+    """读取已核实作品档案；每条都必须有作品页 URL，没档案就不点名。"""
+    p = Path(path) if path else VERIFIED_FILE
+    if not p.is_file():
+        return []
+    try:
+        data = json.loads(p.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return []
+    games = data.get("games", []) if isinstance(data, dict) else []
+    return [g for g in games if g.get("name") and g.get("url")]
+
+
+def verified_meta(path: str | Path | None = None) -> dict:
+    """档案的核实时间与口径说明，供关于页展示。"""
+    p = Path(path) if path else VERIFIED_FILE
+    if not p.is_file():
+        return {"verified_at": None, "source": "", "method": "", "count": 0,
+                "note": VERIFIED_NOTE}
+    try:
+        d = json.loads(p.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {"verified_at": None, "source": "", "method": "", "count": 0,
+                "note": VERIFIED_NOTE}
+    return {"verified_at": d.get("verified_at"), "source": d.get("source"),
+            "method": d.get("method"), "count": len(d.get("games", [])),
+            "note": VERIFIED_NOTE}
+
+
+def _verified_track(g: dict, track_rows: list[dict]) -> str:
+    """用作品页标签匹配赛道；匹配不到就留空，不硬塞进高机会赛道。"""
+    joined = " ".join(g.get("tags") or [])
+    names = {r["track"] for r in (track_rows or [])}
+    hits = [t for t, kws in TRACK_RULES if any(k in joined for k in kws)]
+    return next((t for t in hits if t in names), hits[0] if hits else "")
+
+
+def verified_case_items(verified: list[dict], track_rows: list[dict] | None = None,
+                        limit: int = 3) -> dict:
+    """把已核实档案拆成机会证据 / 风险提示，字段兼容 case_cards。"""
+    rows = track_rows or []
+    by_track = {r["track"]: r for r in rows}
+    good: list[dict] = []
+    bad: list[dict] = []
+
+    for g in verified or []:
+        track = _verified_track(g, rows)
+        tinfo = by_track.get(track, {})
+        heat_num = float(g.get("heat_num") or 0)
+        rating = g.get("rating")
+        facts = [f"作品页显示热度 {g.get('heat') or '未提供'}、关注 {g.get('follow') or '未提供'}"]
+        if rating is not None:
+            facts.append(f"评分 {rating:.1f}（作品页直接显示）")
+        else:
+            facts.append("作品页未显示评分，榜单里的评分不作为本案例依据")
+        if g.get("tags"):
+            facts.append("作品页标签：" + "、".join(g["tags"]))
+        if tinfo:
+            facts.append(f"所属「{track}」机会分 {float(tinfo.get('score') or 0):.0f}，"
+                         f"头部命中 {float(tinfo.get('hit_efficiency') or 0):.2f}×")
+        if g.get("note"):
+            facts.append(g["note"])
+        item = {
+            "name": g["name"], "date": g.get("release", ""),
+            "off_period": False, "period_label": "作品页核实", "rank": None,
+            "heat": None, "heat_text": g.get("heat"), "heat_num": heat_num,
+            "rating": rating, "comments": None,
+            "tags": list(g.get("tags") or []), "track": track,
+            "url": g["url"], "source_label": "TapTap 作品页（已核实）",
+            "verified": True, "app_id": g.get("app_id"),
+            "follow_text": g.get("follow"), "supplier": g.get("supplier"),
+        }
+        strong = (rating is not None and float(rating) >= 9.0) or heat_num >= 100000
+        if strong:
+            good.append(dict(item,
+                verdict=("作品页高分且高曝光" if rating is not None else "作品页曝光跑通"),
+                reasons=facts,
+                lesson="可借鉴：用一句话讲清的具体场景做标题，玩法收敛到规则 / 数值 / 文本驱动；"
+                       "本例标签与热度可在作品页直接核对。",
+                link=f"对应机会：{track or '制造赛道'} · 作品页已核实"))
+        else:
+            bad.append(dict(item,
+                verdict="作品页曝光偏低 / 评分缺位",
+                reasons=facts,
+                lesson="应避免：作品页没显示评分或热度偏低时，别拿榜单分数当结论；"
+                       "先补齐标题钩子与标签覆盖，再决定是否投入。",
+                link="对应避坑：榜单评分不等于作品页证据，先核对作品页再决策"))
+
+    good.sort(key=lambda x: -(x["heat_num"] or 0))
+    bad.sort(key=lambda x: (x["heat_num"] or 0))
+    return {
+        "has_heat": True, "good": good[:limit], "bad": bad[:limit],
+        "off_period_count": len(good) + len(bad),
+        "method": METHOD_NOTE, "coverage_note": VERIFIED_NOTE,
+        "verified": True,
+    }
+
+
+def examples_for(verified: list[dict], track_rows: list[dict] | None = None,
+                 prefer: str = "", limit: int = 2) -> list[dict]:
+    """给洞察 / 建议配具体游戏例子：优先命中赛道，至少给一个已核实作品。"""
+    rows = track_rows or []
+    games = list(verified or [])
+    if not games:
+        return []
+    scored = []
+    for g in games:
+        t = _verified_track(g, rows)
+        s = 0
+        if t and t == prefer:
+            s += 10
+        if g.get("rating") is not None:
+            s += 3
+        s += min(float(g.get("heat_num") or 0) / 100000, 3)
+        scored.append((s, t, g))
+    scored.sort(key=lambda x: -x[0])
+    out = []
+    for _, t, g in scored[:limit]:
+        metric = f"作品页热度 {g.get('heat') or '—'}"
+        if g.get("follow"):
+            metric += f" / 关注 {g['follow']}"
+        if g.get("rating") is not None:
+            metric += f" / 评分 {g['rating']}"
+        why = g.get("note") or ("标签：" + "、".join(g.get("tags") or []))
+        out.append({"name": g["name"], "url": g["url"], "track": t,
+                    "metric": metric, "why": why, "verified": True})
+    return out
+
+
 def build_cases(records: list[dict], base: dict, *, median: float | None = None,
                 peak: float | None = None, tracks: list[dict] | None = None,
                 zero_rate: float | None = None, period: str = "",
-                fallback: list[dict] | None = None, limit: int = 3) -> dict:
+                fallback: list[dict] | None = None, limit: int = 3,
+                verified: list[dict] | None = None) -> dict:
     """为某一期日报 / 周报生成好坏案例。
 
-    当期无热度口径时，用全量归档里的案例补足，并显式标注为「跨期参考」，
-    保证每期都有具体可讲的东西，同时不把别期数据伪装成本期结论。
+    具体游戏只允许来自已核实的作品详情页档案；连写快报记录只用于统计口径，
+    不再把切分出来的名称和指标当成具体作品案例。没有档案时宁可不点名。
     """
+    vgames = load_verified() if verified is None else verified
+    if vgames:
+        return verified_case_items(vgames, tracks, limit)
+    return {"period": period, "has_heat": False, "good": [], "bad": [],
+            "off_period_count": 0, "method": METHOD_NOTE,
+            "coverage_note": "未找到已核实作品档案，本期不点名具体游戏。",
+            "verified": False}
+
+    # 以下为历史实现（连写快报切分），保留作数据回退参考，正常路径不再执行。
     highlights = base.get("highlights", [])
     track_map = {t["track"]: t for t in (tracks or [])}
     daily = [r for r in records if r.get("source") == "daily_report"]
