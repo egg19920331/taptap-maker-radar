@@ -612,5 +612,131 @@
         "note": "平台按「TapTap制造」标签聚合的作品列表，用于补充题材与评分样本；无热度口径。"
       }
     ]
+  },
+  "2026-W50": {
+    "week": "2026-W50",
+    "start": "2026-12-07",
+    "end": "2026-12-13",
+    "coverage": 0.143,
+    "summary": {
+      "days": 1,
+      "coverage": 0.143,
+      "complete_days": 0,
+      "total_records": 26,
+      "total_new": 26,
+      "avg_median": null,
+      "peak": null,
+      "open_rate": 0.077,
+      "zero_rate": 0.923
+    },
+    "top_tracks": [],
+    "signals": [
+      "本周（2026-12-07 ~ 2026-12-13）收录 1 个统计日 / 26 条记录，其中 0 天为含热度的完整快报，数据完整度 14%。",
+      "本期没有含热度的完整快报，热度类指标留空；平均开分率 8%，方向建议为经验估值，请结合后续完整快报复核。",
+      "供给升温：高分游戏 +4、2019 TapTap 最佳独立游戏 +1、2024 TapTap 最佳游戏 +1。升温赛道要留意拥挤。",
+      "供给退潮：TapTap制造 -13、模拟经营 -3、模拟 -3。退潮可能意味着口味转移，也可能意味着竞争变小。",
+      "本期数据完整度不足一半，结论请当作方向参考而非定论；接入在线采集后会自动补齐。"
+    ],
+    "brief": "覆盖 1/7 天、26 条记录，完整度 14%；机会分暂缺（热度样本不足），方向为经验估值；供给升温 高分游戏、2019 TapTap 最佳独立游戏。",
+    "cases": {
+      "good": [
+        {
+          "name": "成了个语：成语消消消",
+          "verdict": "又热又好：曝光与口碑同时在线",
+          "track": "轻休闲街机",
+          "heat": 367.0,
+          "rating": 10.0,
+          "rank": 4,
+          "off_period": true,
+          "period_label": "2026-08-27 快报（跨期参考）",
+          "source_label": "TapTap 制造每日快报",
+          "url": "https://www.taptap.cn/moment/842321158249382350"
+        },
+        {
+          "name": "末日100天",
+          "verdict": "又热又好：曝光与口碑同时在线",
+          "track": "生存冒险",
+          "heat": 789.0,
+          "rating": 9.6,
+          "rank": 1,
+          "off_period": true,
+          "period_label": "2026-08-27 快报（跨期参考）",
+          "source_label": "TapTap 制造每日快报",
+          "url": "https://www.taptap.cn/moment/842321158249382350"
+        },
+        {
+          "name": "肉鸽井字棋",
+          "verdict": "又热又好：曝光与口碑同时在线",
+          "track": "知识益智",
+          "heat": 336.0,
+          "rating": 9.3,
+          "rank": 5,
+          "off_period": true,
+          "period_label": "2026-08-27 快报（跨期参考）",
+          "source_label": "TapTap 制造每日快报",
+          "url": "https://www.taptap.cn/moment/842321158249382350"
+        }
+      ],
+      "bad": [
+        {
+          "name": "深渊猎宝人",
+          "verdict": "拿到曝光却没接住口碑",
+          "track": "角色扮演修仙",
+          "heat": 408.0,
+          "rating": 6.0,
+          "rank": 1,
+          "off_period": true,
+          "period_label": "2026-08-16 快报（跨期参考）",
+          "source_label": "TapTap 制造每日快报",
+          "url": "https://www.taptap.cn/moment/838207371497963955"
+        },
+        {
+          "name": "太虚图局",
+          "verdict": "质量在线，分发没打开",
+          "track": "知识益智",
+          "heat": 58.0,
+          "rating": 8.6,
+          "rank": 17,
+          "off_period": true,
+          "period_label": "2026-08-16 快报（跨期参考）",
+          "source_label": "TapTap 制造每日快报",
+          "url": "https://www.taptap.cn/moment/838207371497963955"
+        },
+        {
+          "name": "第 59 名（名称未可靠还原）",
+          "verdict": "连被点开评价的机会都没拿到",
+          "track": "模拟经营",
+          "heat": 0.0,
+          "rating": null,
+          "rank": 59,
+          "off_period": true,
+          "period_label": "2026-08-16 快报（跨期参考）",
+          "source_label": "TapTap 制造每日快报",
+          "url": "https://www.taptap.cn/moment/838207371497963955"
+        }
+      ],
+      "has_heat": false,
+      "off_period_count": 6,
+      "method": "以下归因基于公开可观测指标（热度、排名、评分、评论数、标签、赛道供给与头部命中效率）做推断，不是平台官方结论。制造频道每日快报的榜单是连写文本，名称与作者无法 100% 可靠切分，未匹配到人工核对清单的作品一律匿名标注，避免把错名当成真实作品。",
+      "coverage_note": "本期为轻量快照（无热度 / 评论口径），无法判定流量成败；以下标注「跨期参考」的案例来自含热度的历史快报，仅用于说明同类情形。"
+    },
+    "sources": [
+      {
+        "label": "TapTap 游戏日历（按上架日）",
+        "url": "https://www.taptap.cn/app-calendar/2026-12-07?mode=timeline&tab=calendar",
+        "kind": "站内页面",
+        "records": 9,
+        "pages": 1,
+        "note": "按上架日期列出的新品。轻量快照：只有上架信息、评分与标签，没有热度和评论，因此不参与流量类指标与机会分。"
+      },
+      {
+        "label": "其它来源（webapi）",
+        "url": "",
+        "kind": "其它",
+        "records": 17,
+        "pages": 0,
+        "note": "来源类型未在站内映射表中登记，请按记录里的 url 核对。"
+      }
+    ]
   }
 }
