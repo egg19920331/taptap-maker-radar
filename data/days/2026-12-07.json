@@ -558,9 +558,127 @@
       "url": "https://www.taptap.cn/app/730674",
       "name_confidence": "high",
       "chart": ""
+    },
+    {
+      "id": "929267",
+      "name": "无限速",
+      "author": "",
+      "date": "2026-12-07",
+      "source": "calendar",
+      "heat": null,
+      "comments": null,
+      "rating": 10.0,
+      "followers": null,
+      "tags": [
+        "角色扮演",
+        "二次元",
+        "美少女"
+      ],
+      "track": "角色扮演修仙",
+      "tracks": [
+        "角色扮演修仙"
+      ],
+      "rank": null,
+      "url": "https://www.taptap.cn/app/929267",
+      "name_confidence": "high",
+      "chart": ""
+    },
+    {
+      "id": "932534",
+      "name": "樱花校园模拟器",
+      "author": "",
+      "date": "2026-12-07",
+      "source": "calendar",
+      "heat": null,
+      "comments": null,
+      "rating": 10.0,
+      "followers": null,
+      "tags": [
+        "模拟"
+      ],
+      "track": "模拟经营",
+      "tracks": [
+        "模拟经营"
+      ],
+      "rank": null,
+      "url": "https://www.taptap.cn/app/932534",
+      "name_confidence": "high",
+      "chart": ""
+    },
+    {
+      "id": "1134018",
+      "name": "完美闪避他",
+      "author": "",
+      "date": "2026-12-07",
+      "source": "calendar",
+      "heat": null,
+      "comments": null,
+      "rating": null,
+      "followers": null,
+      "tags": [
+        "动作",
+        "像素",
+        "横屏"
+      ],
+      "track": "动作Roguelike",
+      "tracks": [
+        "动作Roguelike"
+      ],
+      "rank": null,
+      "url": "https://www.taptap.cn/app/1134018",
+      "name_confidence": "high",
+      "chart": ""
+    },
+    {
+      "id": "752710",
+      "name": "群星征途2117",
+      "author": "",
+      "date": "2026-12-07",
+      "source": "calendar",
+      "heat": null,
+      "comments": null,
+      "rating": 10.0,
+      "followers": null,
+      "tags": [
+        "军事",
+        "战舰",
+        "太空"
+      ],
+      "track": "其他",
+      "tracks": [
+        "其他"
+      ],
+      "rank": null,
+      "url": "https://www.taptap.cn/app/752710",
+      "name_confidence": "high",
+      "chart": ""
+    },
+    {
+      "id": "537",
+      "name": "像素枪乱斗",
+      "author": "",
+      "date": "2026-12-07",
+      "source": "calendar",
+      "heat": null,
+      "comments": null,
+      "rating": 10.0,
+      "followers": null,
+      "tags": [
+        "射击",
+        "像素",
+        "FPS"
+      ],
+      "track": "动作Roguelike",
+      "tracks": [
+        "动作Roguelike"
+      ],
+      "rank": null,
+      "url": "https://www.taptap.cn/app/537",
+      "name_confidence": "high",
+      "chart": ""
     }
   ],
-  "count": 26,
+  "count": 31,
   "daily_count": 0,
   "complete": false,
   "kind": "calendar_snapshot",
@@ -569,12 +687,12 @@
     "webapi"
   ],
   "stats": {
-    "new": 26,
+    "new": 31,
     "median": null,
     "mean": null,
     "peak": null,
-    "open_rate": 0.077,
-    "zero_rate": 0.923,
+    "open_rate": 0.194,
+    "zero_rate": 0.806,
     "heat_days": 0
   },
   "category_map": {
@@ -589,7 +707,12 @@
     "仙境传说RO：守护永恒的爱2": 1,
     "少女前线：蓝蝶契约": 1,
     "伍六七：暗影交锋": 1,
-    "异人之下": 1
+    "异人之下": 1,
+    "角色扮演": 1,
+    "模拟": 1,
+    "动作": 1,
+    "军事": 1,
+    "射击": 1
   },
   "highlights": [],
   "source_urls": [
@@ -602,22 +725,27 @@
     "https://www.taptap.cn/app/1112308",
     "https://www.taptap.cn/app/1116848",
     "https://www.taptap.cn/app/1132467",
+    "https://www.taptap.cn/app/1134018",
     "https://www.taptap.cn/app/165287",
     "https://www.taptap.cn/app/194039",
     "https://www.taptap.cn/app/234493",
     "https://www.taptap.cn/app/43639",
     "https://www.taptap.cn/app/45213",
+    "https://www.taptap.cn/app/537",
     "https://www.taptap.cn/app/593829",
     "https://www.taptap.cn/app/62448",
     "https://www.taptap.cn/app/730107",
     "https://www.taptap.cn/app/730674",
     "https://www.taptap.cn/app/737471",
+    "https://www.taptap.cn/app/752710",
     "https://www.taptap.cn/app/776320",
     "https://www.taptap.cn/app/836285",
     "https://www.taptap.cn/app/851753",
     "https://www.taptap.cn/app/865791",
     "https://www.taptap.cn/app/901325",
+    "https://www.taptap.cn/app/929267",
+    "https://www.taptap.cn/app/932534",
     "https://www.taptap.cn/app/995770"
   ],
-  "updated_at": "2026-12-07T10:07:49"
+  "updated_at": "2026-12-07T10:36:36"
 }
