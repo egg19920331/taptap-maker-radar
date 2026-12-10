@@ -1,17 +1,26 @@
 {
   "site": "TapTap 制造 · 选品雷达",
-  "generated_at": "2026-12-09T10:13:25",
-  "latest_day": "2026-12-09",
+  "generated_at": "2026-12-10T10:42:48",
+  "latest_day": "2026-12-10",
   "latest_week": "2026-W50",
   "daily": {
     "type": "daily",
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "week": "2026-W50",
-    "prev_date": "2026-12-08",
+    "prev_date": "2026-12-09",
     "kind": "calendar_snapshot",
     "complete": false,
     "coverage": "轻量快照：仅含上架/评分/标签，无热度口径，不参与热度类指标",
     "stats": {
+      "new": 30,
+      "median": null,
+      "mean": null,
+      "peak": null,
+      "open_rate": 0.233,
+      "zero_rate": 0.767,
+      "heat_days": 0
+    },
+    "prev_stats": {
       "new": 29,
       "median": null,
       "mean": null,
@@ -20,20 +29,11 @@
       "zero_rate": 0.897,
       "heat_days": 0
     },
-    "prev_stats": {
-      "new": 26,
-      "median": null,
-      "mean": null,
-      "peak": null,
-      "open_rate": 0.154,
-      "zero_rate": 0.846,
-      "heat_days": 0
-    },
     "deltas": {
       "new": {
-        "abs": 3,
-        "pct": 0.11538461538461539,
-        "text": "↑ +3（+12%）"
+        "abs": 1,
+        "pct": 0.034482758620689655,
+        "text": "↑ +1（+3%）"
       },
       "median": {
         "abs": null,
@@ -51,24 +51,24 @@
         "text": "—"
       },
       "open_rate": {
-        "abs": -0.051,
-        "pct": -0.3311688311688312,
-        "text": "↓ -5pp（-33%）"
+        "abs": 0.13,
+        "pct": 1.2621359223300972,
+        "text": "↑ +13pp（+126%）"
       },
       "zero_rate": {
-        "abs": 0.051,
-        "pct": 0.060283687943262464,
-        "text": "↑ +5pp（+6%）"
+        "abs": -0.13,
+        "pct": -0.14492753623188406,
+        "text": "↓ -13pp（-14%）"
       }
     },
     "category_map": {
-      "高分游戏": 4,
+      "高分游戏": 3,
+      "可爱": 1,
       "角色扮演": 1,
-      "塔防": 1,
-      "模拟": 1,
-      "Roguelike": 1,
-      "派对": 1,
-      "TapTap制造": 1,
+      "多人联机": 1,
+      "音游": 1,
+      "SLG": 1,
+      "烹饪": 1,
       "星布谷地": 1,
       "不完全燃烧": 1,
       "仙境传说RO：守护永恒的爱2": 1,
@@ -78,36 +78,36 @@
     },
     "category_delta": {
       "高分游戏": {
-        "now": 4,
+        "now": 3,
         "prev": 4,
-        "delta": 0
+        "delta": -1
+      },
+      "可爱": {
+        "now": 1,
+        "prev": 0,
+        "delta": 1
       },
       "角色扮演": {
         "now": 1,
         "prev": 1,
         "delta": 0
       },
-      "塔防": {
+      "多人联机": {
         "now": 1,
         "prev": 0,
         "delta": 1
       },
-      "模拟": {
+      "音游": {
         "now": 1,
         "prev": 0,
         "delta": 1
       },
-      "Roguelike": {
+      "SLG": {
         "now": 1,
         "prev": 0,
         "delta": 1
       },
-      "派对": {
-        "now": 1,
-        "prev": 0,
-        "delta": 1
-      },
-      "TapTap制造": {
+      "烹饪": {
         "now": 1,
         "prev": 0,
         "delta": 1
@@ -142,22 +142,27 @@
         "prev": 1,
         "delta": 0
       },
-      "2019 TapTap 最佳独立游戏": {
+      "塔防": {
         "now": 0,
         "prev": 1,
         "delta": -1
       },
-      "开放世界": {
+      "模拟": {
         "now": 0,
         "prev": 1,
         "delta": -1
       },
-      "剧情": {
+      "Roguelike": {
         "now": 0,
         "prev": 1,
         "delta": -1
       },
-      "卡牌": {
+      "派对": {
+        "now": 0,
+        "prev": 1,
+        "delta": -1
+      },
+      "TapTap制造": {
         "now": 0,
         "prev": 1,
         "delta": -1
@@ -165,11 +170,11 @@
     },
     "top_works": [],
     "signals": [
-      "当日收录 29 款作品（轻量快照，无热度口径）；开分率 10%，零互动「纯占位」90%。热度、峰值与曝光类机会分本期不参与比较。",
-      "对比上一个统计日 2026-12-08：新发/收录 ↑ +3（+12%）；本期无热度口径，不做热度环比。单日波动大，别拿一天下结论。",
-      "品类供给最多的是「高分游戏」4 款；较上期变化 +0。 供给多不等于回报高，要看头部席位落在哪。",
-      "「塔防」供给从 0 款变为 1 款（+1），这类迁移往往比单日绝对值更能说明平台口味变化。",
-      "「模拟」供给从 0 款变为 1 款（+1），这类迁移往往比单日绝对值更能说明平台口味变化。"
+      "当日收录 30 款作品（轻量快照，无热度口径）；开分率 23%，零互动「纯占位」77%。热度、峰值与曝光类机会分本期不参与比较。",
+      "对比上一个统计日 2026-12-09：新发/收录 ↑ +1（+3%）；本期无热度口径，不做热度环比。单日波动大，别拿一天下结论。",
+      "品类供给最多的是「高分游戏」3 款；较上期变化 -1。 供给多不等于回报高，要看头部席位落在哪。",
+      "「高分游戏」供给从 4 款变为 3 款（-1），这类迁移往往比单日绝对值更能说明平台口味变化。",
+      "「可爱」供给从 0 款变为 1 款（+1），这类迁移往往比单日绝对值更能说明平台口味变化。"
     ],
     "tracks": [],
     "direction": null,
@@ -180,34 +185,35 @@
       "webapi"
     ],
     "source_urls": [
-      "https://www.taptap.cn/app/1001658",
-      "https://www.taptap.cn/app/1014006",
-      "https://www.taptap.cn/app/1040427",
+      "https://www.taptap.cn/app/1010498",
       "https://www.taptap.cn/app/1057095",
       "https://www.taptap.cn/app/1077735",
-      "https://www.taptap.cn/app/1087028",
       "https://www.taptap.cn/app/1088357",
       "https://www.taptap.cn/app/1090407",
       "https://www.taptap.cn/app/1116848",
-      "https://www.taptap.cn/app/1138444",
-      "https://www.taptap.cn/app/1142958",
-      "https://www.taptap.cn/app/1143550",
+      "https://www.taptap.cn/app/165287",
+      "https://www.taptap.cn/app/166257/game-event",
       "https://www.taptap.cn/app/194039",
-      "https://www.taptap.cn/app/198294/game-event",
+      "https://www.taptap.cn/app/20",
+      "https://www.taptap.cn/app/243110/game-event",
       "https://www.taptap.cn/app/43639",
+      "https://www.taptap.cn/app/49995/game-event",
       "https://www.taptap.cn/app/593829",
+      "https://www.taptap.cn/app/721743",
       "https://www.taptap.cn/app/730107",
       "https://www.taptap.cn/app/730674",
       "https://www.taptap.cn/app/737471",
       "https://www.taptap.cn/app/776320",
       "https://www.taptap.cn/app/792727",
+      "https://www.taptap.cn/app/792753",
       "https://www.taptap.cn/app/836285",
+      "https://www.taptap.cn/app/837030",
       "https://www.taptap.cn/app/851753",
       "https://www.taptap.cn/app/901325",
       "https://www.taptap.cn/app/958543",
       "https://www.taptap.cn/app/995770"
     ],
-    "count": 29,
+    "count": 30,
     "cases": {
       "has_heat": true,
       "good": [
@@ -391,14 +397,14 @@
       "pages": [
         {
           "label": "TapTap 游戏日历（按上架日）",
-          "url": "https://www.taptap.cn/app-calendar/2026-12-09?mode=timeline&tab=calendar",
+          "url": "https://www.taptap.cn/app-calendar/2026-12-10?mode=timeline&tab=calendar",
           "kind": "站内页面",
           "tone": "blue",
-          "records": 12,
+          "records": 13,
           "pages": 1,
           "note": "按上架日期列出的新品。轻量快照：只有上架信息、评分与标签，没有热度和评论，因此不参与流量类指标与机会分。",
           "extra_urls": [
-            "https://www.taptap.cn/app-calendar/2026-12-09?mode=timeline&tab=calendar"
+            "https://www.taptap.cn/app-calendar/2026-12-10?mode=timeline&tab=calendar"
           ]
         },
         {
@@ -412,7 +418,7 @@
           "extra_urls": []
         }
       ],
-      "detail_count": 29,
+      "detail_count": 30,
       "detail_note": "作品详情页 /app/{id} 是单条作品的落地页，不是采集来源；上面的网页才是这份数据实际读取的地方。",
       "method": "来源网页按记录的 source / chart 字段反查；同一网页的多条记录合并展示。"
     },
@@ -439,30 +445,31 @@
     "dates": [
       "2026-12-07",
       "2026-12-08",
-      "2026-12-09"
+      "2026-12-09",
+      "2026-12-10"
     ],
     "prev_week": "2026-W49",
-    "coverage": 0.429,
+    "coverage": 0.571,
     "summary": {
-      "days": 3,
-      "coverage": 0.429,
+      "days": 4,
+      "coverage": 0.571,
       "complete_days": 0,
-      "total_records": 86,
-      "total_new": 86,
+      "total_records": 116,
+      "total_new": 116,
       "avg_median": null,
       "peak": null,
-      "open_rate": 0.15,
-      "zero_rate": 0.85
+      "open_rate": 0.171,
+      "zero_rate": 0.829
     },
     "category_map": {
-      "高分游戏": 12,
-      "星布谷地": 3,
-      "不完全燃烧": 3,
-      "仙境传说RO：守护永恒的爱2": 3,
-      "少女前线：蓝蝶契约": 3,
-      "伍六七：暗影交锋": 3,
-      "异人之下": 3,
-      "角色扮演": 3,
+      "高分游戏": 15,
+      "星布谷地": 4,
+      "不完全燃烧": 4,
+      "仙境传说RO：守护永恒的爱2": 4,
+      "少女前线：蓝蝶契约": 4,
+      "伍六七：暗影交锋": 4,
+      "异人之下": 4,
+      "角色扮演": 4,
       "2019 TapTap 最佳独立游戏": 2,
       "TapTap制造": 2,
       "模拟": 2,
@@ -477,48 +484,53 @@
       "卡牌": 1,
       "塔防": 1,
       "Roguelike": 1,
-      "派对": 1
+      "派对": 1,
+      "可爱": 1,
+      "多人联机": 1,
+      "音游": 1,
+      "SLG": 1,
+      "烹饪": 1
     },
     "category_delta": {
       "高分游戏": {
-        "now": 12,
+        "now": 15,
         "prev": 0,
-        "delta": 12
+        "delta": 15
       },
       "星布谷地": {
-        "now": 3,
+        "now": 4,
         "prev": 0,
-        "delta": 3
+        "delta": 4
       },
       "不完全燃烧": {
-        "now": 3,
+        "now": 4,
         "prev": 0,
-        "delta": 3
+        "delta": 4
       },
       "仙境传说RO：守护永恒的爱2": {
-        "now": 3,
+        "now": 4,
         "prev": 0,
-        "delta": 3
+        "delta": 4
       },
       "少女前线：蓝蝶契约": {
-        "now": 3,
+        "now": 4,
         "prev": 0,
-        "delta": 3
+        "delta": 4
       },
       "伍六七：暗影交锋": {
-        "now": 3,
+        "now": 4,
         "prev": 0,
-        "delta": 3
+        "delta": 4
       },
       "异人之下": {
-        "now": 3,
+        "now": 4,
         "prev": 0,
-        "delta": 3
+        "delta": 4
       },
       "角色扮演": {
-        "now": 3,
+        "now": 4,
         "prev": 1,
-        "delta": 2
+        "delta": 3
       },
       "2019 TapTap 最佳独立游戏": {
         "now": 2,
@@ -595,6 +607,31 @@
         "prev": 0,
         "delta": 1
       },
+      "可爱": {
+        "now": 1,
+        "prev": 0,
+        "delta": 1
+      },
+      "多人联机": {
+        "now": 1,
+        "prev": 1,
+        "delta": 0
+      },
+      "音游": {
+        "now": 1,
+        "prev": 1,
+        "delta": 0
+      },
+      "SLG": {
+        "now": 1,
+        "prev": 0,
+        "delta": 1
+      },
+      "烹饪": {
+        "now": 1,
+        "prev": 0,
+        "delta": 1
+      },
       "二次元": {
         "now": 0,
         "prev": 1,
@@ -634,41 +671,31 @@
         "now": 0,
         "prev": 1,
         "delta": -1
-      },
-      "音游": {
-        "now": 0,
-        "prev": 1,
-        "delta": -1
-      },
-      "多人联机": {
-        "now": 0,
-        "prev": 1,
-        "delta": -1
       }
     },
     "rising": [
       [
         "高分游戏",
         {
-          "now": 12,
+          "now": 15,
           "prev": 0,
-          "delta": 12
+          "delta": 15
         }
       ],
       [
         "星布谷地",
         {
-          "now": 3,
+          "now": 4,
           "prev": 0,
-          "delta": 3
+          "delta": 4
         }
       ],
       [
         "不完全燃烧",
         {
-          "now": 3,
+          "now": 4,
           "prev": 0,
-          "delta": 3
+          "delta": 4
         }
       ]
     ],
@@ -831,11 +858,10 @@
     ],
     "buried": [],
     "signals": [
-      "本周（2026-12-07 ~ 2026-12-13）收录 3 个统计日 / 86 条记录，其中 0 天为含热度的完整快报，数据完整度 43%。",
-      "本期没有含热度的完整快报，热度类指标留空；平均开分率 15%，方向建议为经验估值，请结合后续完整快报复核。",
-      "供给升温：高分游戏 +12、星布谷地 +3、不完全燃烧 +3。升温赛道要留意拥挤。",
-      "供给退潮：TapTap制造 -12、模拟经营 -3、解谜 -2。退潮可能意味着口味转移，也可能意味着竞争变小。",
-      "本期数据完整度不足一半，结论请当作方向参考而非定论；接入在线采集后会自动补齐。"
+      "本周（2026-12-07 ~ 2026-12-13）收录 4 个统计日 / 116 条记录，其中 0 天为含热度的完整快报，数据完整度 57%。",
+      "本期没有含热度的完整快报，热度类指标留空；平均开分率 17%，方向建议为经验估值，请结合后续完整快报复核。",
+      "供给升温：高分游戏 +15、星布谷地 +4、不完全燃烧 +4。升温赛道要留意拥挤。",
+      "供给退潮：TapTap制造 -12、模拟经营 -3、解谜 -2。退潮可能意味着口味转移，也可能意味着竞争变小。"
     ],
     "avoid": [
       {
@@ -1034,16 +1060,17 @@
       "pages": [
         {
           "label": "TapTap 游戏日历（按上架日）",
-          "url": "https://www.taptap.cn/app-calendar/2026-12-09?mode=timeline&tab=calendar",
+          "url": "https://www.taptap.cn/app-calendar/2026-12-10?mode=timeline&tab=calendar",
           "kind": "站内页面",
           "tone": "blue",
-          "records": 36,
-          "pages": 3,
+          "records": 49,
+          "pages": 4,
           "note": "按上架日期列出的新品。轻量快照：只有上架信息、评分与标签，没有热度和评论，因此不参与流量类指标与机会分。",
           "extra_urls": [
             "https://www.taptap.cn/app-calendar/2026-12-07?mode=timeline&tab=calendar",
             "https://www.taptap.cn/app-calendar/2026-12-08?mode=timeline&tab=calendar",
-            "https://www.taptap.cn/app-calendar/2026-12-09?mode=timeline&tab=calendar"
+            "https://www.taptap.cn/app-calendar/2026-12-09?mode=timeline&tab=calendar",
+            "https://www.taptap.cn/app-calendar/2026-12-10?mode=timeline&tab=calendar"
           ]
         },
         {
@@ -1051,20 +1078,20 @@
           "url": "",
           "kind": "其它",
           "tone": "gray",
-          "records": 50,
+          "records": 67,
           "pages": 0,
           "note": "来源类型未在站内映射表中登记，请按记录里的 url 核对。",
           "extra_urls": []
         }
       ],
-      "detail_count": 86,
+      "detail_count": 116,
       "detail_note": "作品详情页 /app/{id} 是单条作品的落地页，不是采集来源；上面的网页才是这份数据实际读取的地方。",
       "method": "来源网页按记录的 source / chart 字段反查；同一网页的多条记录合并展示。"
     },
     "data_note": "周报按 ISO 自然周聚合已有统计日；缺数据的日期不会被伪造，完整度 = 有数据天数 / 7。"
   },
-  "headline": "优先试水「模拟经营、策略塔防」这类头部命中大于 1× 的赛道（用更少供给抢到更多曝光）；避开在「轻休闲街机」做泛品类堆量（26 款供给只换来 0.87× 头部命中）；13 个统计日里只有 2 天含热度口径，流量类结论以这几天为准。",
-  "lead": "轻量快照：收录 29 条，无热度口径；开分率 10%、纯占位 90%。本期只用来看标签迁移与评分，不参与流量类结论。",
+  "headline": "优先试水「模拟经营、策略塔防」这类头部命中大于 1× 的赛道（用更少供给抢到更多曝光）；避开在「轻休闲街机」做泛品类堆量（26 款供给只换来 0.87× 头部命中）；14 个统计日里只有 2 天含热度口径，流量类结论以这几天为准。",
+  "lead": "轻量快照：收录 30 条，无热度口径；开分率 23%、纯占位 77%。本期只用来看标签迁移与评分，不参与流量类结论。",
   "top_insights": [
     {
       "kind": "opportunity",
@@ -1119,7 +1146,7 @@
       "kind_label": "机会",
       "tone": "green",
       "title": "「策略塔防」只用 13 款供给抢到 3 个头部席位，命中 1.30×",
-      "score": 86.5,
+      "score": 86.6,
       "metric": "1.30×",
       "metric_label": "头部命中效率",
       "evidence": [
