@@ -1,0 +1,646 @@
+{
+  "date": "2026-12-16",
+  "week": "2026-W51",
+  "week_start": "2026-12-14",
+  "week_end": "2026-12-20",
+  "records": [
+    {
+      "id": "730674",
+      "name": "app-730674",
+      "author": "",
+      "date": "2026-12-16",
+      "source": "webapi",
+      "heat": null,
+      "comments": null,
+      "rating": null,
+      "followers": null,
+      "tags": [],
+      "track": "其他",
+      "tracks": [
+        "其他"
+      ],
+      "rank": 1,
+      "url": "https://www.taptap.cn/app/730674",
+      "name_confidence": "low",
+      "chart": "webapi:hot"
+    },
+    {
+      "id": "754910",
+      "name": "app-754910",
+      "author": "",
+      "date": "2026-12-16",
+      "source": "webapi",
+      "heat": null,
+      "comments": null,
+      "rating": null,
+      "followers": null,
+      "tags": [],
+      "track": "其他",
+      "tracks": [
+        "其他"
+      ],
+      "rank": 2,
+      "url": "https://www.taptap.cn/app/754910",
+      "name_confidence": "low",
+      "chart": "webapi:hot"
+    },
+    {
+      "id": "168332",
+      "name": "app-168332",
+      "author": "",
+      "date": "2026-12-16",
+      "source": "webapi",
+      "heat": null,
+      "comments": null,
+      "rating": null,
+      "followers": null,
+      "tags": [
+        "2024 TapTap 最受玩家喜爱角色·芙宁娜"
+      ],
+      "track": "其他",
+      "tracks": [
+        "其他"
+      ],
+      "rank": 3,
+      "url": "https://www.taptap.cn/app/168332",
+      "name_confidence": "low",
+      "chart": "webapi:hot"
+    },
+    {
+      "id": "43639",
+      "name": "app-43639",
+      "author": "",
+      "date": "2026-12-16",
+      "source": "webapi",
+      "heat": null,
+      "comments": null,
+      "rating": null,
+      "followers": null,
+      "tags": [],
+      "track": "其他",
+      "tracks": [
+        "其他"
+      ],
+      "rank": 4,
+      "url": "https://www.taptap.cn/app/43639",
+      "name_confidence": "low",
+      "chart": "webapi:hot"
+    },
+    {
+      "id": "730107",
+      "name": "app-730107",
+      "author": "",
+      "date": "2026-12-16",
+      "source": "webapi",
+      "heat": null,
+      "comments": null,
+      "rating": null,
+      "followers": null,
+      "tags": [],
+      "track": "其他",
+      "tracks": [
+        "其他"
+      ],
+      "rank": 5,
+      "url": "https://www.taptap.cn/app/730107",
+      "name_confidence": "low",
+      "chart": "webapi:hot"
+    },
+    {
+      "id": "776320",
+      "name": "app-776320",
+      "author": "",
+      "date": "2026-12-16",
+      "source": "webapi",
+      "heat": null,
+      "comments": null,
+      "rating": null,
+      "followers": null,
+      "tags": [],
+      "track": "其他",
+      "tracks": [
+        "其他"
+      ],
+      "rank": 6,
+      "url": "https://www.taptap.cn/app/776320",
+      "name_confidence": "low",
+      "chart": "webapi:hot"
+    },
+    {
+      "id": "593829",
+      "name": "app-593829",
+      "author": "",
+      "date": "2026-12-16",
+      "source": "webapi",
+      "heat": null,
+      "comments": null,
+      "rating": null,
+      "followers": null,
+      "tags": [],
+      "track": "其他",
+      "tracks": [
+        "其他"
+      ],
+      "rank": 7,
+      "url": "https://www.taptap.cn/app/593829",
+      "name_confidence": "low",
+      "chart": "webapi:hot"
+    },
+    {
+      "id": "62448",
+      "name": "app-62448",
+      "author": "",
+      "date": "2026-12-16",
+      "source": "webapi",
+      "heat": null,
+      "comments": null,
+      "rating": null,
+      "followers": null,
+      "tags": [
+        "2019 TapTap 最佳独立游戏"
+      ],
+      "track": "其他",
+      "tracks": [
+        "其他"
+      ],
+      "rank": 8,
+      "url": "https://www.taptap.cn/app/62448",
+      "name_confidence": "low",
+      "chart": "webapi:hot"
+    },
+    {
+      "id": "54031",
+      "name": "app-54031",
+      "author": "",
+      "date": "2026-12-16",
+      "source": "webapi",
+      "heat": null,
+      "comments": null,
+      "rating": null,
+      "followers": null,
+      "tags": [],
+      "track": "其他",
+      "tracks": [
+        "其他"
+      ],
+      "rank": 9,
+      "url": "https://www.taptap.cn/app/54031",
+      "name_confidence": "low",
+      "chart": "webapi:hot"
+    },
+    {
+      "id": "165287",
+      "name": "app-165287",
+      "author": "",
+      "date": "2026-12-16",
+      "source": "webapi",
+      "heat": null,
+      "comments": null,
+      "rating": null,
+      "followers": null,
+      "tags": [
+        "高分游戏"
+      ],
+      "track": "其他",
+      "tracks": [
+        "其他"
+      ],
+      "rank": 10,
+      "url": "https://www.taptap.cn/app/165287",
+      "name_confidence": "low",
+      "chart": "webapi:hot"
+    },
+    {
+      "id": "792753",
+      "name": "app-792753",
+      "author": "",
+      "date": "2026-12-16",
+      "source": "webapi",
+      "heat": null,
+      "comments": null,
+      "rating": null,
+      "followers": null,
+      "tags": [],
+      "track": "其他",
+      "tracks": [
+        "其他"
+      ],
+      "rank": 4,
+      "url": "https://www.taptap.cn/app/792753",
+      "name_confidence": "low",
+      "chart": "webapi:new"
+    },
+    {
+      "id": "1061047",
+      "name": "app-1061047",
+      "author": "",
+      "date": "2026-12-16",
+      "source": "webapi",
+      "heat": null,
+      "comments": null,
+      "rating": null,
+      "followers": null,
+      "tags": [],
+      "track": "其他",
+      "tracks": [
+        "其他"
+      ],
+      "rank": 5,
+      "url": "https://www.taptap.cn/app/1061047",
+      "name_confidence": "low",
+      "chart": "webapi:new"
+    },
+    {
+      "id": "873367",
+      "name": "app-873367",
+      "author": "",
+      "date": "2026-12-16",
+      "source": "webapi",
+      "heat": null,
+      "comments": null,
+      "rating": null,
+      "followers": null,
+      "tags": [],
+      "track": "其他",
+      "tracks": [
+        "其他"
+      ],
+      "rank": 6,
+      "url": "https://www.taptap.cn/app/873367",
+      "name_confidence": "low",
+      "chart": "webapi:new"
+    },
+    {
+      "id": "1088357",
+      "name": "app-1088357",
+      "author": "",
+      "date": "2026-12-16",
+      "source": "webapi",
+      "heat": null,
+      "comments": null,
+      "rating": null,
+      "followers": null,
+      "tags": [],
+      "track": "其他",
+      "tracks": [
+        "其他"
+      ],
+      "rank": 7,
+      "url": "https://www.taptap.cn/app/1088357",
+      "name_confidence": "low",
+      "chart": "webapi:new"
+    },
+    {
+      "id": "941982",
+      "name": "app-941982",
+      "author": "",
+      "date": "2026-12-16",
+      "source": "webapi",
+      "heat": null,
+      "comments": null,
+      "rating": null,
+      "followers": null,
+      "tags": [],
+      "track": "其他",
+      "tracks": [
+        "其他"
+      ],
+      "rank": 8,
+      "url": "https://www.taptap.cn/app/941982",
+      "name_confidence": "low",
+      "chart": "webapi:new"
+    },
+    {
+      "id": "1097744",
+      "name": "app-1097744",
+      "author": "",
+      "date": "2026-12-16",
+      "source": "webapi",
+      "heat": null,
+      "comments": null,
+      "rating": null,
+      "followers": null,
+      "tags": [
+        "高分游戏"
+      ],
+      "track": "其他",
+      "tracks": [
+        "其他"
+      ],
+      "rank": 9,
+      "url": "https://www.taptap.cn/app/1097744",
+      "name_confidence": "low",
+      "chart": "webapi:new"
+    },
+    {
+      "id": "988163",
+      "name": "app-988163",
+      "author": "",
+      "date": "2026-12-16",
+      "source": "webapi",
+      "heat": null,
+      "comments": null,
+      "rating": null,
+      "followers": null,
+      "tags": [],
+      "track": "其他",
+      "tracks": [
+        "其他"
+      ],
+      "rank": 10,
+      "url": "https://www.taptap.cn/app/988163",
+      "name_confidence": "low",
+      "chart": "webapi:new"
+    },
+    {
+      "id": "35691",
+      "name": "模拟城市：我是市长",
+      "author": "",
+      "date": "2026-12-16",
+      "source": "calendar",
+      "heat": null,
+      "comments": null,
+      "rating": 5.6,
+      "followers": null,
+      "tags": [
+        "经营",
+        "模拟",
+        "高自由度"
+      ],
+      "track": "模拟经营",
+      "tracks": [
+        "模拟经营"
+      ],
+      "rank": null,
+      "url": "https://www.taptap.cn/app/35691/game-event",
+      "name_confidence": "high",
+      "chart": ""
+    },
+    {
+      "id": "235001",
+      "name": "黎明前20分钟",
+      "author": "",
+      "date": "2026-12-16",
+      "source": "calendar",
+      "heat": null,
+      "comments": null,
+      "rating": 8.3,
+      "followers": null,
+      "tags": [
+        "像素",
+        "Steam移植",
+        "Roguelike"
+      ],
+      "track": "动作Roguelike",
+      "tracks": [
+        "动作Roguelike"
+      ],
+      "rank": null,
+      "url": "https://www.taptap.cn/app/235001/game-event",
+      "name_confidence": "high",
+      "chart": ""
+    },
+    {
+      "id": "176085",
+      "name": "交错战线",
+      "author": "",
+      "date": "2026-12-16",
+      "source": "calendar",
+      "heat": null,
+      "comments": null,
+      "rating": 7.5,
+      "followers": null,
+      "tags": [
+        "角色扮演",
+        "科幻",
+        "战棋"
+      ],
+      "track": "策略塔防",
+      "tracks": [
+        "策略塔防",
+        "角色扮演修仙"
+      ],
+      "rank": null,
+      "url": "https://www.taptap.cn/app/176085/game-event",
+      "name_confidence": "high",
+      "chart": ""
+    },
+    {
+      "id": "37681",
+      "name": "超数据世界",
+      "author": "",
+      "date": "2026-12-16",
+      "source": "calendar",
+      "heat": null,
+      "comments": null,
+      "rating": 9.1,
+      "followers": null,
+      "tags": [
+        "角色扮演",
+        "冒险",
+        "独立游戏"
+      ],
+      "track": "生存冒险",
+      "tracks": [
+        "生存冒险",
+        "角色扮演修仙"
+      ],
+      "rank": null,
+      "url": "https://www.taptap.cn/app/37681/game-event",
+      "name_confidence": "high",
+      "chart": ""
+    },
+    {
+      "id": "737471",
+      "name": "12月1日-12月23日",
+      "author": "",
+      "date": "2026-12-16",
+      "source": "calendar",
+      "heat": null,
+      "comments": null,
+      "rating": null,
+      "followers": null,
+      "tags": [
+        "仙境传说RO：守护永恒的爱2"
+      ],
+      "track": "其他",
+      "tracks": [
+        "其他"
+      ],
+      "rank": null,
+      "url": "https://www.taptap.cn/app/737471",
+      "name_confidence": "high",
+      "chart": ""
+    },
+    {
+      "id": "730674",
+      "name": "12月17日",
+      "author": "",
+      "date": "2026-12-16",
+      "source": "calendar",
+      "heat": null,
+      "comments": null,
+      "rating": null,
+      "followers": null,
+      "tags": [
+        "异人之下"
+      ],
+      "track": "其他",
+      "tracks": [
+        "其他"
+      ],
+      "rank": null,
+      "url": "https://www.taptap.cn/app/730674",
+      "name_confidence": "high",
+      "chart": ""
+    },
+    {
+      "id": "851753",
+      "name": "11月30日",
+      "author": "",
+      "date": "2026-12-16",
+      "source": "calendar",
+      "heat": null,
+      "comments": null,
+      "rating": null,
+      "followers": null,
+      "tags": [
+        "少女前线：蓝蝶契约"
+      ],
+      "track": "其他",
+      "tracks": [
+        "其他"
+      ],
+      "rank": null,
+      "url": "https://www.taptap.cn/app/851753",
+      "name_confidence": "high",
+      "chart": ""
+    },
+    {
+      "id": "730107",
+      "name": "12月9日",
+      "author": "",
+      "date": "2026-12-16",
+      "source": "calendar",
+      "heat": null,
+      "comments": null,
+      "rating": null,
+      "followers": null,
+      "tags": [
+        "伍六七：暗影交锋"
+      ],
+      "track": "其他",
+      "tracks": [
+        "其他"
+      ],
+      "rank": null,
+      "url": "https://www.taptap.cn/app/730107",
+      "name_confidence": "high",
+      "chart": ""
+    },
+    {
+      "id": "824115",
+      "name": "12月24日",
+      "author": "",
+      "date": "2026-12-16",
+      "source": "calendar",
+      "heat": null,
+      "comments": null,
+      "rating": null,
+      "followers": null,
+      "tags": [
+        "三国志：王道天下"
+      ],
+      "track": "其他",
+      "tracks": [
+        "其他"
+      ],
+      "rank": null,
+      "url": "https://www.taptap.cn/app/824115",
+      "name_confidence": "high",
+      "chart": ""
+    },
+    {
+      "id": "383874",
+      "name": "1月15日",
+      "author": "",
+      "date": "2026-12-16",
+      "source": "calendar",
+      "heat": null,
+      "comments": null,
+      "rating": null,
+      "followers": null,
+      "tags": [
+        "无限大"
+      ],
+      "track": "其他",
+      "tracks": [
+        "其他"
+      ],
+      "rank": null,
+      "url": "https://www.taptap.cn/app/383874",
+      "name_confidence": "high",
+      "chart": ""
+    }
+  ],
+  "count": 27,
+  "daily_count": 0,
+  "complete": false,
+  "kind": "calendar_snapshot",
+  "sources": [
+    "calendar",
+    "webapi"
+  ],
+  "stats": {
+    "new": 27,
+    "median": null,
+    "mean": null,
+    "peak": null,
+    "open_rate": 0.148,
+    "zero_rate": 0.852,
+    "heat_days": 0
+  },
+  "category_map": {
+    "高分游戏": 2,
+    "角色扮演": 2,
+    "2024 TapTap 最受玩家喜爱角色·芙宁娜": 1,
+    "2019 TapTap 最佳独立游戏": 1,
+    "经营": 1,
+    "像素": 1,
+    "仙境传说RO：守护永恒的爱2": 1,
+    "异人之下": 1,
+    "少女前线：蓝蝶契约": 1,
+    "伍六七：暗影交锋": 1,
+    "三国志：王道天下": 1,
+    "无限大": 1
+  },
+  "highlights": [],
+  "source_urls": [
+    "https://www.taptap.cn/app/1061047",
+    "https://www.taptap.cn/app/1088357",
+    "https://www.taptap.cn/app/1097744",
+    "https://www.taptap.cn/app/165287",
+    "https://www.taptap.cn/app/168332",
+    "https://www.taptap.cn/app/176085/game-event",
+    "https://www.taptap.cn/app/235001/game-event",
+    "https://www.taptap.cn/app/35691/game-event",
+    "https://www.taptap.cn/app/37681/game-event",
+    "https://www.taptap.cn/app/383874",
+    "https://www.taptap.cn/app/43639",
+    "https://www.taptap.cn/app/54031",
+    "https://www.taptap.cn/app/593829",
+    "https://www.taptap.cn/app/62448",
+    "https://www.taptap.cn/app/730107",
+    "https://www.taptap.cn/app/730674",
+    "https://www.taptap.cn/app/737471",
+    "https://www.taptap.cn/app/754910",
+    "https://www.taptap.cn/app/776320",
+    "https://www.taptap.cn/app/792753",
+    "https://www.taptap.cn/app/824115",
+    "https://www.taptap.cn/app/851753",
+    "https://www.taptap.cn/app/873367",
+    "https://www.taptap.cn/app/941982",
+    "https://www.taptap.cn/app/988163"
+  ],
+  "updated_at": "2026-12-16T09:52:19"
+}
