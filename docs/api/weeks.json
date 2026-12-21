@@ -848,5 +848,129 @@
         "note": "来源类型未在站内映射表中登记，请按记录里的 url 核对。"
       }
     ]
+  },
+  "2026-W52": {
+    "week": "2026-W52",
+    "start": "2026-12-21",
+    "end": "2026-12-27",
+    "coverage": 0.143,
+    "summary": {
+      "days": 1,
+      "coverage": 0.143,
+      "complete_days": 0,
+      "total_records": 24,
+      "total_new": 24,
+      "avg_median": null,
+      "peak": null,
+      "open_rate": 0.042,
+      "zero_rate": 0.958
+    },
+    "top_tracks": [],
+    "signals": [
+      "本周（2026-12-21 ~ 2026-12-27）收录 1 个统计日 / 24 条记录，其中 0 天为含热度的完整快报，数据完整度 14%。",
+      "本期没有含热度的完整快报，热度类指标留空；平均开分率 4%，方向建议为经验估值，请结合后续完整快报复核。",
+      "供给升温：SLG +1。升温赛道要留意拥挤。",
+      "供给退潮：高分游戏 -10、买断制 -8、异人之下 -6。退潮可能意味着口味转移，也可能意味着竞争变小。",
+      "本期数据完整度不足一半，结论请当作方向参考而非定论；接入在线采集后会自动补齐。"
+    ],
+    "brief": "覆盖 1/7 天、24 条记录，完整度 14%；机会分暂缺（热度样本不足），方向为经验估值；供给升温 SLG。",
+    "cases": {
+      "good": [
+        {
+          "name": "多米诺的子弹工厂",
+          "verdict": "作品页曝光跑通",
+          "track": "策略塔防",
+          "heat": null,
+          "heat_text": "26 万",
+          "rating": null,
+          "rank": null,
+          "off_period": false,
+          "period_label": "作品页核实",
+          "source_label": "TapTap 作品页（已核实）",
+          "url": "https://www.taptap.cn/app/956393?os=android",
+          "verified": true
+        },
+        {
+          "name": "火力不足恐惧症",
+          "verdict": "作品页高分且高曝光",
+          "track": "策略塔防",
+          "heat": null,
+          "heat_text": "24 万",
+          "rating": 9.5,
+          "rank": null,
+          "off_period": false,
+          "period_label": "作品页核实",
+          "source_label": "TapTap 作品页（已核实）",
+          "url": "https://www.taptap.cn/app/972285?os=android",
+          "verified": true
+        },
+        {
+          "name": "吃光这座超市",
+          "verdict": "作品页曝光跑通",
+          "track": "轻休闲街机",
+          "heat": null,
+          "heat_text": "12 万",
+          "rating": null,
+          "rank": null,
+          "off_period": false,
+          "period_label": "作品页核实",
+          "source_label": "TapTap 作品页（已核实）",
+          "url": "https://www.taptap.cn/app/1040427?os=android",
+          "verified": true
+        }
+      ],
+      "bad": [
+        {
+          "name": "苹果是晚安的意思",
+          "verdict": "作品页曝光偏低 / 评分缺位",
+          "track": "文字剧情",
+          "heat": null,
+          "heat_text": "1.3 万",
+          "rating": null,
+          "rank": null,
+          "off_period": false,
+          "period_label": "作品页核实",
+          "source_label": "TapTap 作品页（已核实）",
+          "url": "https://www.taptap.cn/app/984904?os=android",
+          "verified": true
+        },
+        {
+          "name": "刷盘子模拟器",
+          "verdict": "作品页曝光偏低 / 评分缺位",
+          "track": "模拟经营",
+          "heat": null,
+          "heat_text": "6.5 万",
+          "rating": null,
+          "rank": null,
+          "off_period": false,
+          "period_label": "作品页核实",
+          "source_label": "TapTap 作品页（已核实）",
+          "url": "https://www.taptap.cn/app/1116848?os=android",
+          "verified": true
+        }
+      ],
+      "has_heat": true,
+      "off_period_count": 5,
+      "method": "具体作品的数据逐页取自 TapTap 作品详情页（/app/{id}），只记录页面实际显示的字段：作品页未展示评分时一律留空，不沿用榜单页或快报里的评分；热度 / 关注保留页面原样文本。归因是基于这些公开指标的推断，不是平台官方结论。每日快报的连写榜单只用于统计，不再当作具体作品案例——名称与作者无法可靠切分时，宁可不点名。",
+      "coverage_note": "下列案例均来自已核实的 TapTap 作品详情页，名称、标签与热度 / 关注可在作品页直接核对；指标口径以页面显示为准，与快报 / 榜单口径不完全可比。"
+    },
+    "sources": [
+      {
+        "label": "TapTap 游戏日历（按上架日）",
+        "url": "https://www.taptap.cn/app-calendar/2026-12-21?mode=timeline&tab=calendar",
+        "kind": "站内页面",
+        "records": 7,
+        "pages": 1,
+        "note": "按上架日期列出的新品。轻量快照：只有上架信息、评分与标签，没有热度和评论，因此不参与流量类指标与机会分。"
+      },
+      {
+        "label": "其它来源（webapi）",
+        "url": "",
+        "kind": "其它",
+        "records": 17,
+        "pages": 0,
+        "note": "来源类型未在站内映射表中登记，请按记录里的 url 核对。"
+      }
+    ]
   }
 }
