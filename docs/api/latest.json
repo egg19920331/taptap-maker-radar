@@ -1,17 +1,26 @@
 {
   "site": "TapTap 制造 · 选品雷达",
-  "generated_at": "2026-12-22T09:50:39",
-  "latest_day": "2026-12-22",
+  "generated_at": "2026-12-23T09:50:29",
+  "latest_day": "2026-12-23",
   "latest_week": "2026-W52",
   "daily": {
     "type": "daily",
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "week": "2026-W52",
-    "prev_date": "2026-12-21",
+    "prev_date": "2026-12-22",
     "kind": "calendar_snapshot",
     "complete": false,
     "coverage": "轻量快照：仅含上架/评分/标签，无热度口径，不参与热度类指标",
     "stats": {
+      "new": 24,
+      "median": null,
+      "mean": null,
+      "peak": null,
+      "open_rate": 0.125,
+      "zero_rate": 0.875,
+      "heat_days": 0
+    },
+    "prev_stats": {
       "new": 23,
       "median": null,
       "mean": null,
@@ -20,20 +29,11 @@
       "zero_rate": 0.913,
       "heat_days": 0
     },
-    "prev_stats": {
-      "new": 24,
-      "median": null,
-      "mean": null,
-      "peak": null,
-      "open_rate": 0.042,
-      "zero_rate": 0.958,
-      "heat_days": 0
-    },
     "deltas": {
       "new": {
-        "abs": -1,
-        "pct": -0.041666666666666664,
-        "text": "↓ -1（-4%）"
+        "abs": 1,
+        "pct": 0.043478260869565216,
+        "text": "↑ +1（+4%）"
       },
       "median": {
         "abs": null,
@@ -51,22 +51,23 @@
         "text": "—"
       },
       "open_rate": {
-        "abs": 0.045,
-        "pct": 1.0714285714285712,
-        "text": "↑ +4pp（+107%）"
+        "abs": 0.038,
+        "pct": 0.4367816091954024,
+        "text": "↑ +4pp（+44%）"
       },
       "zero_rate": {
-        "abs": -0.045,
-        "pct": -0.04697286012526089,
-        "text": "↓ -4pp（-5%）"
+        "abs": -0.038,
+        "pct": -0.04162102957283684,
+        "text": "↓ -4pp（-4%）"
       }
     },
     "category_map": {
-      "高分游戏": 2,
       "2024 TapTap 最受玩家喜爱·妙啊妙啊": 1,
+      "2025 TapTap 年度最佳版本": 1,
       "2024 TapTap 最受玩家喜爱角色·芙宁娜": 1,
-      "SLG": 1,
-      "手绘": 1,
+      "动作": 1,
+      "MMORPG": 1,
+      "模拟经营": 1,
       "异人之下": 1,
       "雾海之下": 1,
       "仙境传说3": 1,
@@ -75,12 +76,12 @@
       "无限大": 1
     },
     "category_delta": {
-      "高分游戏": {
-        "now": 2,
-        "prev": 3,
-        "delta": -1
-      },
       "2024 TapTap 最受玩家喜爱·妙啊妙啊": {
+        "now": 1,
+        "prev": 1,
+        "delta": 0
+      },
+      "2025 TapTap 年度最佳版本": {
         "now": 1,
         "prev": 0,
         "delta": 1
@@ -90,12 +91,17 @@
         "prev": 1,
         "delta": 0
       },
-      "SLG": {
+      "动作": {
         "now": 1,
-        "prev": 1,
-        "delta": 0
+        "prev": 0,
+        "delta": 1
       },
-      "手绘": {
+      "MMORPG": {
+        "now": 1,
+        "prev": 0,
+        "delta": 1
+      },
+      "模拟经营": {
         "now": 1,
         "prev": 0,
         "delta": 1
@@ -107,13 +113,13 @@
       },
       "雾海之下": {
         "now": 1,
-        "prev": 0,
-        "delta": 1
+        "prev": 1,
+        "delta": 0
       },
       "仙境传说3": {
         "now": 1,
-        "prev": 0,
-        "delta": 1
+        "prev": 1,
+        "delta": 0
       },
       "少女前线：蓝蝶契约": {
         "now": 1,
@@ -130,12 +136,17 @@
         "prev": 1,
         "delta": 0
       },
-      "伍六七：暗影交锋": {
+      "高分游戏": {
+        "now": 0,
+        "prev": 2,
+        "delta": -2
+      },
+      "SLG": {
         "now": 0,
         "prev": 1,
         "delta": -1
       },
-      "无限速": {
+      "手绘": {
         "now": 0,
         "prev": 1,
         "delta": -1
@@ -143,11 +154,11 @@
     },
     "top_works": [],
     "signals": [
-      "当日收录 23 款作品（轻量快照，无热度口径）；开分率 9%，零互动「纯占位」91%。热度、峰值与曝光类机会分本期不参与比较。",
-      "对比上一个统计日 2026-12-21：新发/收录 ↓ -1（-4%）；本期无热度口径，不做热度环比。单日波动大，别拿一天下结论。",
-      "品类供给最多的是「高分游戏」2 款；较上期变化 -1。 供给多不等于回报高，要看头部席位落在哪。",
-      "「高分游戏」供给从 3 款变为 2 款（-1），这类迁移往往比单日绝对值更能说明平台口味变化。",
-      "「2024 TapTap 最受玩家喜爱·妙啊妙啊」供给从 0 款变为 1 款（+1），这类迁移往往比单日绝对值更能说明平台口味变化。"
+      "当日收录 24 款作品（轻量快照，无热度口径）；开分率 12%，零互动「纯占位」88%。热度、峰值与曝光类机会分本期不参与比较。",
+      "对比上一个统计日 2026-12-22：新发/收录 ↑ +1（+4%）；本期无热度口径，不做热度环比。单日波动大，别拿一天下结论。",
+      "品类供给最多的是「2024 TapTap 最受玩家喜爱·妙啊妙啊」1 款；较上期变化 +0。 供给多不等于回报高，要看头部席位落在哪。",
+      "「高分游戏」供给从 2 款变为 0 款（-2），这类迁移往往比单日绝对值更能说明平台口味变化。",
+      "「2025 TapTap 年度最佳版本」供给从 0 款变为 1 款（+1），这类迁移往往比单日绝对值更能说明平台口味变化。"
     ],
     "tracks": [],
     "direction": null,
@@ -158,28 +169,30 @@
       "webapi"
     ],
     "source_urls": [
-      "https://www.taptap.cn/app/1061047",
+      "https://www.taptap.cn/app/1112308",
       "https://www.taptap.cn/app/1139953",
-      "https://www.taptap.cn/app/165287",
+      "https://www.taptap.cn/app/1163654",
       "https://www.taptap.cn/app/168332",
-      "https://www.taptap.cn/app/179246",
+      "https://www.taptap.cn/app/224267",
       "https://www.taptap.cn/app/234280",
       "https://www.taptap.cn/app/383874",
+      "https://www.taptap.cn/app/42311",
       "https://www.taptap.cn/app/43639",
-      "https://www.taptap.cn/app/730107",
       "https://www.taptap.cn/app/730674",
       "https://www.taptap.cn/app/737243",
+      "https://www.taptap.cn/app/737471",
       "https://www.taptap.cn/app/754910",
       "https://www.taptap.cn/app/776320",
       "https://www.taptap.cn/app/792753",
       "https://www.taptap.cn/app/824115",
+      "https://www.taptap.cn/app/837841",
       "https://www.taptap.cn/app/851753",
       "https://www.taptap.cn/app/873367",
       "https://www.taptap.cn/app/886599",
       "https://www.taptap.cn/app/894881",
       "https://www.taptap.cn/app/993706"
     ],
-    "count": 23,
+    "count": 24,
     "cases": {
       "has_heat": true,
       "good": [
@@ -363,14 +376,14 @@
       "pages": [
         {
           "label": "TapTap 游戏日历（按上架日）",
-          "url": "https://www.taptap.cn/app-calendar/2026-12-22?mode=timeline&tab=calendar",
+          "url": "https://www.taptap.cn/app-calendar/2026-12-23?mode=timeline&tab=calendar",
           "kind": "站内页面",
           "tone": "blue",
-          "records": 8,
+          "records": 9,
           "pages": 1,
           "note": "按上架日期列出的新品。轻量快照：只有上架信息、评分与标签，没有热度和评论，因此不参与流量类指标与机会分。",
           "extra_urls": [
-            "https://www.taptap.cn/app-calendar/2026-12-22?mode=timeline&tab=calendar"
+            "https://www.taptap.cn/app-calendar/2026-12-23?mode=timeline&tab=calendar"
           ]
         },
         {
@@ -384,7 +397,7 @@
           "extra_urls": []
         }
       ],
-      "detail_count": 23,
+      "detail_count": 24,
       "detail_note": "作品详情页 /app/{id} 是单条作品的落地页，不是采集来源；上面的网页才是这份数据实际读取的地方。",
       "method": "来源网页按记录的 source / chart 字段反查；同一网页的多条记录合并展示。"
     },
@@ -410,35 +423,40 @@
     "end": "2026-12-27",
     "dates": [
       "2026-12-21",
-      "2026-12-22"
+      "2026-12-22",
+      "2026-12-23"
     ],
     "prev_week": "2026-W51",
-    "coverage": 0.286,
+    "coverage": 0.429,
     "summary": {
-      "days": 2,
-      "coverage": 0.286,
+      "days": 3,
+      "coverage": 0.429,
       "complete_days": 0,
-      "total_records": 47,
-      "total_new": 47,
+      "total_records": 71,
+      "total_new": 71,
       "avg_median": null,
       "peak": null,
-      "open_rate": 0.065,
-      "zero_rate": 0.935
+      "open_rate": 0.085,
+      "zero_rate": 0.915
     },
     "category_map": {
       "高分游戏": 5,
-      "2024 TapTap 最受玩家喜爱角色·芙宁娜": 2,
+      "2024 TapTap 最受玩家喜爱角色·芙宁娜": 3,
+      "异人之下": 3,
+      "少女前线：蓝蝶契约": 3,
+      "三国志：王道天下": 3,
+      "无限大": 3,
       "SLG": 2,
-      "异人之下": 2,
-      "少女前线：蓝蝶契约": 2,
-      "三国志：王道天下": 2,
-      "无限大": 2,
+      "2024 TapTap 最受玩家喜爱·妙啊妙啊": 2,
+      "雾海之下": 2,
+      "仙境传说3": 2,
       "伍六七：暗影交锋": 1,
       "无限速": 1,
-      "2024 TapTap 最受玩家喜爱·妙啊妙啊": 1,
       "手绘": 1,
-      "雾海之下": 1,
-      "仙境传说3": 1
+      "2025 TapTap 年度最佳版本": 1,
+      "动作": 1,
+      "MMORPG": 1,
+      "模拟经营": 1
     },
     "category_delta": {
       "高分游戏": {
@@ -447,34 +465,49 @@
         "delta": -8
       },
       "2024 TapTap 最受玩家喜爱角色·芙宁娜": {
-        "now": 2,
+        "now": 3,
         "prev": 5,
-        "delta": -3
+        "delta": -2
+      },
+      "异人之下": {
+        "now": 3,
+        "prev": 7,
+        "delta": -4
+      },
+      "少女前线：蓝蝶契约": {
+        "now": 3,
+        "prev": 7,
+        "delta": -4
+      },
+      "三国志：王道天下": {
+        "now": 3,
+        "prev": 7,
+        "delta": -4
+      },
+      "无限大": {
+        "now": 3,
+        "prev": 7,
+        "delta": -4
       },
       "SLG": {
         "now": 2,
         "prev": 0,
         "delta": 2
       },
-      "异人之下": {
+      "2024 TapTap 最受玩家喜爱·妙啊妙啊": {
         "now": 2,
-        "prev": 7,
-        "delta": -5
+        "prev": 0,
+        "delta": 2
       },
-      "少女前线：蓝蝶契约": {
+      "雾海之下": {
         "now": 2,
-        "prev": 7,
-        "delta": -5
+        "prev": 0,
+        "delta": 2
       },
-      "三国志：王道天下": {
+      "仙境传说3": {
         "now": 2,
-        "prev": 7,
-        "delta": -5
-      },
-      "无限大": {
-        "now": 2,
-        "prev": 7,
-        "delta": -5
+        "prev": 0,
+        "delta": 2
       },
       "伍六七：暗影交锋": {
         "now": 1,
@@ -486,22 +519,27 @@
         "prev": 1,
         "delta": 0
       },
-      "2024 TapTap 最受玩家喜爱·妙啊妙啊": {
-        "now": 1,
-        "prev": 0,
-        "delta": 1
-      },
       "手绘": {
         "now": 1,
         "prev": 1,
         "delta": 0
       },
-      "雾海之下": {
+      "2025 TapTap 年度最佳版本": {
         "now": 1,
         "prev": 0,
         "delta": 1
       },
-      "仙境传说3": {
+      "动作": {
+        "now": 1,
+        "prev": 1,
+        "delta": 0
+      },
+      "MMORPG": {
+        "now": 1,
+        "prev": 0,
+        "delta": 1
+      },
+      "模拟经营": {
         "now": 1,
         "prev": 0,
         "delta": 1
@@ -520,11 +558,6 @@
         "now": 0,
         "prev": 3,
         "delta": -3
-      },
-      "动作": {
-        "now": 0,
-        "prev": 1,
-        "delta": -1
       },
       "TapTap制造": {
         "now": 0,
@@ -604,17 +637,17 @@
       [
         "2024 TapTap 最受玩家喜爱·妙啊妙啊",
         {
-          "now": 1,
+          "now": 2,
           "prev": 0,
-          "delta": 1
+          "delta": 2
         }
       ],
       [
         "雾海之下",
         {
-          "now": 1,
+          "now": 2,
           "prev": 0,
-          "delta": 1
+          "delta": 2
         }
       ]
     ],
@@ -777,9 +810,9 @@
     ],
     "buried": [],
     "signals": [
-      "本周（2026-12-21 ~ 2026-12-27）收录 2 个统计日 / 47 条记录，其中 0 天为含热度的完整快报，数据完整度 29%。",
-      "本期没有含热度的完整快报，热度类指标留空；平均开分率 6%，方向建议为经验估值，请结合后续完整快报复核。",
-      "供给升温：SLG +2、2024 TapTap 最受玩家喜爱·妙啊妙啊 +1、雾海之下 +1。升温赛道要留意拥挤。",
+      "本周（2026-12-21 ~ 2026-12-27）收录 3 个统计日 / 71 条记录，其中 0 天为含热度的完整快报，数据完整度 43%。",
+      "本期没有含热度的完整快报，热度类指标留空；平均开分率 8%，方向建议为经验估值，请结合后续完整快报复核。",
+      "供给升温：SLG +2、2024 TapTap 最受玩家喜爱·妙啊妙啊 +2、雾海之下 +2。升温赛道要留意拥挤。",
       "供给退潮：高分游戏 -8、买断制 -8、伍六七：暗影交锋 -6。退潮可能意味着口味转移，也可能意味着竞争变小。",
       "本期数据完整度不足一半，结论请当作方向参考而非定论；接入在线采集后会自动补齐。"
     ],
@@ -980,15 +1013,16 @@
       "pages": [
         {
           "label": "TapTap 游戏日历（按上架日）",
-          "url": "https://www.taptap.cn/app-calendar/2026-12-22?mode=timeline&tab=calendar",
+          "url": "https://www.taptap.cn/app-calendar/2026-12-23?mode=timeline&tab=calendar",
           "kind": "站内页面",
           "tone": "blue",
-          "records": 15,
-          "pages": 2,
+          "records": 24,
+          "pages": 3,
           "note": "按上架日期列出的新品。轻量快照：只有上架信息、评分与标签，没有热度和评论，因此不参与流量类指标与机会分。",
           "extra_urls": [
             "https://www.taptap.cn/app-calendar/2026-12-21?mode=timeline&tab=calendar",
-            "https://www.taptap.cn/app-calendar/2026-12-22?mode=timeline&tab=calendar"
+            "https://www.taptap.cn/app-calendar/2026-12-22?mode=timeline&tab=calendar",
+            "https://www.taptap.cn/app-calendar/2026-12-23?mode=timeline&tab=calendar"
           ]
         },
         {
@@ -996,27 +1030,27 @@
           "url": "",
           "kind": "其它",
           "tone": "gray",
-          "records": 32,
+          "records": 47,
           "pages": 0,
           "note": "来源类型未在站内映射表中登记，请按记录里的 url 核对。",
           "extra_urls": []
         }
       ],
-      "detail_count": 47,
+      "detail_count": 71,
       "detail_note": "作品详情页 /app/{id} 是单条作品的落地页，不是采集来源；上面的网页才是这份数据实际读取的地方。",
       "method": "来源网页按记录的 source / chart 字段反查；同一网页的多条记录合并展示。"
     },
     "data_note": "周报按 ISO 自然周聚合已有统计日；缺数据的日期不会被伪造，完整度 = 有数据天数 / 7。"
   },
-  "headline": "优先试水「策略塔防、模拟经营」这类头部命中大于 1× 的赛道（用更少供给抢到更多曝光）；避开在「轻休闲街机」做泛品类堆量（26 款供给只换来 0.87× 头部命中）；26 个统计日里只有 2 天含热度口径，流量类结论以这几天为准。",
-  "lead": "轻量快照：收录 23 条，无热度口径；开分率 9%、纯占位 91%。本期只用来看标签迁移与评分，不参与流量类结论。",
+  "headline": "优先试水「策略塔防、模拟经营」这类头部命中大于 1× 的赛道（用更少供给抢到更多曝光）；避开在「轻休闲街机」做泛品类堆量（26 款供给只换来 0.87× 头部命中）；27 个统计日里只有 2 天含热度口径，流量类结论以这几天为准。",
+  "lead": "轻量快照：收录 24 条，无热度口径；开分率 12%、纯占位 88%。本期只用来看标签迁移与评分，不参与流量类结论。",
   "top_insights": [
     {
       "kind": "opportunity",
       "kind_label": "机会",
       "tone": "green",
       "title": "「模拟经营」供给最多（29 款 / 26%），却仍有 1.56× 头部命中",
-      "score": 93.7,
+      "score": 93.8,
       "metric": "1.56×",
       "metric_label": "头部命中效率",
       "evidence": [
