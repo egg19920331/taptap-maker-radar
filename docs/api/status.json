@@ -1,15 +1,15 @@
 {
-  "today": "2026-12-26",
+  "today": "2026-12-27",
   "today_ready": true,
   "week_ready": true,
   "live_ok": true,
-  "last_fetch": "2026-12-26T09:44:40+08:00",
-  "last_daily": "2026-12-26",
+  "last_fetch": "2026-12-27T09:44:50+08:00",
+  "last_daily": "2026-12-27",
   "last_weekly": null,
-  "last_tick": "2026-12-26T09:44:40+08:00",
-  "days": 30,
+  "last_tick": "2026-12-27T09:44:50+08:00",
+  "days": 31,
   "weeks": 8,
-  "latest_day": "2026-12-26",
+  "latest_day": "2026-12-27",
   "latest_week": "2026-W52",
-  "generated_at": "2026-12-26T09:44:55"
+  "generated_at": "2026-12-27T09:45:04"
 }
