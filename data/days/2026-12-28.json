@@ -552,9 +552,78 @@
       "url": "https://www.taptap.cn/app/383874",
       "name_confidence": "high",
       "chart": ""
+    },
+    {
+      "id": "1149251",
+      "name": "千里之路",
+      "author": "",
+      "date": "2026-12-28",
+      "source": "calendar",
+      "heat": null,
+      "comments": null,
+      "rating": 10.0,
+      "followers": null,
+      "tags": [
+        "角色扮演"
+      ],
+      "track": "角色扮演修仙",
+      "tracks": [
+        "角色扮演修仙"
+      ],
+      "rank": null,
+      "url": "https://www.taptap.cn/app/1149251",
+      "name_confidence": "high",
+      "chart": ""
+    },
+    {
+      "id": "1194778",
+      "name": "山海册",
+      "author": "",
+      "date": "2026-12-28",
+      "source": "calendar",
+      "heat": null,
+      "comments": null,
+      "rating": 10.0,
+      "followers": null,
+      "tags": [
+        "模拟",
+        "国风",
+        "竖屏"
+      ],
+      "track": "模拟经营",
+      "tracks": [
+        "模拟经营",
+        "角色扮演修仙"
+      ],
+      "rank": null,
+      "url": "https://www.taptap.cn/app/1194778",
+      "name_confidence": "high",
+      "chart": ""
+    },
+    {
+      "id": "1100921",
+      "name": "代号：齐天",
+      "author": "",
+      "date": "2026-12-28",
+      "source": "calendar",
+      "heat": null,
+      "comments": null,
+      "rating": 10.0,
+      "followers": null,
+      "tags": [
+        "角色扮演"
+      ],
+      "track": "角色扮演修仙",
+      "tracks": [
+        "角色扮演修仙"
+      ],
+      "rank": null,
+      "url": "https://www.taptap.cn/app/1100921",
+      "name_confidence": "high",
+      "chart": ""
     }
   ],
-  "count": 26,
+  "count": 29,
   "daily_count": 0,
   "complete": false,
   "kind": "calendar_snapshot",
@@ -563,17 +632,18 @@
     "webapi"
   ],
   "stats": {
-    "new": 26,
+    "new": 29,
     "median": null,
     "mean": null,
     "peak": null,
-    "open_rate": 0.038,
-    "zero_rate": 0.962,
+    "open_rate": 0.138,
+    "zero_rate": 0.862,
     "heat_days": 0
   },
   "category_map": {
     "高分游戏": 3,
     "无限大": 2,
+    "角色扮演": 2,
     "2025 TapTap 最佳游戏": 1,
     "2025 TapTap 年度最佳版本": 1,
     "2024 TapTap 最受玩家喜爱角色·芙宁娜": 1,
@@ -581,17 +651,21 @@
     "极限战场": 1,
     "雾海之下": 1,
     "仙境传说3": 1,
-    "三国志：王道天下": 1
+    "三国志：王道天下": 1,
+    "模拟": 1
   },
   "highlights": [],
   "source_urls": [
     "https://www.taptap.cn/app/1007673",
     "https://www.taptap.cn/app/1089653",
+    "https://www.taptap.cn/app/1100921",
     "https://www.taptap.cn/app/1114227",
     "https://www.taptap.cn/app/1139953",
+    "https://www.taptap.cn/app/1149251",
     "https://www.taptap.cn/app/1156795",
     "https://www.taptap.cn/app/1159713",
     "https://www.taptap.cn/app/1178936",
+    "https://www.taptap.cn/app/1194778",
     "https://www.taptap.cn/app/1206732",
     "https://www.taptap.cn/app/165287",
     "https://www.taptap.cn/app/168332",
@@ -610,5 +684,5 @@
     "https://www.taptap.cn/app/944749",
     "https://www.taptap.cn/app/993706"
   ],
-  "updated_at": "2026-12-28T09:54:46"
+  "updated_at": "2026-12-28T10:23:09"
 }

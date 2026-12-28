@@ -3,13 +3,13 @@
   "today_ready": true,
   "week_ready": true,
   "live_ok": true,
-  "last_fetch": "2026-12-28T09:54:32+08:00",
+  "last_fetch": "2026-12-28T10:22:55+08:00",
   "last_daily": "2026-12-28",
   "last_weekly": "2026-W53",
-  "last_tick": "2026-12-28T09:54:32+08:00",
+  "last_tick": "2026-12-28T10:22:55+08:00",
   "days": 32,
   "weeks": 9,
   "latest_day": "2026-12-28",
   "latest_week": "2026-W53",
-  "generated_at": "2026-12-28T09:54:46"
+  "generated_at": "2026-12-28T10:23:09"
 }
