@@ -1,17 +1,26 @@
 {
   "site": "TapTap 制造 · 选品雷达",
-  "generated_at": "2027-01-01T15:44:56",
-  "latest_day": "2027-01-01",
+  "generated_at": "2027-01-02T15:19:20",
+  "latest_day": "2027-01-02",
   "latest_week": "2026-W53",
   "daily": {
     "type": "daily",
-    "date": "2027-01-01",
+    "date": "2027-01-02",
     "week": "2026-W53",
-    "prev_date": "2026-12-31",
+    "prev_date": "2027-01-01",
     "kind": "calendar_snapshot",
     "complete": false,
     "coverage": "轻量快照：仅含上架/评分/标签，无热度口径，不参与热度类指标",
     "stats": {
+      "new": 27,
+      "median": null,
+      "mean": null,
+      "peak": null,
+      "open_rate": 0.074,
+      "zero_rate": 0.926,
+      "heat_days": 0
+    },
+    "prev_stats": {
       "new": 28,
       "median": null,
       "mean": null,
@@ -20,20 +29,11 @@
       "zero_rate": 0.893,
       "heat_days": 0
     },
-    "prev_stats": {
-      "new": 43,
-      "median": null,
-      "mean": null,
-      "peak": null,
-      "open_rate": 0.419,
-      "zero_rate": 0.581,
-      "heat_days": 0
-    },
     "deltas": {
       "new": {
-        "abs": -15,
-        "pct": -0.3488372093023256,
-        "text": "↓ -15（-35%）"
+        "abs": -1,
+        "pct": -0.03571428571428571,
+        "text": "↓ -1（-4%）"
       },
       "median": {
         "abs": null,
@@ -51,24 +51,23 @@
         "text": "—"
       },
       "open_rate": {
-        "abs": -0.312,
-        "pct": -0.7446300715990454,
-        "text": "↓ -31pp（-74%）"
+        "abs": -0.033,
+        "pct": -0.30841121495327106,
+        "text": "↓ -3pp（-31%）"
       },
       "zero_rate": {
-        "abs": 0.312,
-        "pct": 0.5370051635111878,
-        "text": "↑ +31pp（+54%）"
+        "abs": 0.033,
+        "pct": 0.03695408734602467,
+        "text": "↑ +3pp（+4%）"
       }
     },
     "category_map": {
       "高分游戏": 2,
+      "模拟": 2,
       "2019 TapTap 最佳独立游戏": 1,
-      "模拟": 1,
-      "角色扮演": 1,
-      "TapTap制造": 1,
-      "射击": 1,
-      "剧情": 1,
+      "动作": 1,
+      "解谜": 1,
+      "塔防": 1,
       "无限大": 1,
       "极限战场": 1,
       "他予回声": 1,
@@ -79,6 +78,11 @@
     "category_delta": {
       "高分游戏": {
         "now": 2,
+        "prev": 2,
+        "delta": 0
+      },
+      "模拟": {
+        "now": 2,
         "prev": 1,
         "delta": 1
       },
@@ -87,27 +91,17 @@
         "prev": 1,
         "delta": 0
       },
-      "模拟": {
-        "now": 1,
-        "prev": 2,
-        "delta": -1
-      },
-      "角色扮演": {
+      "动作": {
         "now": 1,
         "prev": 0,
         "delta": 1
       },
-      "TapTap制造": {
+      "解谜": {
         "now": 1,
         "prev": 0,
         "delta": 1
       },
-      "射击": {
-        "now": 1,
-        "prev": 1,
-        "delta": 0
-      },
-      "剧情": {
+      "塔防": {
         "now": 1,
         "prev": 0,
         "delta": 1
@@ -142,67 +136,22 @@
         "prev": 1,
         "delta": 0
       },
-      "动作": {
-        "now": 0,
-        "prev": 3,
-        "delta": -3
-      },
-      "Steam移植": {
-        "now": 0,
-        "prev": 2,
-        "delta": -2
-      },
-      "买断制": {
-        "now": 0,
-        "prev": 2,
-        "delta": -2
-      },
-      "3V3": {
+      "角色扮演": {
         "now": 0,
         "prev": 1,
         "delta": -1
       },
-      "开放世界": {
+      "TapTap制造": {
         "now": 0,
         "prev": 1,
         "delta": -1
       },
-      "模拟经营": {
+      "射击": {
         "now": 0,
         "prev": 1,
         "delta": -1
       },
-      "像素": {
-        "now": 0,
-        "prev": 1,
-        "delta": -1
-      },
-      "休闲": {
-        "now": 0,
-        "prev": 1,
-        "delta": -1
-      },
-      "生存": {
-        "now": 0,
-        "prev": 1,
-        "delta": -1
-      },
-      "SLG": {
-        "now": 0,
-        "prev": 1,
-        "delta": -1
-      },
-      "经营": {
-        "now": 0,
-        "prev": 1,
-        "delta": -1
-      },
-      "二次元": {
-        "now": 0,
-        "prev": 1,
-        "delta": -1
-      },
-      "收集": {
+      "剧情": {
         "now": 0,
         "prev": 1,
         "delta": -1
@@ -210,11 +159,11 @@
     },
     "top_works": [],
     "signals": [
-      "当日收录 28 款作品（轻量快照，无热度口径）；开分率 11%，零互动「纯占位」89%。热度、峰值与曝光类机会分本期不参与比较。",
-      "对比上一个统计日 2026-12-31：新发/收录 ↓ -15（-35%）；本期无热度口径，不做热度环比。单日波动大，别拿一天下结论。",
-      "品类供给最多的是「高分游戏」2 款；较上期变化 +1。 供给多不等于回报高，要看头部席位落在哪。",
-      "「动作」供给从 3 款变为 0 款（-3），这类迁移往往比单日绝对值更能说明平台口味变化。",
-      "「Steam移植」供给从 2 款变为 0 款（-2），这类迁移往往比单日绝对值更能说明平台口味变化。"
+      "当日收录 27 款作品（轻量快照，无热度口径）；开分率 7%，零互动「纯占位」93%。热度、峰值与曝光类机会分本期不参与比较。",
+      "对比上一个统计日 2027-01-01：新发/收录 ↓ -1（-4%）；本期无热度口径，不做热度环比。单日波动大，别拿一天下结论。",
+      "品类供给最多的是「高分游戏」2 款；较上期变化 +0。 供给多不等于回报高，要看头部席位落在哪。",
+      "「模拟」供给从 1 款变为 2 款（+1），这类迁移往往比单日绝对值更能说明平台口味变化。",
+      "「动作」供给从 0 款变为 1 款（+1），这类迁移往往比单日绝对值更能说明平台口味变化。"
     ],
     "tracks": [],
     "direction": null,
@@ -225,25 +174,24 @@
       "webapi"
     ],
     "source_urls": [
-      "https://www.taptap.cn/app/10580",
-      "https://www.taptap.cn/app/1115392",
-      "https://www.taptap.cn/app/1117530",
+      "https://www.taptap.cn/app/1007673",
       "https://www.taptap.cn/app/1156795",
       "https://www.taptap.cn/app/1159713",
-      "https://www.taptap.cn/app/1171153",
+      "https://www.taptap.cn/app/1171247",
       "https://www.taptap.cn/app/1206732",
-      "https://www.taptap.cn/app/1248114",
-      "https://www.taptap.cn/app/1250102",
+      "https://www.taptap.cn/app/1216538",
+      "https://www.taptap.cn/app/1239915",
+      "https://www.taptap.cn/app/1242175",
+      "https://www.taptap.cn/app/1253288",
+      "https://www.taptap.cn/app/1255962",
       "https://www.taptap.cn/app/165287",
+      "https://www.taptap.cn/app/171588",
       "https://www.taptap.cn/app/206776",
-      "https://www.taptap.cn/app/221775",
       "https://www.taptap.cn/app/35",
       "https://www.taptap.cn/app/358933",
       "https://www.taptap.cn/app/383874",
       "https://www.taptap.cn/app/43639",
       "https://www.taptap.cn/app/62448",
-      "https://www.taptap.cn/app/730107",
-      "https://www.taptap.cn/app/730674",
       "https://www.taptap.cn/app/754910",
       "https://www.taptap.cn/app/793980",
       "https://www.taptap.cn/app/807613",
@@ -253,7 +201,7 @@
       "https://www.taptap.cn/app/894881",
       "https://www.taptap.cn/app/944749"
     ],
-    "count": 28,
+    "count": 27,
     "cases": {
       "has_heat": true,
       "good": [
@@ -437,14 +385,14 @@
       "pages": [
         {
           "label": "TapTap 游戏日历（按上架日）",
-          "url": "https://www.taptap.cn/app-calendar/2027-01-01?mode=timeline&tab=calendar",
+          "url": "https://www.taptap.cn/app-calendar/2027-01-02?mode=timeline&tab=calendar",
           "kind": "站内页面",
           "tone": "blue",
           "records": 11,
           "pages": 1,
           "note": "按上架日期列出的新品。轻量快照：只有上架信息、评分与标签，没有热度和评论，因此不参与流量类指标与机会分。",
           "extra_urls": [
-            "https://www.taptap.cn/app-calendar/2027-01-01?mode=timeline&tab=calendar"
+            "https://www.taptap.cn/app-calendar/2027-01-02?mode=timeline&tab=calendar"
           ]
         },
         {
@@ -452,13 +400,13 @@
           "url": "",
           "kind": "其它",
           "tone": "gray",
-          "records": 17,
+          "records": 16,
           "pages": 0,
           "note": "来源类型未在站内映射表中登记，请按记录里的 url 核对。",
           "extra_urls": []
         }
       ],
-      "detail_count": 28,
+      "detail_count": 27,
       "detail_note": "作品详情页 /app/{id} 是单条作品的落地页，不是采集来源；上面的网页才是这份数据实际读取的地方。",
       "method": "来源网页按记录的 source / chart 字段反查；同一网页的多条记录合并展示。"
     },
@@ -487,33 +435,35 @@
       "2026-12-29",
       "2026-12-30",
       "2026-12-31",
-      "2027-01-01"
+      "2027-01-01",
+      "2027-01-02"
     ],
     "prev_week": "2026-W52",
-    "coverage": 0.714,
+    "coverage": 0.857,
     "summary": {
-      "days": 5,
-      "coverage": 0.714,
+      "days": 6,
+      "coverage": 0.857,
       "complete_days": 0,
-      "total_records": 164,
-      "total_new": 164,
+      "total_records": 191,
+      "total_new": 191,
       "avg_median": null,
       "peak": null,
-      "open_rate": 0.231,
-      "zero_rate": 0.769
+      "open_rate": 0.205,
+      "zero_rate": 0.795
     },
     "category_map": {
-      "高分游戏": 10,
-      "无限大": 8,
-      "模拟": 6,
+      "高分游戏": 12,
+      "无限大": 9,
+      "模拟": 8,
+      "极限战场": 6,
+      "雾海之下": 6,
+      "仙境传说3": 6,
+      "三国志：王道天下": 6,
       "角色扮演": 5,
-      "极限战场": 5,
-      "雾海之下": 5,
-      "仙境传说3": 5,
-      "三国志：王道天下": 5,
-      "动作": 4,
+      "动作": 5,
+      "2019 TapTap 最佳独立游戏": 4,
       "买断制": 3,
-      "2019 TapTap 最佳独立游戏": 3,
+      "他予回声": 3,
       "2025 TapTap 最佳游戏": 2,
       "2025 TapTap 最受玩家喜爱男角色·秦彻": 2,
       "冒险": 2,
@@ -523,7 +473,6 @@
       "经营": 2,
       "Steam移植": 2,
       "射击": 2,
-      "他予回声": 2,
       "2025 TapTap 年度最佳版本": 1,
       "2024 TapTap 最受玩家喜爱角色·芙宁娜": 1,
       "搜打撤": 1,
@@ -541,60 +490,67 @@
       "二次元": 1,
       "收集": 1,
       "TapTap制造": 1,
-      "剧情": 1
+      "剧情": 1,
+      "解谜": 1,
+      "塔防": 1
     },
     "category_delta": {
       "高分游戏": {
-        "now": 10,
+        "now": 12,
         "prev": 12,
-        "delta": -2
+        "delta": 0
       },
       "无限大": {
-        "now": 8,
+        "now": 9,
         "prev": 10,
-        "delta": -2
+        "delta": -1
       },
       "模拟": {
-        "now": 6,
+        "now": 8,
         "prev": 0,
-        "delta": 6
+        "delta": 8
+      },
+      "极限战场": {
+        "now": 6,
+        "prev": 3,
+        "delta": 3
+      },
+      "雾海之下": {
+        "now": 6,
+        "prev": 6,
+        "delta": 0
+      },
+      "仙境传说3": {
+        "now": 6,
+        "prev": 6,
+        "delta": 0
+      },
+      "三国志：王道天下": {
+        "now": 6,
+        "prev": 7,
+        "delta": -1
       },
       "角色扮演": {
         "now": 5,
         "prev": 0,
         "delta": 5
       },
-      "极限战场": {
-        "now": 5,
-        "prev": 3,
-        "delta": 2
-      },
-      "雾海之下": {
-        "now": 5,
-        "prev": 6,
-        "delta": -1
-      },
-      "仙境传说3": {
-        "now": 5,
-        "prev": 6,
-        "delta": -1
-      },
-      "三国志：王道天下": {
-        "now": 5,
-        "prev": 7,
-        "delta": -2
-      },
       "动作": {
-        "now": 4,
+        "now": 5,
         "prev": 1,
-        "delta": 3
+        "delta": 4
+      },
+      "2019 TapTap 最佳独立游戏": {
+        "now": 4,
+        "prev": 0,
+        "delta": 4
       },
       "买断制": {
         "now": 3,
         "prev": 1,
         "delta": 2
       },
-      "2019 TapTap 最佳独立游戏": {
+      "他予回声": {
         "now": 3,
         "prev": 0,
         "delta": 3
@@ -640,11 +596,6 @@
         "delta": 1
       },
       "射击": {
-        "now": 2,
-        "prev": 0,
-        "delta": 2
-      },
-      "他予回声": {
         "now": 2,
         "prev": 0,
         "delta": 2
@@ -739,6 +690,16 @@
         "prev": 0,
         "delta": 1
       },
+      "解谜": {
+        "now": 1,
+        "prev": 0,
+        "delta": 1
+      },
+      "塔防": {
+        "now": 1,
+        "prev": 0,
+        "delta": 1
+      },
       "异人之下": {
         "now": 0,
         "prev": 4,
@@ -804,9 +765,9 @@
       [
         "模拟",
         {
-          "now": 6,
+          "now": 8,
           "prev": 0,
-          "delta": 6
+          "delta": 8
         }
       ],
       [
@@ -820,9 +781,9 @@
       [
         "动作",
         {
-          "now": 4,
+          "now": 5,
           "prev": 1,
-          "delta": 3
+          "delta": 4
         }
       ]
     ],
@@ -985,9 +946,9 @@
     ],
     "buried": [],
     "signals": [
-      "本周（2026-12-28 ~ 2027-01-03）收录 5 个统计日 / 164 条记录，其中 0 天为含热度的完整快报，数据完整度 71%。",
-      "本期没有含热度的完整快报，热度类指标留空；平均开分率 23%，方向建议为经验估值，请结合后续完整快报复核。",
-      "供给升温：模拟 +6、角色扮演 +5、动作 +3。升温赛道要留意拥挤。",
+      "本周（2026-12-28 ~ 2027-01-03）收录 6 个统计日 / 191 条记录，其中 0 天为含热度的完整快报，数据完整度 86%。",
+      "本期没有含热度的完整快报，热度类指标留空；平均开分率 20%，方向建议为经验估值，请结合后续完整快报复核。",
+      "供给升温：模拟 +8、角色扮演 +5、动作 +4。升温赛道要留意拥挤。",
       "供给退潮：2024 TapTap 最受玩家喜爱角色·芙宁娜 -5、2024 TapTap 最受玩家喜爱·妙啊妙啊 -5、2025 TapTap 年度最佳版本 -4。退潮可能意味着口味转移，也可能意味着竞争变小。"
     ],
     "avoid": [
@@ -1187,18 +1148,19 @@
       "pages": [
         {
           "label": "TapTap 游戏日历（按上架日）",
-          "url": "https://www.taptap.cn/app-calendar/2027-01-01?mode=timeline&tab=calendar",
+          "url": "https://www.taptap.cn/app-calendar/2027-01-02?mode=timeline&tab=calendar",
           "kind": "站内页面",
           "tone": "blue",
-          "records": 79,
-          "pages": 5,
+          "records": 90,
+          "pages": 6,
           "note": "按上架日期列出的新品。轻量快照：只有上架信息、评分与标签，没有热度和评论，因此不参与流量类指标与机会分。",
           "extra_urls": [
             "https://www.taptap.cn/app-calendar/2026-12-28?mode=timeline&tab=calendar",
             "https://www.taptap.cn/app-calendar/2026-12-29?mode=timeline&tab=calendar",
             "https://www.taptap.cn/app-calendar/2026-12-30?mode=timeline&tab=calendar",
             "https://www.taptap.cn/app-calendar/2026-12-31?mode=timeline&tab=calendar",
-            "https://www.taptap.cn/app-calendar/2027-01-01?mode=timeline&tab=calendar"
+            "https://www.taptap.cn/app-calendar/2027-01-01?mode=timeline&tab=calendar",
+            "https://www.taptap.cn/app-calendar/2027-01-02?mode=timeline&tab=calendar"
           ]
         },
         {
@@ -1206,20 +1168,20 @@
           "url": "",
           "kind": "其它",
           "tone": "gray",
-          "records": 85,
+          "records": 101,
           "pages": 0,
           "note": "来源类型未在站内映射表中登记，请按记录里的 url 核对。",
           "extra_urls": []
         }
       ],
-      "detail_count": 164,
+      "detail_count": 191,
       "detail_note": "作品详情页 /app/{id} 是单条作品的落地页，不是采集来源；上面的网页才是这份数据实际读取的地方。",
       "method": "来源网页按记录的 source / chart 字段反查；同一网页的多条记录合并展示。"
     },
     "data_note": "周报按 ISO 自然周聚合已有统计日；缺数据的日期不会被伪造，完整度 = 有数据天数 / 7。"
   },
-  "headline": "优先试水「模拟经营、策略塔防」这类头部命中大于 1× 的赛道（用更少供给抢到更多曝光）；避开在「轻休闲街机」做泛品类堆量（26 款供给只换来 0.87× 头部命中）；36 个统计日里只有 2 天含热度口径，流量类结论以这几天为准。",
-  "lead": "轻量快照：收录 28 条，无热度口径；开分率 11%、纯占位 89%。本期只用来看标签迁移与评分，不参与流量类结论。",
+  "headline": "优先试水「模拟经营、策略塔防」这类头部命中大于 1× 的赛道（用更少供给抢到更多曝光）；避开在「轻休闲街机」做泛品类堆量（26 款供给只换来 0.87× 头部命中）；37 个统计日里只有 2 天含热度口径，流量类结论以这几天为准。",
+  "lead": "轻量快照：收录 27 条，无热度口径；开分率 7%、纯占位 93%。本期只用来看标签迁移与评分，不参与流量类结论。",
   "top_insights": [
     {
       "kind": "opportunity",
